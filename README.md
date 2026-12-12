@@ -1,18 +1,20 @@
-# Davy Yann GBAHOU | Cybersecurity & GRC Consultant
+# Davy Yann GBAHOU | Cybersecurity & International Strategy
+
+🌍 **[gbahou.com](https://gbahou.com)** | 💼 **[LinkedIn](https://linkedin.com/in/tr-yann)**
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
-Welcome to my GitHub portfolio. 
+Welcome to my GitHub portfolio.
 
-I am a cybersecurity and business strategist who bridges the gap between technical execution and board-level decision-making. My work focuses on GRC, Cloud Security, and International Strategy, with a specific interest in critical infrastructure (OT/ICS).
+I am a cybersecurity and business strategist operating at the intersection of technical execution and board-level decision-making. I bridge the gap between Governance, Risk, and Compliance (Door A) and International Business Strategy (Door B). My work focuses on GRC, Cloud Security, OT/ICS, and cross-border expansion.
 
-To prove that security governance is not just theoretical, I built a series of open-source labs demonstrating how to operationalize these frameworks in real-world scenarios.
+To prove that security governance and international strategy are not just theoretical, I built a series of open-source labs demonstrating how to operationalize these frameworks in real-world scenarios.
 
 ### Core Expertise
-- **Governance & Risk:** ISO 27001, EBIOS RM, NIS2, DORA, NIST CSF 2.0.
+- **Governance & Risk:** ISO 27001, EBIOS RM, NIS2, DORA, NIST CSF 2.0, PASSI, PSSIE.
 - **Technical Architecture:** AWS, Terraform, Zero Trust (Keycloak), SecOps (Wazuh), DevSecOps.
 - **Industrial:** Purdue Model, IEC 62443 (OT/ICS Security).
-- **Strategy:** Cross-border governance, M&A security due diligence, crisis management.
+- **Strategy:** Cross-border governance, M&A security due diligence, crisis management, PESTEL/TOWS analysis.
 
 ### Featured Labs
 - **[Lab 1: NIS2/DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management)** - Automated risk register and Python compliance scanner.
@@ -29,19 +31,21 @@ To prove that security governance is not just theoretical, I built a series of o
 
 <br>
 
-# Davy Yann GBAHOU | Consultant Cybersécurité & GRC
+# Davy Yann GBAHOU | Cybersécurité & Stratégie Internationale
+
+🌍 **[gbahou.com](https://gbahou.com)** | 💼 **[LinkedIn](https://linkedin.com/in/tr-yann)**
 
 Bienvenue sur mon portfolio GitHub.
 
-Je suis un consultant en cybersécurité et un stratège d'entreprise qui fait le lien entre l'exécution technique et les décisions de niveau conseil d'administration. Mon travail se concentre sur la GRC, la sécurité cloud et la stratégie internationale, avec un intérêt particulier pour les infrastructures critiques (OT/ICS).
+Je suis un stratège en cybersécurité et en affaires, opérant à l'intersection de l'exécution technique et des décisions stratégiques. Je fais le lien entre la Gouvernance, les Risques et la Conformité (Porte A) et la Stratégie d'Entreprise Internationale (Porte B). Mon travail se concentre sur la GRC, la sécurité cloud, l'OT/ICS et l'expansion transfrontalière.
 
-Pour prouver que la gouvernance de la sécurité n'est pas qu'une théorie, j'ai construit une série de laboratoires open-source démontrant comment opérationnaliser ces frameworks dans des scénarios réels.
+Pour prouver que la gouvernance de la sécurité et la stratégie internationale ne sont pas qu'une théorie, j'ai construit une série de laboratoires open-source démontrant comment opérationnaliser ces frameworks dans des scénarios réels.
 
 ### Domaines d'Expertise
-- **Gouvernance & Risques :** ISO 27001, EBIOS RM, NIS2, DORA, NIST CSF 2.0.
+- **Gouvernance & Risques :** ISO 27001, EBIOS RM, NIS2, DORA, NIST CSF 2.0, PASSI, PSSIE.
 - **Architecture Technique :** AWS, Terraform, Zero Trust (Keycloak), SecOps (Wazuh), DevSecOps.
 - **Industriel :** Modèle Purdue, IEC 62443 (Sécurité OT/ICS).
-- **Stratégie :** Gouvernance transfrontalière, due diligence de sécurité M&A, gestion de crise.
+- **Stratégie :** Gouvernance transfrontalière, due diligence de sécurité M&A, gestion de crise, analyse PESTEL/TOWS.
 
 ### Laboratoires en Vedette
 - **[Lab 1 : Gestion des Risques NIS2/DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management)** - Registre des risques automatisé et scanner de conformité Python.
