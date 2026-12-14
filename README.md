@@ -1,58 +1,64 @@
-# Davy Yann GBAHOU | Cybersecurity & International Strategy
+# Davy Yann GBAHOU | Cybersecurity Governance and International Strategy
 
-🌍 **[gbahou.com](https://gbahou.com)** | 💼 **[LinkedIn](https://linkedin.com/in/tr-yann)**
+gbahou.com | linkedin.com/in/tr-yann
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English version. French version at the bottom.
 
-Welcome to my GitHub portfolio.
+I work in cybersecurity governance, enterprise risk, security architecture and international business strategy.
 
-I am a cybersecurity and business strategist operating at the intersection of technical execution and board-level decision-making. I bridge the gap between Governance, Risk, and Compliance (Door A) and International Business Strategy (Door B). My work focuses on GRC, Cloud Security, OT/ICS, and cross-border expansion.
+Over the past ten years I have led security governance for a listed industrial group of more than 700 employees across six sites, advised multi-sector clients on risk, compliance and resilience, and worked with the European Union Delegation in Togo. I currently serve as President of the IDF Branch of REJTI-EU.
 
-To prove that security governance and international strategy are not just theoretical, I built a series of open-source labs demonstrating how to operationalize these frameworks in real-world scenarios.
+I build open source laboratories that show how governance frameworks translate into working technical controls and operational processes. The portfolio covers risk management, cloud security, security operations, industrial security, crisis management and international expansion.
 
-### Core Expertise
-- **Governance & Risk:** ISO 27001, EBIOS RM, NIS2, DORA, NIST CSF 2.0, PASSI, PSSIE.
-- **Technical Architecture:** AWS, Terraform, Zero Trust (Keycloak), SecOps (Wazuh), DevSecOps.
-- **Industrial:** Purdue Model, IEC 62443 (OT/ICS Security).
-- **Strategy:** Cross-border governance, M&A security due diligence, crisis management, PESTEL/TOWS analysis.
+Core areas
+- Governance and risk: ISO 27001, ISO 27005, EBIOS RM, NIS2, DORA, NIST CSF 2.0, PASSI, PSSIE.
+- Architecture and cloud: AWS, Terraform, identity and access management, zero trust, security operations, DevSecOps.
+- Industrial security: Purdue Model, IEC 62443.
+- Strategy: cross-border governance, merger and acquisition security due diligence, crisis management, PESTEL and TOWS analysis.
 
-### Featured Labs
-- **[Lab 1: NIS2/DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management)** - Automated risk register and Python compliance scanner.
-- **[Lab 2: Cloud Landing Zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone)** - Secure AWS architecture with Terraform guardrails.
-- **[Lab 8: Vulnerability Management](https://github.com/tr-yann/lab8-vulnerability-management)** - Executive briefing and remediation tracking.
-- **[Lab 11: OT/ICS Security](https://github.com/tr-yann/lab11-ot-ics-security-architecture)** - Virtualized industrial control system with Purdue Model segmentation.
-- **[Lab 12: International Governance](https://github.com/tr-yann/lab12-international-governance-expansion)** - Strategic expansion case study using TOWS and PESTEL.
-- **[Lab 18: Crisis Management](https://github.com/tr-yann/lab18-crisis-management)** - Gold/Silver/Bronze command structure and media playbook.
+Selected laboratories
+- Lab 1: NIS2 and DORA risk management with automated compliance checks and FAIR quantitative risk analysis.
+- Lab 2: Multi-framework AWS landing zone with Terraform guardrails and cloud assurance mappings.
+- Lab 3: Detection and response pipeline with multi-regulator incident reporting.
+- Lab 8: Vulnerability management and pentest remediation lifecycle.
+- Lab 11: OT and ICS security architecture with Purdue segmentation and IEC 62443 mapping.
+- Lab 12: International governance and strategic expansion decision framework.
+- Lab 18: Crisis management and executive communication for major incidents.
 
----
+Scope note
+Each laboratory is a reference implementation and documented case study. It demonstrates design, reasoning, testing and evidence, not a production deployment in a live organisation.
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary>Version française</summary>
 
-<br>
+# Davy Yann GBAHOU | Gouvernance de la cybersécurité et stratégie internationale
 
-# Davy Yann GBAHOU | Cybersécurité & Stratégie Internationale
+gbahou.com | linkedin.com/in/tr-yann
 
-🌍 **[gbahou.com](https://gbahou.com)** | 💼 **[LinkedIn](https://linkedin.com/in/tr-yann)**
+Version anglaise ci-dessus.
 
-Bienvenue sur mon portfolio GitHub.
+Je travaille dans la gouvernance de la cybersécurité, la gestion des risques, l'architecture de sécurité et la stratégie d'entreprise internationale.
 
-Je suis un stratège en cybersécurité et en affaires, opérant à l'intersection de l'exécution technique et des décisions stratégiques. Je fais le lien entre la Gouvernance, les Risques et la Conformité (Porte A) et la Stratégie d'Entreprise Internationale (Porte B). Mon travail se concentre sur la GRC, la sécurité cloud, l'OT/ICS et l'expansion transfrontalière.
+Depuis dix ans, j'ai piloté la gouvernance de la sécurité d'un groupe industriel coté de plus de 700 collaborateurs répartis sur six sites, accompagné des clients multisectoriels sur le risque, la conformité et la résilience, et travaillé avec la Délégation de l'Union européenne au Togo. Je préside actuellement l'antenne Île-de-France du REJTI-EU.
 
-Pour prouver que la gouvernance de la sécurité et la stratégie internationale ne sont pas qu'une théorie, j'ai construit une série de laboratoires open-source démontrant comment opérationnaliser ces frameworks dans des scénarios réels.
+Je publie des laboratoires open source qui montrent comment les cadres de gouvernance se traduisent en contrôles techniques et en processus opérationnels. Le portfolio couvre la gestion des risques, la sécurité cloud, les opérations de sécurité, la sécurité industrielle, la gestion de crise et l'expansion internationale.
 
-### Domaines d'Expertise
-- **Gouvernance & Risques :** ISO 27001, EBIOS RM, NIS2, DORA, NIST CSF 2.0, PASSI, PSSIE.
-- **Architecture Technique :** AWS, Terraform, Zero Trust (Keycloak), SecOps (Wazuh), DevSecOps.
-- **Industriel :** Modèle Purdue, IEC 62443 (Sécurité OT/ICS).
-- **Stratégie :** Gouvernance transfrontalière, due diligence de sécurité M&A, gestion de crise, analyse PESTEL/TOWS.
+Domaines principaux
+- Gouvernance et risques : ISO 27001, ISO 27005, EBIOS RM, NIS2, DORA, NIST CSF 2.0, PASSI, PSSIE.
+- Architecture et cloud : AWS, Terraform, gestion des identités et des accès, zero trust, opérations de sécurité, DevSecOps.
+- Sécurité industrielle : Modèle Purdue, IEC 62443.
+- Stratégie : gouvernance transfrontalière, due diligence de sécurité en fusion et acquisition, gestion de crise, analyse PESTEL et TOWS.
 
-### Laboratoires en Vedette
-- **[Lab 1 : Gestion des Risques NIS2/DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management)** - Registre des risques automatisé et scanner de conformité Python.
-- **[Lab 2 : Landing Zone Cloud](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone)** - Architecture AWS sécurisée avec garde-fous Terraform.
-- **[Lab 8 : Gestion des Vulnérabilités](https://github.com/tr-yann/lab8-vulnerability-management)** - Briefing exécutif et suivi des remédiations.
-- **[Lab 11 : Sécurité OT/ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture)** - Système de contrôle industriel virtualisé avec segmentation du Modèle Purdue.
-- **[Lab 12 : Gouvernance Internationale](https://github.com/tr-yann/lab12-international-governance-expansion)** - Étude de cas d'expansion stratégique utilisant TOWS et PESTEL.
-- **[Lab 18 : Gestion de Crise](https://github.com/tr-yann/lab18-crisis-management)** - Structure de commandement Or/Argent/Bronze et playbook médiatique.
+Laboratoires sélectionnés
+- Lab 1 : gestion des risques NIS2 et DORA avec contrôles automatisés et analyse quantitative FAIR.
+- Lab 2 : landing zone AWS multi-référentiels avec garde-fous Terraform et correspondances d'assurance cloud.
+- Lab 3 : pipeline de détection et de réponse avec déclaration d'incident multi-réglementaire.
+- Lab 8 : cycle de gestion des vulnérabilités et de remédiation après test d'intrusion.
+- Lab 11 : architecture de sécurité OT et ICS avec segmentation Purdue et correspondance IEC 62443.
+- Lab 12 : cadre de gouvernance internationale et de décision d'expansion stratégique.
+- Lab 18 : gestion de crise et communication exécutive pour incidents majeurs.
+
+Périmètre
+Chaque laboratoire est une implémentation de référence et une étude de cas documentée. Il démontre la conception, le raisonnement, les tests et les preuves, pas un déploiement en production dans une organisation réelle.
 
 </details>
