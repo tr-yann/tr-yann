@@ -14,28 +14,28 @@ My work focuses on making governance operational: translating regulatory obligat
 The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
 ### Governance, risk and assurance
-1. [NIS2 and DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/portfolio/resilience-assurance-2026) — regulatory obligations, enterprise risk, FAIR-oriented analysis and compliance evidence.
-2. [Multi-Framework Cloud Landing Zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/portfolio/resilience-assurance-2026) — AWS architecture, Terraform guardrails and cloud control assurance.
-7. [ISO 27001 Lead Auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/portfolio/resilience-assurance-2026) — audit planning, evidence sampling, control effectiveness and corrective-action verification.
-9. [TOGAF Enterprise Architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/portfolio/resilience-assurance-2026) — architecture governance, decision records and risk-informed design.
-12. [International Governance and Expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/portfolio/resilience-assurance-2026) — cross-border expansion, market uncertainty, operating pressure and workforce sustainability.
-14. [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management/tree/portfolio/resilience-assurance-2026) — portfolio oversight, accountability, investment governance and performance evidence.
+1. [NIS2 and DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/portfolio/hardening-2026) — regulatory obligations, enterprise risk, FAIR-oriented analysis and compliance evidence.
+2. [Multi-Framework Cloud Landing Zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/portfolio/hardening-2026) — AWS architecture, Terraform guardrails and cloud control assurance.
+7. [ISO 27001 Lead Auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/portfolio/hardening-2026) — audit planning, evidence sampling, control effectiveness and corrective-action verification.
+9. [TOGAF Enterprise Architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/portfolio/hardening-2026) — architecture governance, decision records and risk-informed design.
+12. [International Governance and Expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/portfolio/hardening-2026) — cross-border expansion, market uncertainty, operating pressure and workforce sustainability.
+14. [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management/tree/portfolio/hardening-2026) — portfolio oversight, accountability, investment governance and performance evidence.
 
 ### Security engineering and operations
-3. [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/portfolio/resilience-assurance-2026) — security monitoring, incident response and regulatory reporting.
-4. [Secure DevSecOps Pipeline](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/tree/portfolio/resilience-assurance-2026) — CI/CD security, SAST, container controls and release assurance. The deliberately vulnerable sample is retained as a controlled test fixture; the secure runtime path is separate.
-5. [Zero Trust and IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/portfolio/resilience-assurance-2026) — identity lifecycle, service authentication, privileged access and access assurance.
-6. [Threat Intelligence Pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/portfolio/resilience-assurance-2026) — intelligence ingestion, IOC validation, confidence, expiry and operational handling.
-8. [Vulnerability Management](https://github.com/tr-yann/lab8-vulnerability-management/tree/portfolio/resilience-assurance-2026) — vulnerability triage, remediation, exception governance and retesting.
-16. [Cloud Security Posture](https://github.com/tr-yann/lab16-cloud-security-posture/tree/portfolio/resilience-assurance-2026) — cloud misconfiguration detection, guarded remediation and change assurance.
-17. [Software Supply Chain Security](https://github.com/tr-yann/lab17-software-supply-chain-security/tree/portfolio/resilience-assurance-2026) — provenance, SBOM, dependency risk and trusted build practices.
+3. [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/portfolio/hardening-2026) — security monitoring, incident response and regulatory reporting.
+4. [Secure DevSecOps Pipeline](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/tree/portfolio/hardening-2026) — CI/CD security, SAST, container controls and release assurance. The deliberately vulnerable sample is retained as a controlled test fixture; the secure runtime path is separate.
+5. [Zero Trust and IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/portfolio/hardening-2026) — identity lifecycle, service authentication, privileged access and access assurance.
+6. [Threat Intelligence Pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/portfolio/hardening-2026) — intelligence ingestion, IOC validation, confidence, expiry and operational handling.
+8. [Vulnerability Management](https://github.com/tr-yann/lab8-vulnerability-management/tree/portfolio/hardening-2026) — vulnerability triage, remediation, exception governance and retesting.
+16. [Cloud Security Posture](https://github.com/tr-yann/lab16-cloud-security-posture/tree/portfolio/hardening-2026) — cloud misconfiguration detection, guarded remediation and change assurance.
+17. [Software Supply Chain Security](https://github.com/tr-yann/lab17-software-supply-chain-security/tree/portfolio/hardening-2026) — provenance, SBOM, dependency risk and trusted build practices.
 
 ### Industrial security, privacy and crisis resilience
-10. [Cyber Diplomacy and Attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/portfolio/resilience-assurance-2026) — evidence-led technical attribution, confidence and legal/political context.
-11. [OT and ICS Security Architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/portfolio/resilience-assurance-2026) — Purdue segmentation, IEC 62443 concepts, safety constraints and recovery.
-13. [Data Privacy Governance](https://github.com/tr-yann/lab13-data-privacy-governance/tree/portfolio/resilience-assurance-2026) — accountability, DPIA, records of processing and data-transfer governance.
-15. [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/portfolio/resilience-assurance-2026) — deterministic, rule-based decision systems and governance safeguards; this laboratory does not implement AI or machine learning.
-18. [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/portfolio/resilience-assurance-2026) — business impact, crisis roles, communications, recovery objectives and exercise evidence.
+10. [Cyber Diplomacy and Attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/portfolio/hardening-2026) — evidence-led technical attribution, confidence and legal/political context.
+11. [OT and ICS Security Architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/portfolio/hardening-2026) — Purdue segmentation, IEC 62443 concepts, safety constraints and recovery.
+13. [Data Privacy Governance](https://github.com/tr-yann/lab13-data-privacy-governance/tree/portfolio/hardening-2026) — accountability, DPIA, records of processing and data-transfer governance.
+15. [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/portfolio/hardening-2026) — deterministic, rule-based decision systems and governance safeguards; this laboratory does not implement AI or machine learning.
+18. [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/portfolio/hardening-2026) — business impact, crisis roles, communications, recovery objectives and exercise evidence.
 
 ## Methods and frameworks
 
@@ -72,28 +72,28 @@ Je m'attache à rendre la gouvernance opérationnelle : traduire les obligations
 Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
 ### Gouvernance, risques et assurance
-1. [Gestion des risques NIS2 et DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/portfolio/resilience-assurance-2026) — obligations réglementaires, risques d'entreprise, analyse inspirée de FAIR et preuves de conformité.
-2. [Landing zone cloud multi-référentiels](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/portfolio/resilience-assurance-2026) — architecture AWS, garde-fous Terraform et assurance des contrôles cloud.
-7. [Audit Lead Auditor ISO 27001](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/portfolio/resilience-assurance-2026) — planification d'audit, échantillonnage des preuves, efficacité des contrôles et vérification des actions correctives.
-9. [Architecture d'entreprise TOGAF](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/portfolio/resilience-assurance-2026) — gouvernance d'architecture, décisions documentées et conception tenant compte des risques.
-12. [Gouvernance internationale et expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/portfolio/resilience-assurance-2026) — expansion transfrontalière, incertitude des marchés, pression opérationnelle et durabilité du travail.
-14. [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management/tree/portfolio/resilience-assurance-2026) — supervision de portefeuille, responsabilités, gouvernance des investissements et preuves de performance.
+1. [Gestion des risques NIS2 et DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/portfolio/hardening-2026) — obligations réglementaires, risques d'entreprise, analyse inspirée de FAIR et preuves de conformité.
+2. [Landing zone cloud multi-référentiels](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/portfolio/hardening-2026) — architecture AWS, garde-fous Terraform et assurance des contrôles cloud.
+7. [Audit Lead Auditor ISO 27001](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/portfolio/hardening-2026) — planification d'audit, échantillonnage des preuves, efficacité des contrôles et vérification des actions correctives.
+9. [Architecture d'entreprise TOGAF](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/portfolio/hardening-2026) — gouvernance d'architecture, décisions documentées et conception tenant compte des risques.
+12. [Gouvernance internationale et expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/portfolio/hardening-2026) — expansion transfrontalière, incertitude des marchés, pression opérationnelle et durabilité du travail.
+14. [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management/tree/portfolio/hardening-2026) — supervision de portefeuille, responsabilités, gouvernance des investissements et preuves de performance.
 
 ### Ingénierie et opérations de sécurité
-3. [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/portfolio/resilience-assurance-2026) — supervision de sécurité, réponse aux incidents et reporting réglementaire.
-4. [Pipeline DevSecOps sécurisé](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/tree/portfolio/resilience-assurance-2026) — sécurité CI/CD, SAST, contrôles des conteneurs et assurance des mises en production. L'échantillon volontairement vulnérable est conservé comme fixture de test contrôlée ; le chemin d'exécution sécurisé est séparé.
-5. [Zero Trust et IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/portfolio/resilience-assurance-2026) — cycle de vie des identités, authentification des services, accès privilégiés et assurance des accès.
-6. [Pipeline de renseignement sur les menaces](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/portfolio/resilience-assurance-2026) — ingestion du renseignement, validation des IOC, niveau de confiance, expiration et traitement opérationnel.
-8. [Gestion des vulnérabilités](https://github.com/tr-yann/lab8-vulnerability-management/tree/portfolio/resilience-assurance-2026) — qualification, remédiation, gouvernance des dérogations et contre-tests.
-16. [Posture de sécurité cloud](https://github.com/tr-yann/lab16-cloud-security-posture/tree/portfolio/resilience-assurance-2026) — détection des mauvaises configurations, remédiation encadrée et assurance des changements.
-17. [Sécurité de la chaîne d'approvisionnement logicielle](https://github.com/tr-yann/lab17-software-supply-chain-security/tree/portfolio/resilience-assurance-2026) — provenance, SBOM, risques liés aux dépendances et pratiques de build de confiance.
+3. [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/portfolio/hardening-2026) — supervision de sécurité, réponse aux incidents et reporting réglementaire.
+4. [Pipeline DevSecOps sécurisé](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/tree/portfolio/hardening-2026) — sécurité CI/CD, SAST, contrôles des conteneurs et assurance des mises en production. L'échantillon volontairement vulnérable est conservé comme fixture de test contrôlée ; le chemin d'exécution sécurisé est séparé.
+5. [Zero Trust et IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/portfolio/hardening-2026) — cycle de vie des identités, authentification des services, accès privilégiés et assurance des accès.
+6. [Pipeline de renseignement sur les menaces](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/portfolio/hardening-2026) — ingestion du renseignement, validation des IOC, niveau de confiance, expiration et traitement opérationnel.
+8. [Gestion des vulnérabilités](https://github.com/tr-yann/lab8-vulnerability-management/tree/portfolio/hardening-2026) — qualification, remédiation, gouvernance des dérogations et contre-tests.
+16. [Posture de sécurité cloud](https://github.com/tr-yann/lab16-cloud-security-posture/tree/portfolio/hardening-2026) — détection des mauvaises configurations, remédiation encadrée et assurance des changements.
+17. [Sécurité de la chaîne d'approvisionnement logicielle](https://github.com/tr-yann/lab17-software-supply-chain-security/tree/portfolio/hardening-2026) — provenance, SBOM, risques liés aux dépendances et pratiques de build de confiance.
 
 ### Sécurité industrielle, confidentialité et résilience de crise
-10. [Cyberdiplomatie et attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/portfolio/resilience-assurance-2026) — attribution technique fondée sur les preuves, niveau de confiance et contexte juridique et politique.
-11. [Architecture de sécurité OT et ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/portfolio/resilience-assurance-2026) — segmentation Purdue, concepts IEC 62443, contraintes de sûreté et reprise.
-13. [Gouvernance de la protection des données](https://github.com/tr-yann/lab13-data-privacy-governance/tree/portfolio/resilience-assurance-2026) — responsabilité, AIPD, registre des traitements et gouvernance des transferts.
-15. [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/portfolio/resilience-assurance-2026) — systèmes de décision déterministes fondés sur des règles et garanties de gouvernance ; ce laboratoire ne met en œuvre ni IA ni apprentissage automatique.
-18. [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/portfolio/resilience-assurance-2026) — analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.
+10. [Cyberdiplomatie et attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/portfolio/hardening-2026) — attribution technique fondée sur les preuves, niveau de confiance et contexte juridique et politique.
+11. [Architecture de sécurité OT et ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/portfolio/hardening-2026) — segmentation Purdue, concepts IEC 62443, contraintes de sûreté et reprise.
+13. [Gouvernance de la protection des données](https://github.com/tr-yann/lab13-data-privacy-governance/tree/portfolio/hardening-2026) — responsabilité, AIPD, registre des traitements et gouvernance des transferts.
+15. [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/portfolio/hardening-2026) — systèmes de décision déterministes fondés sur des règles et garanties de gouvernance ; ce laboratoire ne met en œuvre ni IA ni apprentissage automatique.
+18. [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/portfolio/hardening-2026) — analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.
 
 ## Méthodes et référentiels
 
