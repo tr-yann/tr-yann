@@ -31,8 +31,9 @@ REPOSITORIES = [
 ]
 
 INFO_SUFFIXES = {".md", ".mdx", ".rst", ".txt", ".adoc", ".html", ".yml", ".yaml"}
+FORBIDDEN_ACRONYMS = re.compile(r"\b(?:AI|IA)\b")
 FORBIDDEN_TERMS = re.compile(
-    r"\b(?:AI|IA|artificial intelligence|machine learning|deep learning|"
+    r"\b(?:artificial intelligence|machine learning|deep learning|"
     r"generative AI|large language models?|LLM|ChatGPT|OpenAI|Copilot|"
     r"neural networks?)\b",
     re.IGNORECASE,
@@ -70,7 +71,7 @@ def scan_file(repository: str, root: Path, path: Path) -> list[str]:
     errors = []
     relative = path.relative_to(root)
     for line_number, line in enumerate(content.splitlines(), start=1):
-        if FORBIDDEN_TERMS.search(line):
+        if FORBIDDEN_ACRONYMS.search(line) or FORBIDDEN_TERMS.search(line):
             errors.append(f"{repository}/{relative}:{line_number}: prohibited terminology")
         if TYPOGRAPHIC_DASHES.search(line):
             errors.append(f"{repository}/{relative}:{line_number}: typographic dash")
