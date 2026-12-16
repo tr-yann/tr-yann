@@ -22,10 +22,10 @@ The laboratories combine governance frameworks, technical controls, automation, 
 14. [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) — portfolio oversight, accountability, investment governance and performance evidence.
 
 ### Security engineering and operations
-3. [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) — security monitoring, incident response and regulatory reporting.
+3. [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) — Wazuh monitoring, phishing-threat detection, incident response and regulatory reporting.
 4. [Secure DevSecOps Pipeline](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/tree/main) — CI/CD security, SAST, container controls and release assurance. The deliberately vulnerable sample is retained as a controlled test fixture; the secure runtime path is separate.
-5. [Zero Trust and IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/main) — identity lifecycle, service authentication, privileged access and access assurance.
-6. [Threat Intelligence Pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/main) — intelligence ingestion, IOC validation, confidence, expiry and operational handling.
+5. [Zero Trust and IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/main) — identity lifecycle, service-account authentication, privileged access and phishing-resistant access controls.
+6. [Threat Intelligence Pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/main) — MISP intelligence ingestion, authorised BBOT OSINT discovery, IOC validation, confidence, expiry and operational handling.
 8. [Vulnerability Management](https://github.com/tr-yann/lab8-vulnerability-management/tree/main) — vulnerability triage, remediation, exception governance and retesting.
 16. [Cloud Security Posture](https://github.com/tr-yann/lab16-cloud-security-posture/tree/main) — cloud misconfiguration detection, guarded remediation and change assurance.
 17. [Software Supply Chain Security](https://github.com/tr-yann/lab17-software-supply-chain-security/tree/main) — provenance, SBOM, dependency risk and trusted build practices.
@@ -80,10 +80,10 @@ Les laboratoires associent référentiels de gouvernance, contrôles techniques,
 14. [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) — supervision de portefeuille, responsabilités, gouvernance des investissements et preuves de performance.
 
 ### Ingénierie et opérations de sécurité
-3. [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) — supervision de sécurité, réponse aux incidents et reporting réglementaire.
+3. [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) — supervision Wazuh, détection des menaces d'hameçonnage, réponse aux incidents et reporting réglementaire.
 4. [Pipeline DevSecOps sécurisé](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/tree/main) — sécurité CI/CD, SAST, contrôles des conteneurs et assurance des mises en production. L'échantillon volontairement vulnérable est conservé comme fixture de test contrôlée ; le chemin d'exécution sécurisé est séparé.
-5. [Zero Trust et IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/main) — cycle de vie des identités, authentification des services, accès privilégiés et assurance des accès.
-6. [Pipeline de renseignement sur les menaces](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/main) — ingestion du renseignement, validation des IOC, niveau de confiance, expiration et traitement opérationnel.
+5. [Zero Trust et IAM](https://github.com/tr-yann/lab5-zero-trust-iam/tree/main) — cycle de vie des identités, authentification des comptes de service, accès privilégiés et contrôles résistants à l'hameçonnage.
+6. [Pipeline de renseignement sur les menaces](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/tree/main) — ingestion MISP du renseignement, découverte OSINT autorisée avec BBOT, validation des IOC, niveau de confiance, expiration et traitement opérationnel.
 8. [Gestion des vulnérabilités](https://github.com/tr-yann/lab8-vulnerability-management/tree/main) — qualification, remédiation, gouvernance des dérogations et contre-tests.
 16. [Posture de sécurité cloud](https://github.com/tr-yann/lab16-cloud-security-posture/tree/main) — détection des mauvaises configurations, remédiation encadrée et assurance des changements.
 17. [Sécurité de la chaîne d'approvisionnement logicielle](https://github.com/tr-yann/lab17-software-supply-chain-security/tree/main) — provenance, SBOM, risques liés aux dépendances et pratiques de build de confiance.
