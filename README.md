@@ -98,7 +98,7 @@ Les laboratoires associent référentiels de gouvernance, contrôles techniques,
 10. [Cyberdiplomatie et attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/main) : attribution technique fondée sur les preuves, niveau de confiance et contexte juridique et politique.
 11. [Architecture de sécurité OT et ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/main) : segmentation Purdue, concepts IEC 62443, contraintes de sûreté et reprise.
 13. [Gouvernance de la protection des données](https://github.com/tr-yann/lab13-data-privacy-governance/tree/main) : responsabilité, AIPD, registre des traitements et gouvernance des transferts.
-15. [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : systèmes de décision déterministes fondés sur des règles et garanties de gouvernance ; ce laboratoire ne met en œuvre ni IA ni apprentissage automatique.
+15. [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : systèmes de décision déterministes fondés sur des règles et garanties de gouvernance .
 18. [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/main) : analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.
 
 ## Méthodes et référentiels
