@@ -37,6 +37,10 @@ The laboratories combine governance frameworks, technical controls, automation, 
 15. [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) — deterministic, rule-based decision systems and governance safeguards; this laboratory does not implement AI or machine learning.
 18. [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/main) — business impact, crisis roles, communications, recovery objectives and exercise evidence.
 
+## Transferable competencies across the 18 labs
+
+- [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES_EN_FR.md) — a capability map connecting the labs, frameworks, sectors and validation levels.
+
 ## Methods and frameworks
 
 ISO/IEC 27001 and 27005 · EBIOS Risk Manager · NIS2 · DORA · NIST Cybersecurity Framework 2.0 · GDPR · IEC 62443 · TOGAF · COBIT · FAIR-informed risk analysis · Zero Trust · cloud security · business continuity and crisis management.
