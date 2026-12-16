@@ -9,7 +9,7 @@ My work focuses on making governance operational: translating regulatory obligat
 
 ## Portfolio at a glance
 
-**18 applied laboratories · English and French documentation · implementation-focused case studies**
+**18 applied laboratories · 9 code-enabled technical labs · 9 governance and strategy case studies · English and French documentation**
 
 The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
@@ -73,7 +73,7 @@ Je m'attache à rendre la gouvernance opérationnelle : traduire les obligations
 
 ## Vue d'ensemble du portfolio
 
-**18 laboratoires appliqués · Documentation en français et en anglais · Études de cas orientées mise en œuvre**
+**18 laboratoires appliqués · 9 laboratoires techniques avec code/configuration exécutable · 9 études de cas en gouvernance et stratégie · Documentation FR/EN**
 
 Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
