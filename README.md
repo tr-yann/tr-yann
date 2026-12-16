@@ -113,6 +113,8 @@ ISO/IEC 27001 et 27005 · EBIOS Risk Manager · NIS2 · DORA · NIST Cybersecuri
 - Documentation explicite des hypothèses, dérogations, risques résiduels et contraintes opérationnelles.
 - Prise en compte de la sûreté dans les environnements industriels et des fixtures de test de sécurité contrôlées.
 
+- [Matrice de validation et des preuves du portefeuille (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX_EN_FR.md) — distinction, laboratoire par laboratoire, entre artefacts exécutables, contrôles automatisés, preuves d'exécution, livrables analytiques et limites des validations externes.
+
 **Périmètre et validation :** ces dépôts sont des implémentations de référence et des études de cas documentées, et ne constituent pas des déclarations de déploiement en production. Les résultats des workflows s'appliquent aux branches et commits indiqués dans GitHub Actions. Les déploiements cloud réels, intégrations d'entreprise et exercices opérationnels de reprise nécessitent des environnements, autorisations et tests de réception distincts.
 
 </details>
