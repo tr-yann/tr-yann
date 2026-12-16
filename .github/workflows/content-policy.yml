@@ -19,6 +19,7 @@ jobs:
   audit:
     name: Audit public portfolio documentation
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
