@@ -41,6 +41,8 @@ The laboratories combine governance frameworks, technical controls, automation, 
 
 - [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES_EN_FR.md) — a capability map connecting the labs, frameworks, sectors and validation levels.
 
+- [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX_EN_FR.md) — a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.
+
 ## Methods and frameworks
 
 ISO/IEC 27001 and 27005 · EBIOS Risk Manager · NIS2 · DORA · NIST Cybersecurity Framework 2.0 · GDPR · IEC 62443 · TOGAF · COBIT · FAIR-informed risk analysis · Zero Trust · cloud security · business continuity and crisis management.
