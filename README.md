@@ -122,3 +122,5 @@ La documentation fait l'objet de contrôles automatiques de cohérence terminolo
 **Périmètre et validation :** ces dépôts sont des implémentations de référence et des études de cas documentées, et ne constituent pas des déclarations de déploiement en production. Les résultats des workflows s'appliquent aux branches et commits indiqués dans GitHub Actions. Les déploiements cloud réels, intégrations d'entreprise et exercices opérationnels de reprise nécessitent des environnements, autorisations et tests de réception distincts.
 
 </details>
+
+The 18 public laboratories include bilingual English and French documentation, with scope and evidence limitations stated in each relevant project.
