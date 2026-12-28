@@ -2,13 +2,13 @@
 
 ## Purpose and assurance boundary
 
-This is a time-stamped, read-only verification snapshot of the 18 existing laboratory repositories. It verifies repository visibility, default-branch README retrieval and the latest commit's GitHub Actions push-run result available through the connected GitHub integration. It is not a full technical audit, code review, penetration test, independent assessment, live deployment validation or confirmation of client/production outcomes.
+This is a time-stamped, read-only verification snapshot of the original 18 laboratory repositories, captured before Labs 19 and 20 were published as standalone repositories. It is historical baseline evidence, not the current portfolio inventory. It verifies repository visibility, default-branch README retrieval and the latest commit's GitHub Actions push-run result available through the connected GitHub integration. It is not a full technical audit, code review, penetration test, independent assessment, live deployment validation or confirmation of client/production outcomes.
 
 ## Portfolio-wide results
 
 | Check | Result | Meaning |
 |---|---:|---|
-| Expected laboratory repositories visible under tr-yann | 18/18 | All 18 named repositories were returned by the repository listing. |
+| Original laboratory repositories visible under tr-yann | 18/18 | All 18 named repositories were returned by the repository listing. |
 | Default-branch README successfully retrieved | 18/18 | Each repository's README.md was fetched from its default branch. |
 | Latest commit push quality workflow completed successfully | 18/18 | The newest commit returned by GitHub commit search for each repository had a completed, successful "Repository quality" workflow run. |
 | Source-validation jobs | 18/18 | Every repository quality run returned a completed, successful source-validation job. |
