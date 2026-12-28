@@ -124,3 +124,10 @@ Utiliser les libellés suivants pour décrire le travail du portefeuille :
 - **Assurance en production :** déploiement et efficacité des contrôles évalués dans un environnement de production autorisé.
 
 Un dépôt peut présenter une conception technique solide et des contrôles automatisés sans disposer de preuves d'intégration externe, d'exercice opérationnel ou de production. Il s'agit d'activités d'assurance distinctes.
+
+
+## Language naming and content parity
+
+**English:** All 20 laboratories use `.en.md` for English-only documents, `.fr.md` for French-only documents and `.en-fr.md` for genuinely bilingual documents. Each repository keeps a short bilingual `README.md` index. The full overview is stored in `README.en-fr.md` for Labs 01 to 18, and in `README.en.md` plus `README.fr.md` for Labs 19 and 20. Internal links, automated test references and quality validators were updated to the same convention. Temporary migration files and workflows were removed after use. The full rule set is in [the bilingual naming standard](PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md).
+
+**Français :** Les 20 laboratoires utilisent `.en.md` pour les documents en anglais, `.fr.md` pour les documents en français et `.en-fr.md` pour les documents réellement bilingues. Chaque dépôt conserve un index bilingue concis dans `README.md`. La présentation complète est placée dans `README.en-fr.md` pour les laboratoires 01 à 18, et dans `README.en.md` ainsi que `README.fr.md` pour les laboratoires 19 et 20. Les liens internes, les références utilisées par les tests automatisés et les validateurs qualité suivent désormais cette même convention. Les fichiers et workflows temporaires de migration ont été supprimés après utilisation. Les règles complètes figurent dans [la convention bilingue de nommage](PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md).
