@@ -21,7 +21,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | Lab | Repository | Mapping on main | Advanced implementation status in this phase |
 |---|---|---:|---|
 | 01 | NIS2/DORA Risk Management | Verified | Risk-register governance assurance added: score reconciliation, residual risk, treatment governance, appetite escalation and validation of all 30 register entries. PR #9 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
-| 02 | Cloud Landing Zone | Verified | KMS-backed S3 and CloudTrail log encryption, key rotation, scoped CloudTrail key access and TLS-only bucket transport proposed in PR #10; CI remediation in progress after mock-provider ARN issue. Live AWS validation not performed. |
+| 02 | Cloud Landing Zone | Verified | KMS-backed S3 and CloudTrail log encryption, automatic key rotation, scoped CloudTrail key access and TLS-only bucket transport merged in PR #10 after Terraform tests and secret scan passed. Live AWS validation not performed. |
 | 03 | Detection and Response | Verified | Static Wazuh custom-rule assurance, severity/group/MITRE/correlation validation and fail-closed illustrative response gates (IP validation, allowlist, reputation lookup, human approval, temporary block and rollback) merged in PR #9. CI and secret scan passed; no production firewall integration. |
 | 04 | DevSecOps | Verified | Existing secure pipeline and isolated vulnerable fixture preserved. Local five-pathway mapping tailored and merged. |
 | 05 | Zero Trust IAM | Verified | Keycloak scanner now requires HTTPS for non-loopback hosts and fails closed on repeated/duplicate pagination pages, malformed resources and excessive pagination. PR #10 merged after CI and secret scan passed. Direct group-membership scope retained; no live Keycloak validation. |
@@ -93,6 +93,15 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Bilingual methodology and assumptions.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab14-it-governance-program-management/pull/10
 
+
+### Lab 02 — KMS-backed audit-log archive
+- Dedicated customer-managed KMS key with automatic rotation and a 30-day deletion recovery window.
+- CloudTrail log-file encryption and S3 default encryption use the dedicated key.
+- CloudTrail key access scoped to the expected source account and trail ARN.
+- S3 bucket policy denies non-TLS transport; existing versioning, Block Public Access and CloudTrail integrity validation remain.
+- Terraform mock-provider tests cover key rotation, key window, key alias, KMS encryption and transport policy.
+- PR #10 merged after Terraform source validation/tests and secret scan passed: https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/pull/10
+- No live AWS deployment, CloudTrail delivery test or operational recovery validation is claimed.
 
 ### Lab 03 — Detection engineering and response assurance
 - Static validation of custom Wazuh rules, including XML validity, unique rule IDs, severity, description, groups, MITRE references, correlation thresholds and field declarations.
