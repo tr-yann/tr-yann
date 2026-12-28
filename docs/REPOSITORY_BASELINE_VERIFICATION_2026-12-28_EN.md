@@ -1,4 +1,4 @@
-# Repository Baseline Verification — 28 December 2026
+# Repository Baseline Verification - 28 December 2026
 
 ## Purpose and assurance boundary
 
@@ -18,24 +18,24 @@ This is a time-stamped, read-only verification snapshot of the 18 existing labor
 ## Repository-by-repository verification
 
 | Lab | Repository | README | Latest push quality run |
-| 01 | [lab1-nis2-dora-risk-management](https://github.com/tr-yann/lab1-nis2-dora-risk-management) | Retrieved | Completed — success |
-| 02 | [lab2-multiframework-cloud-landing-zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone) | Retrieved | Completed — success |
-| 03 | [lab3-detection-response-reporting](https://github.com/tr-yann/lab3-detection-response-reporting) | Retrieved | Completed — success |
-| 04 | [lab4-secure-devsecops-pipeline](https://github.com/tr-yann/lab4-secure-devsecops-pipeline) | Retrieved | Completed — success |
-| 05 | [lab5-zero-trust-iam](https://github.com/tr-yann/lab5-zero-trust-iam) | Retrieved | Completed — success |
-| 06 | [lab6-threat-intelligence-pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline) | Retrieved | Completed — success |
-| 07 | [lab7-iso27001-lead-auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor) | Retrieved | Completed — success |
-| 08 | [lab8-vulnerability-management](https://github.com/tr-yann/lab8-vulnerability-management) | Retrieved | Completed — success |
-| 09 | [lab9-togaf-enterprise-architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture) | Retrieved | Completed — success |
-| 10 | [lab10-cyber-diplomacy-attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution) | Retrieved | Completed — success |
-| 11 | [lab11-ot-ics-security-architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture) | Retrieved | Completed — success |
-| 12 | [lab12-international-governance-expansion](https://github.com/tr-yann/lab12-international-governance-expansion) | Retrieved | Completed — success |
-| 13 | [lab13-data-privacy-governance](https://github.com/tr-yann/lab13-data-privacy-governance) | Retrieved | Completed — success |
-| 14 | [lab14-it-governance-program-management](https://github.com/tr-yann/lab14-it-governance-program-management) | Retrieved | Completed — success |
-| 15 | [lab15-algorithmic-governance](https://github.com/tr-yann/lab15-algorithmic-governance) | Retrieved | Completed — success |
-| 16 | [lab16-cloud-security-posture](https://github.com/tr-yann/lab16-cloud-security-posture) | Retrieved | Completed — success |
-| 17 | [lab17-software-supply-chain-security](https://github.com/tr-yann/lab17-software-supply-chain-security) | Retrieved | Completed — success |
-| 18 | [lab18-crisis-management](https://github.com/tr-yann/lab18-crisis-management) | Retrieved | Completed — success |
+| 01 | [lab1-nis2-dora-risk-management](https://github.com/tr-yann/lab1-nis2-dora-risk-management) | Retrieved | Completed - success |
+| 02 | [lab2-multiframework-cloud-landing-zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone) | Retrieved | Completed - success |
+| 03 | [lab3-detection-response-reporting](https://github.com/tr-yann/lab3-detection-response-reporting) | Retrieved | Completed - success |
+| 04 | [lab4-secure-devsecops-pipeline](https://github.com/tr-yann/lab4-secure-devsecops-pipeline) | Retrieved | Completed - success |
+| 05 | [lab5-zero-trust-iam](https://github.com/tr-yann/lab5-zero-trust-iam) | Retrieved | Completed - success |
+| 06 | [lab6-threat-intelligence-pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline) | Retrieved | Completed - success |
+| 07 | [lab7-iso27001-lead-auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor) | Retrieved | Completed - success |
+| 08 | [lab8-vulnerability-management](https://github.com/tr-yann/lab8-vulnerability-management) | Retrieved | Completed - success |
+| 09 | [lab9-togaf-enterprise-architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture) | Retrieved | Completed - success |
+| 10 | [lab10-cyber-diplomacy-attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution) | Retrieved | Completed - success |
+| 11 | [lab11-ot-ics-security-architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture) | Retrieved | Completed - success |
+| 12 | [lab12-international-governance-expansion](https://github.com/tr-yann/lab12-international-governance-expansion) | Retrieved | Completed - success |
+| 13 | [lab13-data-privacy-governance](https://github.com/tr-yann/lab13-data-privacy-governance) | Retrieved | Completed - success |
+| 14 | [lab14-it-governance-program-management](https://github.com/tr-yann/lab14-it-governance-program-management) | Retrieved | Completed - success |
+| 15 | [lab15-algorithmic-governance](https://github.com/tr-yann/lab15-algorithmic-governance) | Retrieved | Completed - success |
+| 16 | [lab16-cloud-security-posture](https://github.com/tr-yann/lab16-cloud-security-posture) | Retrieved | Completed - success |
+| 17 | [lab17-software-supply-chain-security](https://github.com/tr-yann/lab17-software-supply-chain-security) | Retrieved | Completed - success |
+| 18 | [lab18-crisis-management](https://github.com/tr-yann/lab18-crisis-management) | Retrieved | Completed - success |
 
 Lab 04 additionally returned a completed, successful "Secure DevSecOps Pipeline" run.
 
@@ -49,7 +49,7 @@ Lab 04 additionally returned a completed, successful "Secure DevSecOps Pipeline"
 
 ## Non-dilution and scope constraints
 
-All future work must preserve existing advanced capabilities and add technical depth, analytical rigour, assurance quality, reproducibility or decision usefulness. No laboratory may be downgraded to an introductory tutorial. No AI, machine learning, LLM or model-based decision systems are to be introduced. Lab 15 remains strictly deterministic and rule-based.
+All future work must preserve existing advanced capabilities and add technical depth, analytical rigour, assurance quality, reproducibility or decision usefulness. No laboratory may be downgraded to an introductory tutorial. No automated decision systems, opaque automated decision systems, opaque automated decision systems or model-based decision systems are to be introduced. Lab 15 remains strictly deterministic and rule-based.
 
 ## Next assurance actions
 
@@ -58,7 +58,7 @@ All future work must preserve existing advanced capabilities and add technical d
 - Validate selected integrations in isolated, authorised environments (AWS, Keycloak, MISP and OT/ICS simulation) and record exact evidence.
 - Run a documented tabletop with participants for Lab 18.
 - Obtain independent human review of architecture, code and governance deliverables.
-- Complete customer/partner/field validation for the Lab 12 France–Côte d'Ivoire case.
+- Complete customer/partner/field validation for the Lab 12 France-Côte d'Ivoire case.
 - Create standalone Lab 19 and Lab 20 repositories once repository-creation permission is available through an authorised GitHub interface.
 
 ## Verification method
