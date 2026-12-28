@@ -28,7 +28,7 @@ Les cinq parcours de valorisation sont les suivants :
 | **Exploratoire** | Application future plausible qui reste à valider. |
 | **N/A** | Aucune application directe crédible. La limite doit être expliquée. |
 
-Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif exige une contribution définie et un renvoi cohérent. Un niveau Exploratoire ne constitue pas une compétence achevée. Les laboratoires 19 et 20 restent proposés tant que leurs dépôts autonomes ne sont pas créés et publiés.
+Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif exige une contribution définie et un renvoi cohérent. Un niveau Exploratoire ne constitue pas une compétence achevée. Les laboratoires 19 et 20 sont désormais des dépôts autonomes actifs. Leur état d'implémentation et de validation figure dans le registre d'exécution.
 
 ## 3. Matrice d'applicabilité des 20 laboratoires
 
@@ -52,8 +52,8 @@ Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif e
 | 16 Cloud Security Posture | A | Principal | Principal | Contributif | Contributif | Contributif |
 | 17 Sécurité de la chaîne logicielle | A | Principal | Principal | Contributif | Contributif | Contributif |
 | 18 Gestion de crise | A / B | Principal | Principal | Principal | Principal | Principal |
-| 19 M&A et corporate development (proposé) | B / A contributive | Principal | Principal | Principal | Contributif | Principal |
-| 20 Géopolitique et risque pays (proposé) | B / A contributive | Principal | Principal | Principal | Principal | Principal |
+| 19 M&A et corporate development | B / A contributive | Principal | Principal | Principal | Contributif | Principal |
+| 20 Géopolitique et risque pays | B / A contributive | Principal | Principal | Principal | Principal | Principal |
 
 ## 4. Livrables attendus par laboratoire et par parcours
 
