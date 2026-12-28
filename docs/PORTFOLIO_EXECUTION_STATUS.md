@@ -155,6 +155,13 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab15-algorithmic-governance/pull/10
 - Digests are not signatures or trusted timestamps; production needs authenticated identity and immutable external logging. The system remains strictly deterministic and rule-based.
 
+### Lab 18 — Crisis decision-log and recovery-gate assurance
+- Added a deterministic validator for unique decision IDs, timezone-aware timestamps, evidence, uncertainty, impact, authority, action owner, deadline, dependency, review trigger and approval status.
+- Conducted-exercise records require participant/facilitator metadata, after-action review and six recovery acceptance gates with owners and evidence references.
+- Design-only packs are explicitly distinguished from conducted exercises; untested or failed gates prevent executive-readiness status.
+- PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab18-crisis-management/pull/10
+- The validator does not declare a real service recovered or accept residual risk.
+
 ## Cross-pathway packages published
 
 - [Employment Positioning and Case Studies](EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): separate Door A and Door B propositions, interview cases, CV hierarchy and evidence discipline. Door A uses verified industrial CISO experience; Door B is explicitly portfolio-led.
