@@ -302,3 +302,12 @@ The rename was structural only. Existing technical content, implementation, test
 
 
 The final language contract is now enforced in every laboratory repository. Each laboratory has an automated test for its bilingual README index and canonical language suffixes. Labs 19 and 20 additionally test that every combined `.en-fr.md` specification includes both English and French content markers. The repository quality workflows continue to validate local Markdown links and English/French document pairs where that validator is configured.
+
+
+## Main README and final documentation alignment
+
+The root `README.md` now includes a complete numbered index of all 20 active laboratories in English and French, followed by the detailed domain-based descriptions. Lab 15 is explicitly described as deterministic and rule-based, with versioned rules, decision traceability and controlled overrides.
+
+The English-only implementation documents identified during the final naming audit were moved to explicit `.en.md` paths and given matching `.fr.md` counterparts in Labs 01, 02, 03, 04 and 06. The original unsuffixed files were removed only after both language-specific files were published. The remaining repository-level `CHANGELOG.md`, `CONTRIBUTING.md` and `SECURITY.md` files are standard repository metadata entry points; shared technical folders remain language-neutral rather than being given misleading language suffixes.
+
+The EI SaaS repository `tr-yann/davy-yann-gbahou-ei-saas-platform` was rechecked and remains private.
