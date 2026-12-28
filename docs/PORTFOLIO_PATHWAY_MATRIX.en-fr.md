@@ -213,11 +213,11 @@ The matrix is the portfolio-level reference. Each repository must retain a conci
 
 Cette matrice constitue la référence globale du portfolio. Chaque dépôt doit conserver une note locale concise présentant ses propres statuts, périmètre, livrables et limites. Le registre d'exécution demeure la référence pour l'état d'implémentation et de fusion. Les niveaux de parcours ne doivent être modifiés que lorsque les preuves évoluent.
 
-- Master specification: [PORTFOLIO_MASTER_SPEC_EN.md](PORTFOLIO_MASTER_SPEC_EN.md)
-- Execution status: [PORTFOLIO_EXECUTION_STATUS.md](PORTFOLIO_EXECUTION_STATUS.md)
+- Master specification: [PORTFOLIO_MASTER_SPEC.en.md](PORTFOLIO_MASTER_SPEC.en.md)
+- Execution status: [PORTFOLIO_EXECUTION_STATUS.en.md](PORTFOLIO_EXECUTION_STATUS.en.md)
 
 
-**Version française complète :** [Matrice des parcours du portfolio à double identité - Version française](PORTFOLIO_PATHWAY_MATRIX_FR.md).
+**Version française complète :** [Matrice des parcours du portfolio à double identité - Version française](PORTFOLIO_PATHWAY_MATRIX.fr.md).
 
 
 ## Lab 19 and Lab 20 repository links and current evidence
