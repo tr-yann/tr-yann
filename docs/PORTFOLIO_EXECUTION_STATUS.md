@@ -29,7 +29,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
 | 08 | Vulnerability Management | Verified | Deterministic evidence-aware prioritisation engine added with separate inherent/residual scores, mandatory P1 escalation gates, separate evidence coverage and automated tests. PR #9 merged after CI and secret scan passed. |
 | 09 | TOGAF Enterprise Architecture | Verified | Deterministic capability-investment portfolio optimiser added with budget constraints, mandatory initiatives, dependency closure, cycle detection, tie-breaking and automated tests. Local five-pathway mapping tailored and merged. |
-| 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved. Local five-pathway mapping tailored and merged. |
+| 10 | Cyber Diplomacy | Verified | Deterministic evidence-completeness validator proposed in PR #9; distinguishes technical activity, infrastructure, actor clustering, state sponsorship and public attribution, enforces provenance/cut-off/independent-source gates and never produces an automated attribution. CI pending. |
 | 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
 | 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains. Local five-pathway mapping tailored and merged. |
 | 13 | Data Privacy Governance | Verified | Deterministic cross-border transfer assurance engine merged in PR #9 after CI and secret scan passed; mechanism-specific evidence gates, processor/onward-transfer controls, risk escalation and human-review-only outcome. No legal approval is automated. |
@@ -169,6 +169,13 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Generator uses temporary files so an invalid SBOM does not replace the previous output.
 - PR #10 merged after source validation, Grype scan and secret scan passed: https://github.com/tr-yann/lab17-software-supply-chain-security/pull/10
 - Manifest is explicitly unsigned; it is not a digital signature, trusted timestamp or SLSA build attestation.
+
+### Lab 10 — Cyber attribution evidence assurance
+- Added a deterministic evidence-completeness validator distinguishing technical activity, infrastructure relationships, actor clustering, state sponsorship and public attribution.
+- Requires provenance, collection cut-off, integrity, chain of custody, source independence, direction, alternative hypotheses and explicit limitations.
+- State-level claims require at least three independent source groups, intelligence corroboration, legal review and dissenting assessment; public attribution additionally requires an authorised policy-decision reference.
+- PR #9 open pending CI and secret scan: https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/pull/9
+- No confidence score, actor identification, state-responsibility determination or public attribution is automated.
 
 ## Cross-pathway packages published
 
