@@ -1,4 +1,4 @@
-# Doctoral Research Pathways — Door A and Door B / Parcours de recherche doctorale — Portes A et B
+# Doctoral Research Pathways - Door A and Door B / Parcours de recherche doctorale - Portes A et B
 
 **Status:** Research prospectus architecture, not a submitted doctoral proposal, approved protocol, completed literature review or empirical study.  
 **Statut :** Architecture de projets de recherche, et non proposition doctorale soumise, protocole approuvé, revue de littérature achevée ou étude empirique réalisée.
@@ -11,7 +11,7 @@ Le portfolio soutient deux directions doctorales distinctes. Elles partagent un 
 
 ---
 
-## 2. Door A — Industrial cybersecurity governance and cyber-physical resilience
+## 2. Door A - Industrial cybersecurity governance and cyber-physical resilience
 
 ### Working title / Titre provisoire
 
@@ -118,7 +118,7 @@ Un cadre de gouvernance expliquant comment les droits de décision, l'autonomie 
 
 ---
 
-## 3. Door B — International growth governance under geopolitical and institutional uncertainty
+## 3. Door B - International growth governance under geopolitical and institutional uncertainty
 
 ### Working title / Titre provisoire
 
