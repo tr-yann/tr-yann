@@ -24,7 +24,7 @@ Advanced executable prototypes have now been added under `proposed-labs/` in thi
 
 - **Lab 19 - M&A / Corporate Development:** target-screening model with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and enterprise-to-equity bridge; regression tests. Local test execution: 4/4 passed.
 - **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, evidence-coverage threshold and three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 3/3 passed.
-- Both prototypes are deliberately bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. They do not introduce automated decision systems/ML.
+- Both prototypes are deliberately bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. Lab 15 remains strictly rule-based.
 - These files are **staging prototypes inside the central repository**, not the standalone Lab 19 and Lab 20 repositories. The original specifications and issues remain authoritative for the complete deliverables and repository migration.
 
 Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
