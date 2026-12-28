@@ -108,7 +108,7 @@ def main() -> int:
         print("\n".join(errors))
         print(f"\nFAILED: {len(errors)} content-policy finding(s).")
         return 1
-    print("PASSED: no prohibited terminology, typographic dashes or pictographic symbols found.")
+    print("PASSED: no prohibited terminology, typographic dashes, pictographic symbols, decorative separators or non-ASCII symbols found.")
     return 0
 
 
