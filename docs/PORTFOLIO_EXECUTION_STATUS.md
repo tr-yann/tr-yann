@@ -32,11 +32,11 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved. Local five-pathway mapping tailored and merged. |
 | 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
 | 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains. Local five-pathway mapping tailored and merged. |
-| 13 | Data Privacy Governance | Verified | Deterministic cross-border transfer assurance engine proposed in PR #9 with mechanism-specific evidence gates, onward-transfer/processor controls, risk escalation and human-review-only outcome; CI pending. No legal approval is automated. |
+| 13 | Data Privacy Governance | Verified | Deterministic cross-border transfer assurance engine merged in PR #9 after CI and secret scan passed; mechanism-specific evidence gates, processor/onward-transfer controls, risk escalation and human-review-only outcome. No legal approval is automated. |
 | 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged. Local five-pathway mapping tailored and merged. |
-| 15 | Deterministic Governance | Verified | Deterministic rule-based scope preserved; no model-based decision systems. Local five-pathway mapping tailored and merged; CI explicitly guards the repository's deterministic scope. |
+| 15 | Deterministic Governance | Verified | Versioned deterministic rules engine merged in PR #10: exact predicates, mandatory-rule precedence, conflict-to-review, no-match-to-review, time-bound authorised overrides and SHA-256 decision trace. CI and secret scan passed. No statistical/model-based decision systems. |
 | 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved. Local five-pathway mapping tailored and merged. |
-| 17 | Software Supply Chain Security | Verified | Existing SBOM and vulnerability gate baseline preserved. Local five-pathway mapping tailored and merged. |
+| 17 | Software Supply Chain Security | Verified | CycloneDX structural validator and image-bound SBOM SHA-256 manifest proposed in PR #10; CI pending. Manifest is explicitly unsigned and not an attestation. |
 | 18 | Crisis Management | Verified | Existing crisis governance and exercise-design baseline preserved. Local five-pathway mapping tailored and merged. |
 
 ## New advanced implementation delivered
@@ -132,6 +132,23 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Bilingual methodology and regression tests.
 - PR #9 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab8-vulnerability-management/pull/9
 - Ordinal inputs are management judgements, not calibrated probabilities or automated risk acceptance.
+
+### Lab 13 — Cross-border transfer assurance
+- Deterministic evidence gates for adequacy, SCCs, BCRs and derogations.
+- Common evidence requirements for onward transfers, processor chain, government access, access controls, encryption and key control.
+- Distinguishes blocked, held, escalated and ready-for-human-review outcomes; never approves a transfer automatically.
+- Ordinal risk and evidence completeness remain separate.
+- Bilingual methodology and regression tests.
+- PR #9 merged after source validation and secret scan passed: https://github.com/tr-yann/lab13-data-privacy-governance/pull/9
+- No legal opinion, TIA/DPIA or lawful-transfer determination is claimed.
+
+### Lab 15 — Deterministic decision trace and override assurance
+- Versioned rules with exact scalar predicates, unique IDs, explicit rationales and deterministic precedence.
+- Mandatory rules cannot be overridden; conflicting mandatory rules and conflicting same-priority rules default to REVIEW.
+- No-match defaults to REVIEW; non-mandatory overrides require actor, independent approver, reason, timestamp and expiry.
+- Policy and decision SHA-256 digests with full rule-by-rule trace.
+- PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab15-algorithmic-governance/pull/10
+- Digests are not signatures or trusted timestamps; production needs authenticated identity and immutable external logging. The system remains strictly deterministic and rule-based.
 
 ## Cross-pathway packages published
 
