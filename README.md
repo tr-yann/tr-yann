@@ -1,7 +1,7 @@
 # Davy Yann GBAHOU
-## Digital Governance · Cyber Risk · International Strategy
+## Digital Governance, Cyber Risk and International Strategy
 
-[Website](https://gbahou.com) · [LinkedIn](https://linkedin.com/in/tr-yann) · [GitHub](https://github.com/tr-yann)
+[Website](https://gbahou.com) | [LinkedIn](https://linkedin.com/in/tr-yann) | [GitHub](https://github.com/tr-yann)
 
 I work across information security governance, enterprise risk, security architecture and international management. My experience spans industrial operations, multi-sector advisory work and the European Union Delegation in Togo.
 
@@ -19,7 +19,7 @@ The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research bounda
 
 ## Portfolio at a glance
 
-**18 applied laboratories · advanced technical implementations, analytical models and governance/strategy case studies · English and French documentation**
+**20 applied laboratories, advanced technical implementations, analytical models and governance/strategy case studies, with English and French documentation**
 
 The numbers identify the corresponding GitHub repositories. They are repository identifiers, not rankings. The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
@@ -30,6 +30,8 @@ The numbers identify the corresponding GitHub repositories. They are repository 
 **Lab 09.** [TOGAF Enterprise Architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/main) : architecture governance, decision records and risk-informed design.
 **Lab 12.** [International Governance and Expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/main) : cross-border expansion, evidence-aware market-entry scoring, country-risk scenario analysis, operating pressure and workforce sustainability. [France-Côte d'Ivoire market-entry case (EN/FR)](https://github.com/tr-yann/lab12-international-governance-expansion/blob/main/08-case-studies/france-cote-ivoire-market-entry-case_en_fr.md).
 **Lab 14.** [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) : portfolio oversight, accountability, M&A due diligence, post-merger integration governance, DCF valuation and performance evidence.
+**Lab 19.** [M&A and Corporate Development](https://github.com/tr-yann/lab19-ma-corporate-development/tree/main) : target screening, evidence-led due diligence, valuation, transaction gates, integration governance and synergy tracking.
+**Lab 20.** [Geopolitical and Country Risk](https://github.com/tr-yann/lab20-geopolitical-country-risk/tree/main) : country exposure, evidence coverage, risk scenarios, early-warning indicators and international investment governance.
 
 ### Security engineering and operations
 **Lab 03.** [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) : Wazuh monitoring, phishing-threat detection, incident response and regulatory reporting.
@@ -47,7 +49,7 @@ The numbers identify the corresponding GitHub repositories. They are repository 
 **Lab 15.** [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : deterministic, rule-based decision systems and governance safeguards;
 **Lab 18.** [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/main) : business impact, crisis roles, communications, recovery objectives and exercise evidence.
 
-## Transferable competencies across the 18 labs
+## Transferable competencies across the 20 labs
 
 - [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES_EN_FR.md) : a capability map connecting the labs, frameworks, sectors and validation levels.
 
@@ -95,17 +97,19 @@ Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MAS
 
 ## Vue d'ensemble du portfolio
 
-**18 laboratoires appliqués · implémentations techniques avancées, modèles analytiques et études de cas en gouvernance/stratégie · Documentation FR/EN**
+**20 laboratoires appliqués, implémentations techniques avancées, modèles analytiques et études de cas en gouvernance et stratégie, avec documentation en français et en anglais**
 
 Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constituent ni un classement ni un ordre de priorité. Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
 ### Gouvernance, risques et assurance
 **Lab 01.** [Gestion des risques NIS2 et DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/main) : obligations réglementaires, risques d'entreprise, analyse inspirée de FAIR et preuves de conformité.
 **Lab 02.** [Landing zone cloud multi-référentiels](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/main) : architecture AWS, garde-fous Terraform et assurance des contrôles cloud.
-**Lab 07.** [Audit ISO 27001 ISO 27001](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/main) : planification d'audit, échantillonnage des preuves, efficacité des contrôles et vérification des actions correctives.
+**Lab 07.** [Audit ISO 27001](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/main) : planification d'audit, échantillonnage des preuves, efficacité des contrôles et vérification des actions correctives.
 **Lab 09.** [Architecture d'entreprise TOGAF](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/main) : gouvernance d'architecture, décisions documentées et conception tenant compte des risques.
 **Lab 12.** [Gouvernance internationale et expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/main) : expansion transfrontalière, scoring documenté de l'entrée sur un marché, scénarios de risque pays, pression opérationnelle et durabilité du travail. [Étude d'entrée France-Côte d'Ivoire (FR/EN)](https://github.com/tr-yann/lab12-international-governance-expansion/blob/main/08-case-studies/france-cote-ivoire-market-entry-case_en_fr.md).
 **Lab 14.** [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) : supervision de portefeuille, responsabilités, due diligence M&A, gouvernance de l'intégration post-fusion, valorisation DCF et preuves de performance.
+**Lab 19.** [Fusions-acquisitions et développement corporate](https://github.com/tr-yann/lab19-ma-corporate-development/tree/main) : sélection de cibles, due diligence fondée sur les preuves, valorisation, contrôles de transaction, gouvernance de l'intégration et suivi des synergies.
+**Lab 20.** [Géopolitique et risque pays](https://github.com/tr-yann/lab20-geopolitical-country-risk/tree/main) : exposition pays, couverture des preuves, scénarios de risque, indicateurs d'alerte précoce et gouvernance des investissements internationaux.
 
 ### Ingénierie et opérations de sécurité
 **Lab 03.** [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) : supervision Wazuh, détection des menaces d'hameçonnage, réponse aux incidents et reporting réglementaire.
@@ -144,11 +148,11 @@ La documentation fait l'objet de contrôles automatiques de cohérence terminolo
 
 </details>
 
-The 18 public laboratories include bilingual English and French documentation, with scope and evidence limitations stated in each relevant project.
+The 20 public laboratories include bilingual English and French documentation, with scope and evidence limitations stated in each relevant project.
 
 ## Portfolio governance and pathway documents
 
-- [Dual-Door Portfolio Pathway Matrix (EN)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md): applicability and evidence products for all five pathways across the 18 existing and 2 proposed labs.
+- [Dual-Door Portfolio Pathway Matrix (EN)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md): applicability and evidence products for all five pathways across the 20 active laboratories.
 - [Matrice des parcours du portfolio à double identité (FR)](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md): version française complète, avec les deux portes, les cinq parcours et la correspondance MSc IBM.
 - [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md): separate Door A industrial cyber-resilience and Door B international growth, M&A and geopolitical-governance research prospectuses.
 - [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): Door A, Door B and cross-door service scopes, deliverables, exclusions, delivery and commercial controls.
