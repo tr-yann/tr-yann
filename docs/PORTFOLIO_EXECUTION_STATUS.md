@@ -16,7 +16,7 @@ This register separates completed GitHub changes from planned work and external 
 
 ## Repository baseline verification - 28 December 2026
 
-A read-only verification snapshot confirms that all 18 expected repositories are visible, all 18 default-branch README files are retrievable, and the latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run. Lab 04 also has a successful dedicated `Secure DevSecOps Pipeline` run. This is a minimum continuity/CI check, not a full code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
+A read-only verification snapshot confirms that all 18 expected repositories are visible and all 18 default-branch README files are retrievable. The latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run; all 18 source-validation jobs and all 18 secret-scan jobs also completed successfully. Lab 04 additionally passed its dedicated `Secure DevSecOps Pipeline` and `Security Scans` job. This is repository continuity and CI evidence, not a full source-code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
 
 ## Lab 19 and Lab 20 prototype work - staged 28 December 2026
 
