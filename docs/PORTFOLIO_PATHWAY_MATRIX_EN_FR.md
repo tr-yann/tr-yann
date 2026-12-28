@@ -100,8 +100,8 @@ Les niveaux ne sont pas interchangeables. Un niveau Principal exige un dossier d
 
 | Lab | EMP: employment evidence | CONSULT: EI / future enterprise | PHD: research direction | INST: institutional application | ENTERPRISE: enterprise value |
 |---|---|---|---|---|---|
-| 19 M&A (proposed) | Corporate development, transaction governance, valuation, diligence and post-merger integration case. | Transaction readiness, diligence coordination, technology/cyber workstream, integration governance and synergy tracking. | Governance of cross-border acquisitions, post-acquisition integration and realised performance. | Public-private transactions, development finance and institutional investment governance. | Target screening, valuation, deal structure, negotiation, integration and value creation. |
-| 20 Geopolitics (proposed) | Country-risk intelligence, geopolitical scenarios, executive briefing and strategic exposure analysis. | Country-risk assessment, market-entry due diligence, geopolitical exposure and supplier-dependency review. | Geopolitical risk, international business strategy, resilience and organisational adaptation. | Country strategy, institutional risk monitoring, sanctions/trade governance and programme resilience. | Sovereign/country exposure, investment screening, supply-chain diversification and scenario-based capital allocation. |
+| 19 M&A (active) | Corporate development, transaction governance, valuation, diligence and post-merger integration case. | Transaction readiness, diligence coordination, technology/cyber workstream, integration governance and synergy tracking. | Governance of cross-border acquisitions, post-acquisition integration and realised performance. | Public-private transactions, development finance and institutional investment governance. | Target screening, valuation, deal structure, negotiation, integration and value creation. |
+| 20 Geopolitics (active) | Country-risk intelligence, geopolitical scenarios, executive briefing and strategic exposure analysis. | Country-risk assessment, market-entry due diligence, geopolitical exposure and supplier-dependency review. | Geopolitical risk, international business strategy, resilience and organisational adaptation. | Country strategy, institutional risk monitoring, sanctions/trade governance and programme resilience. | Sovereign/country exposure, investment screening, supply-chain diversification and scenario-based capital allocation. |
 
 ## 5. Two doctoral directions / Deux directions doctorales
 
@@ -218,3 +218,13 @@ Cette matrice constitue la référence globale du portfolio. Chaque dépôt doit
 
 
 **Version française complète :** [Matrice des parcours du portfolio à double identité - Version française](PORTFOLIO_PATHWAY_MATRIX_FR.md).
+
+
+## Lab 19 and Lab 20 repository links and current evidence
+
+| Laboratory | English repository | French README | Implemented evidence |
+|---|---|---|---|
+| 19 M&A and Corporate Development | [lab19-ma-corporate-development](https://github.com/tr-yann/lab19-ma-corporate-development) | [README.fr.md](https://github.com/tr-yann/lab19-ma-corporate-development/blob/main/README.fr.md) | Target screening, DCF and sensitivity, due diligence evidence register, mandatory deal gates, integration governance, synergy tracking, automated tests and bilingual governance documents. |
+| 20 Geopolitical and Country Risk | [lab20-geopolitical-country-risk](https://github.com/tr-yann/lab20-geopolitical-country-risk) | [README.fr.md](https://github.com/tr-yann/lab20-geopolitical-country-risk/blob/main/README.fr.md) | Inherent and residual risk assessment, evidence coverage, scenario validation, early-warning thresholds, stale-data escalation, automated tests and bilingual governance documents. |
+
+Les laboratoires 19 et 20 sont désormais des dépôts autonomes actifs. Les modèles et cas d'exemple restent déterministes et synthétiques. Les niveaux de parcours doivent être appréciés à partir des livrables et des limites réellement vérifiés, et non du seul intitulé du laboratoire.
