@@ -290,3 +290,12 @@ The final quality workflows additionally scan all tracked Markdown, Python, YAML
 
 
 The final documentation policy now checks all 20 laboratories and the central portfolio for restricted terminology, typographic dash characters, pictographic symbols, decorative separators, non-ASCII symbols and embedded format controls. A leading UTF-8 byte-order mark is treated as an encoding signature rather than visible content. Mathematical, financial and process notation in the affected bilingual documents has been converted to plain text without changing the underlying meaning.
+
+
+## Bilingual file naming and repository hygiene
+
+The 20 laboratories now use a consistent language suffix convention: `.en.md` for English-only files, `.fr.md` for French-only files and `.en-fr.md` for genuinely combined bilingual files. The root `README.md` in each laboratory is a short bilingual index. Labs 01 to 18 retain their full combined overview in `README.en-fr.md`; Labs 19 and 20 retain separate `README.en.md` and `README.fr.md` files.
+
+All internal document references, test path expectations and the repository quality workflow validators were updated. The temporary migration utility and workflow were removed from all 20 laboratories after the migration. The canonical convention is documented in [the bilingual naming standard](PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md).
+
+The rename was structural only. Existing technical content, implementation, tests, evidence and scope were preserved. The naming migration does not itself constitute an independent technical audit or live operational validation.
