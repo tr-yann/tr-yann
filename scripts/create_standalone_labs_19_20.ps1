@@ -1,12 +1,11 @@
 # Creates standalone Lab 19 and Lab 20 repositories from the reviewed central staging prototypes.
 # Run in PowerShell 7+ after installing Git, Python 3 and GitHub CLI (gh).
-# Example: .\scripts\create_standalone_labs_19_20.ps1 -Visibility public
+# Default visibility follows the existing 18 public laboratory repositories. Use -Visibility private to override.
 
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory = $true)]
     [ValidateSet('public', 'private')]
-    [string]$Visibility
+    [string]$Visibility = 'public'
 )
 
 $ErrorActionPreference = 'Stop'
