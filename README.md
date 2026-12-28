@@ -147,4 +147,5 @@ La documentation fait l'objet de contrôles automatiques de cohérence terminolo
 The 18 public laboratories include bilingual English and French documentation, with scope and evidence limitations stated in each relevant project.
 
 - [Dual-Door Portfolio Pathway Matrix (EN/FR)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md)
-- [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md): separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses.: detailed applicability and evidence products for all five pathways across 18 existing and 2 proposed labs.
+- [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md)
+- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): scoped Door A, Door B and cross-door service designs with delivery, contractual and commercial controls.: separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses.: detailed applicability and evidence products for all five pathways across 18 existing and 2 proposed labs.
