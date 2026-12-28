@@ -18,6 +18,17 @@ This register separates completed GitHub changes from planned work and external 
 
 A read-only verification snapshot confirms that all 18 expected repositories are visible, all 18 default-branch README files are retrievable, and the latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run. Lab 04 also has a successful dedicated `Secure DevSecOps Pipeline` run. This is a minimum continuity/CI check, not a full code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
 
+## Lab 19 and Lab 20 prototype work — staged 28 December 2026
+
+Advanced executable prototypes have now been added under `proposed-labs/` in this central repository while the standalone repository-creation dependency remains open.
+
+- **Lab 19 — M&A / Corporate Development:** target-screening model with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and enterprise-to-equity bridge; regression tests. Local test execution: 4/4 passed.
+- **Lab 20 — Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, evidence-coverage threshold and three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 3/3 passed.
+- Both prototypes are deliberately bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. They do not introduce AI/ML.
+- These files are **staging prototypes inside the central repository**, not the standalone Lab 19 and Lab 20 repositories. The original specifications and issues remain authoritative for the complete deliverables and repository migration.
+
+Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
+
 ## Existing 18 repositories
 
 The bilingual pathway mapping file is present on the main branch of all 18 existing repositories. All 18 local notes have now been replaced with subject-specific Door A/Door B positioning, five pathway statuses, concrete evidence products and assurance limitations. The central matrix provides the portfolio-wide crosswalk. Pathway mapping does not imply that every planned technical or commercial deliverable is complete.
