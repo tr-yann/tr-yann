@@ -269,7 +269,7 @@ Both repositories have been created by the owner and populated on their `main` b
 - Implemented deterministic target screening, evidence-aware DCF valuation, enterprise-to-equity bridge and WACC / terminal-growth sensitivity.
 - Added a due diligence evidence register, evidence freshness checks, mandatory deal gates, integration workstream governance, Day 1 readiness checks and synergy tracking.
 - Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
-- Added synthetic case data and GitHub Actions quality workflow.
+- Added synthetic case data, an integrated runnable case script, a bilingual worked case study and a GitHub Actions quality workflow.
 - GitHub Actions run 1 completed successfully. Unit tests, Python compilation and content policy check passed.
 - CI success confirms the configured software checks only. It does not validate valuation assumptions, evidence quality, transaction suitability or a real integration.
 
@@ -278,7 +278,7 @@ Both repositories have been created by the owner and populated on their `main` b
 - Implemented evidence-aware inherent and residual risk assessment, evidence coverage, scenario validation and deterministic early-warning indicator thresholds.
 - Added stale-data escalation, source references, indicator ownership, exposure links and review limitations.
 - Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
-- Added synthetic country case data and GitHub Actions quality workflow.
+- Added synthetic country case data, an integrated runnable case script, a bilingual worked case study and a GitHub Actions quality workflow.
 - Latest GitHub Actions run completed successfully: 15/15 unit tests, Python compilation and strengthened content policy check passed.
 - No live country intelligence, sanctions screening, field validation, legal clearance or investment decision is claimed.
 
@@ -286,3 +286,12 @@ Both repositories are public and use MIT licensing. Their models are determinist
 
 
 The final quality workflows additionally scan all tracked Markdown, Python, YAML and JSON files for non-standard dash characters, non-ASCII pictographic or other symbol characters, and Unicode format controls. Both latest runs passed this check. Standard ASCII punctuation and the syntax required by code and Markdown remain permitted.
+
+
+### Final standalone repository verification - latest commits
+- Lab 19: https://github.com/tr-yann/lab19-ma-corporate-development/actions/runs/52375520750
+- Lab 20: https://github.com/tr-yann/lab20-geopolitical-country-risk/actions/runs/52375533963
+- Both latest workflows completed successfully after the bilingual README and worked-case updates.
+- Lab 19: 18/18 unit tests passed; Python compilation passed; integrated synthetic transaction case ran successfully; content policy passed across 15 text files.
+- Lab 20: 15/15 unit tests passed; Python compilation passed; integrated synthetic country-risk case ran successfully; content policy passed across 14 text files.
+- The content policy checks non-standard Unicode dash characters, non-ASCII symbols and pictographs, and Unicode format controls. It permits ordinary ASCII syntax and French accents.
