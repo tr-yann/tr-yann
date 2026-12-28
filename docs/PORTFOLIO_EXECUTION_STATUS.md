@@ -215,26 +215,18 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 
 These are portfolio planning and positioning assets. They do not constitute signed consulting engagements, submitted doctoral applications, approved ethics protocols, completed literature reviews or empirical research.
 
-## Proposed standalone repositories
-
-Repository creation is not exposed by the currently available GitHub integration. The specifications are in main, and tracked issues are open:
-- [Issue #5: create Lab 19 M&A and Corporate Development](https://github.com/tr-yann/tr-yann/issues/5)
-- [Issue #6: create Lab 20 Geopolitical and Country Risk Intelligence](https://github.com/tr-yann/tr-yann/issues/6)
-
-Do not describe Labs 19 and 20 as existing repositories until they are created and their initial content is published.
-
 ## Remaining programme work
 
-The following work is still outstanding and must not be inferred as completed:
-1. Complete the deeper technical and subject-specific baseline audit for all 18 repositories, including workflow/release history, sources, tests, limitations and evidence maturity.
-2. Continue the remaining portions of the advanced work packages across the 18 repositories. Additional substantive implementations have now been merged in Labs 01-18, including the latest work in Labs 02-10, 13, 15, 17 and 18; this does not close every lab-specific work package. The detailed programme remains the controlling checklist, and work requiring external environments, authoritative country evidence or operational exercises remains open.
-3. The dated France-Côte d'Ivoire desk-research case and cross-border M&A decision scenarios are now merged in Lab 12. Remaining work is field validation: customer interviews, partner diligence, local legal/tax review and refreshed evidence from the new investment-promotion institution.
-4. Create standalone repositories 19 and 20 when repository creation is available; current integration supports repository contents and PRs but not repository creation.
-5. Tailor the published Door A and Door B employment cases to actual target vacancies and create evidence sheets for each application.
-6. Validate the EI service architecture against registration, insurance, contracts, tax, liability and delivery capability before commercial launch.
-7. Progress both doctoral prospectuses through supervisor/programme fit, structured literature review, research design, data access, ethics and funding feasibility.
-8. Build sourced institutional/international case studies and enterprise/investment outputs.
-9. Validate any claims involving live cloud, identity, OT/ICS, tabletop exercises, client delivery or independent review in the appropriate authorised environment.
+The following work remains open and must not be inferred as completed:
+
+1. Complete deeper technical and subject-specific assurance across all 20 laboratories, including source review, test coverage, workflow history, evidence maturity, limitations and independent challenge.
+2. Continue the advanced work packages across the 20 laboratories without reducing existing scope or implementation depth. The programme remains the controlling checklist.
+3. Complete Lab 12 field validation through customer interviews, partner due diligence, local legal and tax review, and refreshed evidence from the relevant investment-promotion institutions.
+4. Tailor the published Door A and Door B employment cases to actual target vacancies and create evidence sheets for each application.
+5. Validate the EI service architecture against registration, insurance, contracts, tax, liability and delivery capability before commercial launch.
+6. Progress both doctoral prospectuses through supervisor and programme fit, structured literature review, research design, data access, ethics and funding feasibility.
+7. Build sourced institutional and international case studies and enterprise or investment outputs.
+8. Validate claims involving live cloud, identity, OT/ICS, tabletop exercises, client delivery or independent review in the appropriate authorised environment.
 
 ## Maturity labels
 
@@ -271,7 +263,7 @@ Both repositories are active and populated on their `main` branches.
 - Latest GitHub Actions run completed successfully: 15/15 unit tests, Python compilation, integrated synthetic country-risk case and strengthened content policy check passed.
 - No live country intelligence, sanctions screening, field validation, legal clearance or investment decision is claimed.
 
-Both repositories are public and use MIT licensing. Their models are deterministic and transparent. Both implementations use explicit deterministic rules and transparent calculations. All sample data is synthetic.
+Both repositories are public and use MIT licensing. Their models use explicit deterministic rules and transparent calculations. All sample data is synthetic.
 
 
 The final quality workflows additionally scan all tracked Markdown, Python, YAML and JSON files for non-standard dash characters, non-ASCII pictographic or other symbol characters, and Unicode format controls. Both latest runs passed this check. Standard ASCII punctuation and the syntax required by code and Markdown remain permitted.
@@ -292,6 +284,6 @@ The final quality workflows additionally scan all tracked Markdown, Python, YAML
 - All 20 laboratory repositories have an English and French README. The first 18 use a combined bilingual README; Labs 19 and 20 use separate English and French README files. The substantive specifications, methodology, governance and worked cases are bilingual where applicable.
 - Latest push-triggered Repository quality runs on the main branch completed successfully for all 20 laboratories. Lab 04 also passed its dedicated Secure DevSecOps Pipeline workflow.
 - The standalone Lab 19 and Lab 20 quality workflows each passed their tests, Python compilation, integrated synthetic case execution and content policy checks.
-- The content policy audit now includes all 20 laboratories and the central portfolio. It checks terminology restrictions, non-standard dash characters and pictographic symbols in informational files.
+- The content policy audit now includes all 20 laboratories and the central portfolio. Run 52376753307 passed after scanning 621 informational files, with no prohibited terminology, typographic dash characters or pictographic symbols.
 - The obsolete staging prototypes, staging-only workflow and repository-creation bootstrap script have been removed from the central repository. Permanent bilingual specifications remain in the central `docs/` directory.
 - No local Windows temporary folders were deleted because the local workstation filesystem is not accessible through the connected GitHub integration. The repository-side cleanup is complete.
