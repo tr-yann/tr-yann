@@ -1,7 +1,7 @@
 # Portfolio Validation and Evidence Matrix | EN / FR
 
-**Snapshot date:** 16 December 2026  
-**Scope:** the current `main` branch of all 18 laboratories.
+**Snapshot date:** 28 December 2026  
+**Scope:** the current `main` branch of all 20 laboratories.
 
 This page helps reviewers distinguish executable engineering work, automated checks, analytical deliverables and integrations that still require an authorised environment. A green repository workflow is evidence of the checks defined in that workflow; it is not proof of production deployment or enterprise control effectiveness.
 
@@ -11,8 +11,8 @@ This page helps reviewers distinguish executable engineering work, automated che
 
 | Verification item | Observed result | What it establishes |
 |---|---|---|
-| Main-branch integration | All 18 repositories are on `main`; the hardening changes were merged | The portfolio is browsable from the default branch |
-| Repository Quality workflow | Successful push-triggered run on the current `main` commit in all 18 repositories, checked 16 Dec 2026 | The checks implemented in each repository's workflow passed for that commit |
+| Main-branch integration | All 20 repositories are on `main`; the hardening changes and the Lab 19 and Lab 20 initial implementations are published | The portfolio is browsable from the default branch |
+| Repository Quality workflow | Successful latest push-triggered run on the current `main` commit in all 20 repositories, checked 28 Dec 2026 | The checks implemented in each repository's workflow passed for that commit |
 | Lab 4 dedicated pipeline | Successful Secure DevSecOps Pipeline run | Seeded SAST findings were verified; secure image build, health smoke test and configured Trivy scan completed for that run |
 | Lab 11 container check | Workflow includes image build and local Modbus/TCP listener smoke test | The simulator container starts and accepts a local TCP connection in CI; this is not a test against a real PLC |
 | Lab 17 container check | Workflow includes image build and HTTP health smoke test | The sample container starts and its health endpoint responds in CI |
@@ -40,6 +40,8 @@ This page helps reviewers distinguish executable engineering work, automated che
 | 16 : Cloud security posture | Security Hub finding parser and guarded S3 public-access remediation handler | Python tests and repository workflow | Single-account guardrail; no live AWS remediation or cross-account role integration is claimed |
 | 17 : Software supply chain | Sample container, SBOM generation and vulnerability-scanning scripts | Python tests, static checks, container build and HTTP health smoke test in CI | Local sample pipeline; no claim of an organisation-wide signed provenance service or production release attestation |
 | 18 : Crisis management | Crisis command structure, executive briefing, supplier escalation and communications artefacts | Governance-control and repository-contract tests | Documented exercise design; no real crisis exercise or recovery-time achievement is claimed |
+| 19 : M&A and corporate development | Target screening, DCF valuation and sensitivity, due diligence evidence register, deal gates, integration readiness and synergy tracking | 18/18 unit tests, Python compilation, integrated synthetic transaction case and content policy passed in GitHub Actions | Synthetic transaction case; no real target, transaction, valuation opinion or investment recommendation |
+| 20 : Geopolitical and country risk | Inherent and residual country-risk assessment, evidence coverage, scenario validation and early-warning indicators | 15/15 unit tests, Python compilation, integrated synthetic country-risk case and content policy passed in GitHub Actions | Synthetic country case; no live intelligence collection, sanctions clearance, field validation or country forecast |
 
 ### How to review the two professional tracks
 
@@ -70,8 +72,8 @@ A repository can have strong technical design and automated checks without havin
 
 | Élément vérifié | Résultat observé | Ce que cela établit |
 |---|---|---|
-| Intégration sur la branche principale | Les 18 dépôts sont sur `main` ; les travaux de durcissement ont été fusionnés | Le portefeuille est consultable depuis la branche par défaut |
-| Workflow Repository Quality | Exécution déclenchée par push réussie sur le commit `main` courant dans les 18 dépôts, vérifiée le 16 décembre 2026 | Les contrôles définis dans chaque workflow ont réussi pour ce commit |
+| Intégration sur la branche principale | Les 20 dépôts sont sur `main` ; les travaux de durcissement et les premières implémentations des Labs 19 et 20 sont publiés | Le portefeuille est consultable depuis la branche par défaut |
+| Workflow Repository Quality | Dernière exécution déclenchée par push réussie sur le commit `main` courant dans les 20 dépôts, vérifiée le 28 décembre 2026 | Les contrôles définis dans chaque workflow ont réussi pour ce commit |
 | Pipeline dédié du Lab 4 | Exécution Secure DevSecOps Pipeline réussie | Les détections SAST attendues ont été vérifiées ; l'image sécurisée, son test de santé et le scan Trivy configuré ont été exécutés |
 | Contrôle conteneur du Lab 11 | Le workflow construit l'image et teste l'écoute TCP Modbus locale | Le conteneur du simulateur démarre et accepte une connexion TCP locale en CI ; il ne s'agit pas d'un test sur un véritable automate |
 | Contrôle conteneur du Lab 17 | Le workflow construit l'image et teste le point de santé HTTP | Le conteneur d'exemple démarre et son point de santé répond en CI |
@@ -99,6 +101,8 @@ A repository can have strong technical design and automated checks without havin
 | 16 : Posture de sécurité cloud | Analyseur de constats Security Hub et gestionnaire encadré de remédiation de l'accès public S3 | Tests Python et workflow du dépôt | Garde-fou mono-compte ; aucune remédiation AWS réelle ni intégration de rôles multi-comptes revendiquée |
 | 17 : Chaîne d'approvisionnement logicielle | Conteneur d'exemple, génération SBOM et scripts d'analyse des vulnérabilités | Tests Python, contrôles statiques, construction du conteneur et test de santé HTTP en CI | Pipeline local d'exemple ; aucun service de provenance signé à l'échelle d'une organisation ni attestation de mise en production |
 | 18 : Gestion de crise | Structure de commandement, briefing exécutif, escalade fournisseur et artefacts de communication | Tests de contrôles de gouvernance et de contrat du dépôt | Conception d'exercice documentée ; aucun exercice de crise réel ni objectif de reprise atteint n'est revendiqué |
+| 19 : M&A et développement corporate | Sélection de cibles, valorisation DCF et sensibilité, registre de preuves de due diligence, contrôles de transaction, préparation de l'intégration et suivi des synergies | 18/18 tests unitaires, compilation Python, exécution du cas transactionnel synthétique et contrôle de contenu réussis dans GitHub Actions | Cas transactionnel synthétique ; aucune cible réelle, transaction, opinion de valorisation ou recommandation d'investissement |
+| 20 : Géopolitique et risque pays | Évaluation du risque pays inhérent et résiduel, couverture des preuves, validation de scénarios et indicateurs d'alerte précoce | 15/15 tests unitaires, compilation Python, exécution du cas pays synthétique et contrôle de contenu réussis dans GitHub Actions | Cas pays synthétique ; aucune collecte de renseignement en temps réel, validation de sanctions, étude de terrain ou prévision pays |
 
 ### Parcours de lecture des deux axes professionnels
 
