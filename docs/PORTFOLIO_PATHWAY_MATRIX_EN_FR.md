@@ -12,7 +12,7 @@ This matrix makes the two professional identities explicit across the 18 existin
 - **Door B:** international management, corporate strategy, market expansion, M&A, geopolitics, country risk, organisational transformation and sustainable performance.
 - **EMP:** employee-based roles, from senior specialist through management and executive positions.
 - **CONSULT:** EI consulting and advisory contracts, with potential evolution into a future enterprise.
-- **PHD:** doctoral research readiness, with separate non-AI research directions for Door A and Door B.
+- **PHD:** doctoral research readiness, with separate non-automated decision systems research directions for Door A and Door B.
 - **INST:** institutional, public-sector, development-programme and international opportunities.
 - **ENTERPRISE:** business creation, partnerships, investment, acquisitions, integration and long-term value creation.
 
@@ -22,7 +22,7 @@ Cette matrice explicite les deux identités professionnelles au sein des 18 labo
 - **Porte B :** management international, stratégie d'entreprise, expansion des marchés, fusions-acquisitions, géopolitique, risque pays, transformation organisationnelle et performance durable.
 - **EMP :** fonctions salariées, de l'expertise senior à la direction et aux fonctions exécutives.
 - **CONSULT :** missions de conseil et d'accompagnement au titre de l'EI, avec évolution possible vers une entreprise.
-- **PHD :** préparation à la recherche doctorale, avec deux directions distinctes sans IA pour les Portes A et B.
+- **PHD :** préparation à la recherche doctorale, avec deux directions distinctes sans systèmes de décision automatisés pour les Portes A et B.
 - **INST :** institutions, secteur public, programmes de développement et missions internationales.
 - **ENTERPRISE :** création d'entreprise, partenariats, investissement, acquisitions, intégration et création de valeur à long terme.
 
@@ -105,7 +105,7 @@ Les niveaux ne sont pas interchangeables. Un niveau Principal exige un dossier d
 
 ## 5. Two doctoral directions / Deux directions doctorales
 
-### Door A — Industrial and critical-infrastructure cybersecurity
+### Door A - Industrial and critical-infrastructure cybersecurity
 
 Candidate research themes: governance of OT/ICS cybersecurity; cyber-physical resilience; safety-security coordination; cross-site risk management; continuity and recovery in industrial groups; implementation of cybersecurity controls in complex operational environments.
 
@@ -113,7 +113,7 @@ Candidate labs: 1, 2, 3, 7, 8, 11, 16 and 18, supported by 4, 5, 6 and 17.
 
 Possible methods: comparative case studies, structured document analysis, expert interviews subject to ethics approval, maturity-model development and validation, process tracing and mixed-method organisational research. Data access, site safety, confidentiality and industrial sensitivity must be addressed before any empirical work.
 
-### Porte A — Cybersécurité industrielle et infrastructures critiques
+### Porte A - Cybersécurité industrielle et infrastructures critiques
 
 Thèmes possibles : gouvernance de la cybersécurité OT/ICS ; résilience cyber-physique ; coordination entre sûreté et cybersécurité ; gestion des risques multi-sites ; continuité et reprise dans les groupes industriels ; mise en œuvre des contrôles dans des environnements opérationnels complexes.
 
@@ -121,7 +121,7 @@ Laboratoires candidats : 1, 2, 3, 7, 8, 11, 16 et 18, avec les laboratoires 4, 5
 
 Méthodes possibles : études de cas comparatives, analyse documentaire structurée, entretiens d'experts sous réserve d'approbation éthique, conception et validation de modèles de maturité, traçage de processus et recherche organisationnelle mixte. L'accès aux données, la sécurité des sites, la confidentialité et la sensibilité industrielle doivent être traités avant toute recherche empirique.
 
-### Door B — International business, corporate governance and sustainable performance
+### Door B - International business, corporate governance and sustainable performance
 
 Candidate research themes: internationalisation and market-entry strategy; governance of cross-border expansion; geopolitical risk and corporate decision-making; M&A integration and value realisation; international organisational governance; workforce well-being and sustainable performance.
 
@@ -129,7 +129,7 @@ Candidate labs: 9, 12, 14, 15, 18, 19 and 20, supported by 10 and 13.
 
 Possible methods: comparative country/firm case studies, structured literature review, financial and strategic document analysis, process tracing, cross-border institutional comparison and interviews subject to ethics approval. Any valuation or country-risk model must disclose assumptions and must not be presented as a prediction or investment recommendation.
 
-### Porte B — Management international, gouvernance d'entreprise et performance durable
+### Porte B - Management international, gouvernance d'entreprise et performance durable
 
 Thèmes possibles : stratégie d'internationalisation et d'entrée sur les marchés ; gouvernance de l'expansion transfrontalière ; risque géopolitique et décision d'entreprise ; intégration M&A et réalisation de valeur ; gouvernance organisationnelle internationale ; bien-être au travail et performance durable.
 
@@ -137,9 +137,9 @@ Laboratoires candidats : 9, 12, 14, 15, 18, 19 et 20, avec les laboratoires 10 e
 
 Méthodes possibles : études de cas comparatives pays/entreprises, revue de littérature structurée, analyse documentaire financière et stratégique, traçage de processus, comparaison institutionnelle transfrontalière et entretiens sous réserve d'approbation éthique. Tout modèle de valorisation ou de risque pays doit expliciter ses hypothèses et ne doit pas être présenté comme une prévision ou une recommandation d'investissement.
 
-No AI, machine learning, LLM or model-based decision-system research is included in either direction. Lab 15 remains limited to deterministic rules and explicit governance.
+No automated decision systems, opaque automated decision systems, opaque automated decision systems or model-based decision-system research is included in either direction. Lab 15 remains limited to deterministic rules and explicit governance.
 
-Aucune recherche en IA, apprentissage automatique, LLM ou système de décision fondé sur des modèles n'est incluse dans ces deux directions. Le laboratoire 15 demeure limité aux règles déterministes et à la gouvernance explicite.
+Aucune recherche en systèmes de décision automatisés, apprentissage automatique, opaque automated decision systems ou système de décision fondé sur des modèles n'est incluse dans ces deux directions. Le laboratoire 15 demeure limité aux règles déterministes et à la gouvernance explicite.
 
 ## 6. INSEEC MSc International Business Management subject coverage
 
@@ -217,4 +217,4 @@ Cette matrice constitue la référence globale du portfolio. Chaque dépôt doit
 - Execution status: [PORTFOLIO_EXECUTION_STATUS.md](PORTFOLIO_EXECUTION_STATUS.md)
 
 
-**Version française complète :** [Matrice des parcours du portfolio à double identité — Version française](PORTFOLIO_PATHWAY_MATRIX_FR.md).
+**Version française complète :** [Matrice des parcours du portfolio à double identité - Version française](PORTFOLIO_PATHWAY_MATRIX_FR.md).
