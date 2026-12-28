@@ -82,6 +82,17 @@ Mon travail se situe à l'intersection de la gouvernance de la sécurité des sy
 
 Je m'attache à rendre la gouvernance opérationnelle : traduire les obligations réglementaires, les décisions de risque et les priorités métier en architectures, contrôles, processus responsabilisés et éléments de preuve vérifiables. Mes centres d'intérêt comprennent les opérations transfrontalières, la résilience industrielle et des infrastructures critiques, la sécurité du cloud et des identités, les risques liés aux tiers, la gestion de crise et l'expansion internationale durable.
 
+## Architecture du portfolio professionnel
+
+Ce portfolio repose sur deux identités professionnelles complémentaires :
+
+- **Porte A :** direction des systèmes d'information, gouvernance numérique, gouvernance IT, cybersécurité, maîtrise des risques et résilience industrielle.
+- **Porte B :** management international, stratégie d'entreprise, expansion internationale, fusions-acquisitions, développement corporate, géopolitique et risque pays.
+
+Les laboratoires alimentent cinq parcours : emploi salarié, entrepreneuriat et conseil, recherche doctorale, opportunités institutionnelles et internationales, investissement et développement d'entreprise.
+
+Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MASTER_SPEC_EN.md), le [programme avancé de développement des 20 laboratoires](docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md) et le [registre d'avancement vérifié](docs/PORTFOLIO_EXECUTION_STATUS.md) définissent les périmètres, niveaux d'exigence et états réels des travaux.
+
 ## Vue d'ensemble du portfolio
 
 **18 laboratoires appliqués · 11 laboratoires techniques et analytiques avec code/configuration exécutable · 7 études de cas en gouvernance et stratégie · Documentation FR/EN**
