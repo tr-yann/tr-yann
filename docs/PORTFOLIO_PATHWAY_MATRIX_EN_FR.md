@@ -6,7 +6,7 @@
 
 ## 1. Purpose / Objet
 
-This matrix makes the two professional identities explicit across the 18 existing laboratories and two proposed additions. It also distinguishes five routes through which the portfolio may create value:
+This matrix makes the two professional identities explicit across all 20 active laboratories. It also distinguishes five routes through which the portfolio may create value:
 
 - **Door A:** senior IT leadership, information systems governance, cybersecurity, enterprise risk, industrial and critical-infrastructure resilience.
 - **Door B:** international management, corporate strategy, market expansion, M&A, geopolitics, country risk, organisational transformation and sustainable performance.
@@ -16,7 +16,7 @@ This matrix makes the two professional identities explicit across the 18 existin
 - **INST:** institutional, public-sector, development-programme and international opportunities.
 - **ENTERPRISE:** business creation, partnerships, investment, acquisitions, integration and long-term value creation.
 
-Cette matrice explicite les deux identités professionnelles au sein des 18 laboratoires existants et des deux ajouts proposés. Elle distingue également cinq voies de valorisation du portfolio :
+Cette matrice explicite les deux identités professionnelles au sein des 20 laboratoires actifs. Elle distingue également cinq voies de valorisation du portfolio :
 
 - **Porte A :** direction IT, gouvernance des systèmes d'information, cybersécurité, risques d'entreprise, résilience industrielle et des infrastructures critiques.
 - **Porte B :** management international, stratégie d'entreprise, expansion des marchés, fusions-acquisitions, géopolitique, risque pays, transformation organisationnelle et performance durable.
@@ -64,12 +64,12 @@ Cette matrice explicite les deux identités professionnelles au sein des 18 labo
 | 16 Cloud security posture | A | Primary | Primary | Supporting | Supporting | Supporting |
 | 17 Software supply chain | A | Primary | Primary | Supporting | Supporting | Supporting |
 | 18 Crisis management | A / B | Primary | Primary | Primary | Primary | Primary |
-| 19 M&A and corporate development (proposed) | B / A-support | Primary | Primary | Primary | Supporting | Primary |
-| 20 Geopolitical and country risk (proposed) | B / A-support | Primary | Primary | Primary | Primary | Primary |
+| 19 M&A and corporate development | B / A-support | Primary | Primary | Primary | Supporting | Primary |
+| 20 Geopolitical and country risk | B / A-support | Primary | Primary | Primary | Primary | Primary |
 
-The ratings are not interchangeable. A Primary rating requires a dedicated evidence package. A Supporting rating requires a defined contribution and a credible cross-reference. Exploratory does not count as completed capability. Labs 19 and 20 remain proposed until their repositories are created and published.
+The ratings are not interchangeable. A Primary rating requires a dedicated evidence package. A Supporting rating requires a defined contribution and a credible cross-reference. Exploratory does not count as completed capability. Labs 19 and 20 are active standalone repositories. Their implementation and validation status is recorded in the execution register.
 
-Les niveaux ne sont pas interchangeables. Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif exige une contribution définie et un renvoi cohérent. Un niveau Exploratoire ne constitue pas une compétence achevée. Les laboratoires 19 et 20 restent proposés tant que leurs dépôts ne sont pas créés et publiés.
+Les niveaux ne sont pas interchangeables. Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif exige une contribution définie et un renvoi cohérent. Un niveau Exploratoire ne constitue pas une compétence achevée. Les laboratoires 19 et 20 sont des dépôts autonomes actifs. Leur état d'implémentation et de validation figure dans le registre d'exécution.
 
 ## 4. Lab-specific evidence products / Livrables par laboratoire
 
