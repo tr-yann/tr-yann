@@ -215,3 +215,6 @@ Cette matrice constitue la référence globale du portfolio. Chaque dépôt doit
 
 - Master specification: [PORTFOLIO_MASTER_SPEC_EN.md](PORTFOLIO_MASTER_SPEC_EN.md)
 - Execution status: [PORTFOLIO_EXECUTION_STATUS.md](PORTFOLIO_EXECUTION_STATUS.md)
+
+
+**Version française complète :** [Matrice des parcours du portfolio à double identité — Version française](PORTFOLIO_PATHWAY_MATRIX_FR.md).
