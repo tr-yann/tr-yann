@@ -20,7 +20,7 @@ For every lab:
 - Maintain substantive EN/FR parity.
 - Map both doors and all five pathways, using Primary, Supporting, Exploratory or N/A with rationale.
 - Never claim production use, client delivery, certification, academic credit or empirical research without evidence.
-- Keep all work free of automated decision systems/ML/opaque automated decision systems/model-based decision systems. Lab 15 is deterministic and rule-based only.
+- Keep all work within the stated cybersecurity, governance, industrial resilience and international management scope. Lab 15 is deterministic and rule-based only.
 
 ## Advanced completion standard
 
@@ -157,7 +157,7 @@ A lab is complete only when its work products are fit for a senior technical int
 - Assess legal and organisational accountability only within a clearly scoped jurisdiction and decision context.
 - Tests: overlapping rules, missing inputs, boundary values, rule changes, inconsistent outcomes and unauthorised modification.
 - Outputs: governance/internal-control case; deterministic process assurance service; doctoral accountability study; auditable enterprise policy implementation.
-- **Scope restriction:** no automated decision systems, opaque automated decision systems, LLMs, statistical learning or model-based decision systems.
+- **Scope restriction:** Lab 15 uses only explicit, deterministic rules. No probabilistic or model-driven decision logic is in scope.
 
 ### Lab 16 - Cloud Security Posture (Door A)
 - Extend posture checks to organisation/multi-account inventory, control coverage, configuration drift, exception lifecycle and ownership.
