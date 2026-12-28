@@ -26,7 +26,7 @@ Advanced standalone repositories have now been created and populated. The centra
 - **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, explicit provisional status below 70% evidence coverage, and a three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 7/7 passed.
 - Both prototypes are bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. Lab 15 remains strictly deterministic and rule-based.
 - The standalone repositories are now populated with bilingual READMEs, executable deterministic models, supplementary governance modules, automated tests, synthetic case data, bilingual methodology, data dictionaries, governance guidance, advanced specifications and GitHub Actions quality workflows. The original specifications remain authoritative for the complete scope.
-- Each standalone repository now has its own GitHub Actions workflow for unit tests, Python compilation and the content character policy. Lab 19's first GitHub-hosted workflow run completed successfully. Lab 20's first run was queued at the time of this update and remains subject to final CI confirmation.
+- Each standalone repository now has its own GitHub Actions workflow for unit tests, Python compilation and the content character policy. Lab 19's first GitHub-hosted workflow run completed successfully. Lab 20's first GitHub-hosted workflow run also completed successfully: 13/13 unit tests passed, followed by Python compilation and content policy checks.
 - The repositories were created directly by the owner and populated through the GitHub integration. No local bootstrap is required for the initial publication.
 
 Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
@@ -279,7 +279,7 @@ Both repositories have been created by the owner and populated on their `main` b
 - Added stale-data escalation, source references, indicator ownership, exposure links and review limitations.
 - Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
 - Added synthetic country case data and GitHub Actions quality workflow.
-- First GitHub Actions run was queued during this update. Final CI status must be confirmed before claiming the repository checks passed.
+- First GitHub Actions run completed successfully: 13/13 unit tests, Python compilation and content policy check passed.
 - No live country intelligence, sanctions screening, field validation, legal clearance or investment decision is claimed.
 
 Both repositories are public and use MIT licensing. Their models are deterministic and transparent. Neither laboratory introduces AI or machine-learning functionality. All sample data is synthetic.
