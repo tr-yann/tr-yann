@@ -15,7 +15,7 @@ This portfolio supports two complementary professional tracks and five applicati
 - **Door B:** International Business and Organisational Governance, including international strategy, M&A, corporate development, geopolitics and country risk.
 - **Pathways:** senior employment; entrepreneurship and consulting; doctoral research; institutional and international opportunities; investment and enterprise development.
 
-The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research boundaries and evidence standards are documented in the [Dual-Track Professional Portfolio Master Specification](docs/PORTFOLIO_MASTER_SPEC_EN.md). The [Advanced 20-Lab Development Programme](docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md) defines the specialist work packages, and the [Execution Status Register](docs/PORTFOLIO_EXECUTION_STATUS.md) distinguishes merged work from outstanding tasks. These documents distinguish the target architecture from completed implementation.
+The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research boundaries and evidence standards are documented in the [Dual-Track Professional Portfolio Master Specification](docs/PORTFOLIO_MASTER_SPEC.en.md). The [Advanced 20-Lab Development Programme](docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME.en.md) defines the specialist work packages, and the [Execution Status Register](docs/PORTFOLIO_EXECUTION_STATUS.en.md) distinguishes merged work from outstanding tasks. These documents distinguish the target architecture from completed implementation.
 
 ## Portfolio at a glance
 
@@ -51,9 +51,9 @@ The numbers identify the corresponding GitHub repositories. They are repository 
 
 ## Transferable competencies across the 20 labs
 
-- [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES_EN_FR.md) : a capability map connecting the labs, frameworks, sectors and validation levels.
+- [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : a capability map connecting the labs, frameworks, sectors and validation levels.
 
-- [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX_EN_FR.md) : a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.
+- [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.
 Documentation is checked automatically for terminology and typography consistency across all public laboratories.
 
 ## Methods and frameworks
@@ -93,7 +93,7 @@ Ce portfolio repose sur deux identités professionnelles complémentaires :
 
 Les laboratoires alimentent cinq parcours : emploi salarié, entrepreneuriat et conseil, recherche doctorale, opportunités institutionnelles et internationales, investissement et développement d'entreprise.
 
-Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MASTER_SPEC_EN.md), le [programme avancé de développement des 20 laboratoires](docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md) et le [registre d'avancement vérifié](docs/PORTFOLIO_EXECUTION_STATUS.md) définissent les périmètres, niveaux d'exigence et états réels des travaux.
+Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MASTER_SPEC.en.md), le [programme avancé de développement des 20 laboratoires](docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME.en.md) et le [registre d'avancement vérifié](docs/PORTFOLIO_EXECUTION_STATUS.en.md) définissent les périmètres, niveaux d'exigence et états réels des travaux.
 
 ## Vue d'ensemble du portfolio
 
@@ -127,7 +127,7 @@ Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constitu
 **Lab 15.** [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : systèmes de décision déterministes fondés sur des règles et garanties de gouvernance.
 **Lab 18.** [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/main) : analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.
 
-- [Compétences transversales en sécurité, gouvernance et résilience (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES_EN_FR.md) : cartographie des compétences reliant les laboratoires, les référentiels, les secteurs et les niveaux de validation.
+- [Compétences transversales en sécurité, gouvernance et résilience (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : cartographie des compétences reliant les laboratoires, les référentiels, les secteurs et les niveaux de validation.
 
 ## Méthodes et référentiels
 
@@ -141,7 +141,7 @@ ISO/IEC 27001 et 27005, EBIOS Risk Manager, NIS2, DORA, NIST Cybersecurity Frame
 - Documentation explicite des hypothèses, dérogations, risques résiduels et contraintes opérationnelles.
 - Prise en compte de la sûreté dans les environnements industriels et des fixtures de test de sécurité contrôlées.
 
-- [Matrice de validation et des preuves du portefeuille (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX_EN_FR.md) : distinction, laboratoire par laboratoire, entre artefacts exécutables, contrôles automatisés, preuves d'exécution, livrables analytiques et limites des validations externes.
+- [Matrice de validation et des preuves du portefeuille (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : distinction, laboratoire par laboratoire, entre artefacts exécutables, contrôles automatisés, preuves d'exécution, livrables analytiques et limites des validations externes.
 La documentation fait l'objet de contrôles automatiques de cohérence terminologique et typographique dans les laboratoires publics.
 
 **Périmètre et validation :** ces dépôts sont des implémentations de référence et des études de cas documentées, et ne constituent pas des déclarations de déploiement en production. Les résultats des workflows s'appliquent aux branches et commits indiqués dans GitHub Actions. Les déploiements cloud réels, intégrations d'entreprise et exercices opérationnels de reprise nécessitent des environnements, autorisations et tests de réception distincts.
@@ -152,15 +152,15 @@ The 20 public laboratories include bilingual English and French documentation, w
 
 ## Portfolio governance and pathway documents
 
-- [Dual-Door Portfolio Pathway Matrix (EN)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md): applicability and evidence products for all five pathways across the 20 active laboratories.
-- [Matrice des parcours du portfolio à double identité (FR)](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md): version française complète, avec les deux portes, les cinq parcours et la correspondance MSc IBM.
-- [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md): separate Door A industrial cyber-resilience and Door B international growth, M&A and geopolitical-governance research prospectuses.
-- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): Door A, Door B and cross-door service scopes, deliverables, exclusions, delivery and commercial controls.
-- [Employment Positioning and Case Studies (EN/FR)](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): distinct senior employment propositions and interview cases, with professional experience separated from portfolio demonstrations.
+- [Dual-Door Portfolio Pathway Matrix (EN)](docs/PORTFOLIO_PATHWAY_MATRIX.en-fr.md): applicability and evidence products for all five pathways across the 20 active laboratories.
+- [Matrice des parcours du portfolio à double identité (FR)](docs/PORTFOLIO_PATHWAY_MATRIX.fr.md): version française complète, avec les deux portes, les cinq parcours et la correspondance MSc IBM.
+- [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS.en-fr.md): separate Door A industrial cyber-resilience and Door B international growth, M&A and geopolitical-governance research prospectuses.
+- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE.en-fr.md): Door A, Door B and cross-door service scopes, deliverables, exclusions, delivery and commercial controls.
+- [Employment Positioning and Case Studies (EN/FR)](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES.en-fr.md): distinct senior employment propositions and interview cases, with professional experience separated from portfolio demonstrations.
 
 ## Documents de référence du portfolio
 
-- [Matrice des parcours en français](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md) : correspondance détaillée des 20 laboratoires actifs avec les parcours emploi, conseil, doctorat, institutionnel et développement d'entreprise.
-- [Parcours de recherche doctorale](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md) : deux directions de recherche distinctes, avec questions, méthodes, accès aux données et exigences éthiques.
-- [Architecture des services de conseil de l'EI](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md) : offres structurées pour les Portes A et B, périmètres, livrables, exclusions et contrôles commerciaux.
-- [Positionnement emploi et études de cas](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md) : hiérarchie des métiers cibles et séparation des preuves professionnelles et des démonstrations du portfolio.
+- [Matrice des parcours en français](docs/PORTFOLIO_PATHWAY_MATRIX.fr.md) : correspondance détaillée des 20 laboratoires actifs avec les parcours emploi, conseil, doctorat, institutionnel et développement d'entreprise.
+- [Parcours de recherche doctorale](docs/DOCTORAL_RESEARCH_PATHWAYS.en-fr.md) : deux directions de recherche distinctes, avec questions, méthodes, accès aux données et exigences éthiques.
+- [Architecture des services de conseil de l'EI](docs/EI_CONSULTING_SERVICE_ARCHITECTURE.en-fr.md) : offres structurées pour les Portes A et B, périmètres, livrables, exclusions et contrôles commerciaux.
+- [Positionnement emploi et études de cas](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES.en-fr.md) : hiérarchie des métiers cibles et séparation des preuves professionnelles et des démonstrations du portfolio.
