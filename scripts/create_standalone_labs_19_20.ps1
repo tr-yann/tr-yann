@@ -83,7 +83,14 @@ try {
 
         Push-Location $destination
         try {
-            Invoke-Native -File 'python' -Arguments @('-m', 'unittest', 'discover', '-s', '.', '-p', 'test_*.py', '-v')
+            $previousBytecodeSetting = $env:PYTHONDONTWRITEBYTECODE
+            $env:PYTHONDONTWRITEBYTECODE = '1'
+            try {
+                Invoke-Native -File 'python' -Arguments @('-m', 'unittest', 'discover', '-s', '.', '-p', 'test_*.py', '-v')
+            }
+            finally {
+                $env:PYTHONDONTWRITEBYTECODE = $previousBytecodeSetting
+            }
             Invoke-Native -File 'git' -Arguments @('init', '-b', 'main')
             Invoke-Native -File 'git' -Arguments @('add', '--all')
             Invoke-Native -File 'git' -Arguments @('commit', '-m', "Initial advanced delivery for $($lab.Repo)")
