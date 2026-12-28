@@ -31,35 +31,35 @@ def assess_country_risk(dimensions: Sequence[RiskDimension]) -> dict:
     names = [d.name.strip() for d in dimensions]
     if any(not n for n in names) or len(set(names)) != len(names):
         raise RiskModelInputError("dimension names must be non-empty and unique")
-    for d in dimensions:
-        if not isfinite(d.weight) or d.weight < 0:
+    for dimension in dimensions:
+        if not isfinite(dimension.weight) or dimension.weight < 0:
             raise RiskModelInputError("weights must be finite and non-negative")
     if abs(sum(d.weight for d in dimensions) - 1.0) > 1e-8:
         raise RiskModelInputError("dimension weights must sum to 1.0")
     rows = []
     weighted_inherent = weighted_residual = coverage = 0.0
-    for d in dimensions:
-        if not all(isinstance(v, int) and not isinstance(v, bool) for v in
-                   (d.inherent_likelihood, d.impact, d.velocity, d.reversibility)):
+    for dimension in dimensions:
+        if not all(isinstance(value, int) and not isinstance(value, bool) for value in
+                   (dimension.inherent_likelihood, dimension.impact, dimension.velocity, dimension.reversibility)):
             raise RiskModelInputError("likelihood, impact, velocity and reversibility must be integers")
-        if not 1 <= d.inherent_likelihood <= 5 or not 1 <= d.impact <= 5:
+        if not 1 <= dimension.inherent_likelihood <= 5 or not 1 <= dimension.impact <= 5:
             raise RiskModelInputError("likelihood and impact must be integers from 1 to 5")
-        if not 1 <= d.velocity <= 5 or not 1 <= d.reversibility <= 5:
+        if not 1 <= dimension.velocity <= 5 or not 1 <= dimension.reversibility <= 5:
             raise RiskModelInputError("velocity and reversibility must be integers from 1 to 5")
-        if not 0 <= d.control_effectiveness <= 1 or not 0 <= d.evidence_confidence <= 1:
+        if not 0 <= dimension.control_effectiveness <= 1 or not 0 <= dimension.evidence_confidence <= 1:
             raise RiskModelInputError("control effectiveness and evidence confidence must be 0..1")
-        inherent = d.inherent_likelihood * d.impact
-        residual = inherent * (1 - d.control_effectiveness)
-        weighted_inherent += d.weight * inherent
-        weighted_residual += d.weight * residual
-        coverage += d.weight * d.evidence_confidence
+        inherent = dimension.inherent_likelihood * dimension.impact
+        residual = inherent * (1 - dimension.control_effectiveness)
+        weighted_inherent += dimension.weight * inherent
+        weighted_residual += dimension.weight * residual
+        coverage += dimension.weight * dimension.evidence_confidence
         rows.append({
-            "name": d.name,
+            "name": dimension.name,
             "inherent_score_1_25": round(inherent, 2),
             "residual_score_1_25": round(residual, 2),
-            "velocity_1_5": d.velocity,
-            "reversibility_1_5": d.reversibility,
-            "evidence_confidence_pct": round(d.evidence_confidence * 100, 1),
+            "velocity_1_5": dimension.velocity,
+            "reversibility_1_5": dimension.reversibility,
+            "evidence_confidence_pct": round(dimension.evidence_confidence * 100, 1),
         })
     score_pct = weighted_residual / 25 * 100
     band = "LOW" if score_pct < 20 else "MODERATE" if score_pct < 40 else "ELEVATED" if score_pct < 60 else "HIGH" if score_pct < 80 else "SEVERE"
@@ -69,6 +69,7 @@ def assess_country_risk(dimensions: Sequence[RiskDimension]) -> dict:
         "residual_risk_pct": round(score_pct, 2),
         "risk_band": band,
         "evidence_coverage_pct": round(coverage * 100, 2),
+        "evidence_status": "ADEQUATE_FOR_SCREENING" if coverage >= 0.7 else "PROVISIONAL_INSUFFICIENT_EVIDENCE",
         "dimensions": rows,
         "decision_rule": "If evidence coverage is below 70%, treat the band as provisional and do not use it as a sole approval basis.",
         "limitations": [
@@ -93,8 +94,8 @@ class Scenario:
 def validate_scenarios(scenarios: Sequence[Scenario]) -> dict:
     if len(scenarios) < 3:
         raise RiskModelInputError("at least three distinct scenarios are required")
-    names = [s.name.strip().casefold() for s in scenarios]
-    if any(not n for n in names) or len(set(names)) != len(names):
+    names = [scenario.name.strip().casefold() for scenario in scenarios]
+    if any(not name for name in names) or len(set(names)) != len(names):
         raise RiskModelInputError("scenario names must be non-empty and unique")
     result = []
     for scenario in scenarios:
