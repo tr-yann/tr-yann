@@ -146,7 +146,17 @@ La documentation fait l'objet de contrôles automatiques de cohérence terminolo
 
 The 18 public laboratories include bilingual English and French documentation, with scope and evidence limitations stated in each relevant project.
 
-- [Dual-Door Portfolio Pathway Matrix (EN/FR)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md)
-- [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md)
-- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md)
-- [Employment Positioning and Case Studies (EN/FR)](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): separate senior Door A and Door B propositions with evidence boundaries.: scoped Door A, Door B and cross-door service designs with delivery, contractual and commercial controls.: separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses.: detailed applicability and evidence products for all five pathways across 18 existing and 2 proposed labs.
+## Portfolio governance and pathway documents
+
+- [Dual-Door Portfolio Pathway Matrix (EN)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md): applicability and evidence products for all five pathways across the 18 existing and 2 proposed labs.
+- [Matrice des parcours du portfolio à double identité (FR)](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md): version française complète, avec les deux portes, les cinq parcours et la correspondance MSc IBM.
+- [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md): separate Door A industrial cyber-resilience and Door B international growth, M&A and geopolitical-governance research prospectuses.
+- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): Door A, Door B and cross-door service scopes, deliverables, exclusions, delivery and commercial controls.
+- [Employment Positioning and Case Studies (EN/FR)](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): distinct senior employment propositions and interview cases, with professional experience separated from portfolio demonstrations.
+
+## Documents de référence du portfolio
+
+- [Matrice des parcours en français](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md) : correspondance détaillée des 18 laboratoires et des deux ajouts proposés avec les parcours emploi, conseil, doctorat, institutionnel et développement d'entreprise.
+- [Parcours de recherche doctorale](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md) : deux directions de recherche distinctes, avec questions, méthodes, accès aux données et exigences éthiques.
+- [Architecture des services de conseil de l'EI](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md) : offres structurées pour les Portes A et B, périmètres, livrables, exclusions et contrôles commerciaux.
+- [Positionnement emploi et études de cas](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md) : hiérarchie des métiers cibles et séparation des preuves professionnelles et des démonstrations du portfolio.
