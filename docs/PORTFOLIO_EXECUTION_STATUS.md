@@ -31,9 +31,9 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 09 | TOGAF Enterprise Architecture | Verified | Existing architecture and investment-governance baseline preserved |
 | 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved |
 | 11 | OT/ICS Security | Verified | Existing simulator, Purdue and IEC 62443 material preserved; no operational OT testing |
-| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry decision model merged; further country-risk and M&A work remains |
+| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains |
 | 13 | Data Privacy Governance | Verified | Existing privacy and transfer-governance baseline preserved |
-| 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product merged; DCF model PR pending validation |
+| 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged |
 | 15 | Deterministic Governance | Verified | Deterministic rule-based scope preserved; no AI/model-based decision systems |
 | 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved |
 | 17 | Software Supply Chain Security | Verified | Existing SBOM and vulnerability gate baseline preserved |
@@ -77,7 +77,7 @@ Do not describe Labs 19 and 20 as existing repositories until they are created a
 The following work is still outstanding and must not be inferred as completed:
 1. Perform a fresh baseline and technical gap audit of all 18 repositories.
 2. Implement and validate the advanced work packages in Labs 01-11, 13, 15-18, beyond the existing baseline.
-3. Deepen Lab 12 with country-risk analysis and cross-border M&A decision scenarios.
+3. Apply the Lab 12 models to a fully sourced, dated country case and integrate cross-border M&A decision scenarios, clearly separating desk research from field validation.
 4. Create standalone repositories 19 and 20 when repository creation is available.
 5. Build separate Door A and Door B employment case studies.
 6. Build scoped EI consulting service methods and client-ready deliverables.
