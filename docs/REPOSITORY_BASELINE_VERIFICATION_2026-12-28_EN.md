@@ -11,6 +11,8 @@ This is a time-stamped, read-only verification snapshot of the 18 existing labor
 | Expected laboratory repositories visible under tr-yann | 18/18 | All 18 named repositories were returned by the repository listing. |
 | Default-branch README successfully retrieved | 18/18 | Each repository's README.md was fetched from its default branch. |
 | Latest commit push quality workflow completed successfully | 18/18 | The newest commit returned by GitHub commit search for each repository had a completed, successful "Repository quality" workflow run. |
+| Source-validation jobs | 18/18 | Every repository quality run returned a completed, successful source-validation job. |
+| Secret-scan jobs | 18/18 | Every repository quality run returned a completed, successful secret-scan job. |
 | Additional dedicated DevSecOps workflow | 1/18 | Lab 04 also returned a successful "Secure DevSecOps Pipeline" workflow run. |
 | Live production or customer environment verified | 0 | No such claim is made by this snapshot. |
 | Independent human review verified | 0 | CI success is not a substitute for independent review. |
@@ -37,7 +39,7 @@ This is a time-stamped, read-only verification snapshot of the 18 existing labor
 | 17 | [lab17-software-supply-chain-security](https://github.com/tr-yann/lab17-software-supply-chain-security) | Retrieved | Completed - success |
 | 18 | [lab18-crisis-management](https://github.com/tr-yann/lab18-crisis-management) | Retrieved | Completed - success |
 
-Lab 04 additionally returned a completed, successful "Secure DevSecOps Pipeline" run.
+Lab 04 additionally returned a completed, successful "Secure DevSecOps Pipeline" run, including its "Security Scans" job.
 
 ## Technical interpretation
 
