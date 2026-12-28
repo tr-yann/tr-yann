@@ -4,7 +4,7 @@
 **Date :** 28 décembre 2026  
 **Statut :** Référentiel d'applicabilité et de livrables visés. Un niveau de parcours indique la pertinence et les preuves attendues, et non que tous les livrables sont achevés.
 
-Voir également la [version anglaise et les définitions détaillées](PORTFOLIO_PATHWAY_MATRIX_EN_FR.md).
+Voir également la [version anglaise et les définitions détaillées](PORTFOLIO_PATHWAY_MATRIX.en-fr.md).
 
 ## 1. Identités professionnelles et parcours
 
@@ -154,4 +154,4 @@ Utiliser précisément les niveaux suivants :
 
 Une modification documentaire n'est pas une implémentation. La réussite de la CI prouve uniquement les contrôles effectivement exécutés. Un exercice simulé n'est pas un exercice réel. Une recherche documentaire n'est pas un travail de terrain. Un modèle n'est ni une transaction, ni une décision d'investissement, ni un avis juridique, ni une prévision pays. Un protocole de recherche proposé n'est pas une recherche doctorale achevée.
 
-Voir la [spécification directrice](PORTFOLIO_MASTER_SPEC_EN.md), le [registre d'exécution](PORTFOLIO_EXECUTION_STATUS.md), les [parcours de recherche doctorale](DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md) et l'[architecture des services de conseil de l'EI](EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md).
+Voir la [spécification directrice](PORTFOLIO_MASTER_SPEC.en.md), le [registre d'exécution](PORTFOLIO_EXECUTION_STATUS.en.md), les [parcours de recherche doctorale](DOCTORAL_RESEARCH_PATHWAYS.en-fr.md) et l'[architecture des services de conseil de l'EI](EI_CONSULTING_SERVICE_ARCHITECTURE.en-fr.md).
