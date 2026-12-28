@@ -31,7 +31,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 09 | TOGAF Enterprise Architecture | Verified | Deterministic capability-investment portfolio optimiser added with budget constraints, mandatory initiatives, dependency closure, cycle detection, tie-breaking and automated tests. Local five-pathway mapping tailored and merged. |
 | 10 | Cyber Diplomacy | Verified | Deterministic evidence-completeness validator merged in PR #9; distinguishes technical activity, infrastructure, actor clustering, state sponsorship and public attribution, enforces provenance/cut-off/independent-source gates and never produces an automated attribution. CI and secret scan passed. |
 | 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
-| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains. Local five-pathway mapping tailored and merged. |
+| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines plus a dated, fully sourced France–Côte d'Ivoire desk-research case and cross-border M&A decision scenarios merged in PR #12. Customer discovery, partner due diligence and field validation remain open. |
 | 13 | Data Privacy Governance | Verified | Deterministic cross-border transfer assurance engine merged in PR #9 after CI and secret scan passed; mechanism-specific evidence gates, processor/onward-transfer controls, risk escalation and human-review-only outcome. No legal approval is automated. |
 | 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged. Local five-pathway mapping tailored and merged. |
 | 15 | Deterministic Governance | Verified | Versioned deterministic rules engine merged in PR #10: exact predicates, mandatory-rule precedence, conflict-to-review, no-match-to-review, time-bound authorised overrides and SHA-256 decision trace. CI and secret scan passed. No statistical/model-based decision systems. |
@@ -177,6 +177,16 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #9 merged after source validation and secret scan passed: https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/pull/9
 - No confidence score, actor identification, state-responsibility determination or public attribution is automated.
 
+### Lab 12 — France–Côte d'Ivoire market-entry case
+- Added a bilingual, dated desk-research case using IMF, World Bank, French Treasury, Ivorian Customs, CEPICI and Presidency sources.
+- Explicitly reconciles different macroeconomic forecast vintages rather than presenting a false consensus.
+- Analyses the December 2026 reform of the investment-promotion institution and flags transition-related process uncertainty.
+- Applies the market-entry and country-risk engines with source references, evidence-quality labels, scenario assumptions and mandatory gates.
+- Integrates hypothetical distributor, subsidiary, JV and acquisition options with cross-border M&A due-diligence workstreams linked to Lab 14.
+- PR #12 merged after source validation, automated tests, Bandit and secret scan passed: https://github.com/tr-yann/lab12-international-governance-expansion/pull/12
+- Model result is NO-GO for irreversible capital commitment because five mandatory gates remain unproven. This is a hypothetical desk case, not a client mandate or real investment recommendation.
+- Field validation, customer discovery, partner due diligence and local legal/tax review remain outstanding.
+
 ## Cross-pathway packages published
 
 - [Employment Positioning and Case Studies](EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): separate Door A and Door B propositions, interview cases, CV hierarchy and evidence discipline. Door A uses verified industrial CISO experience; Door B is explicitly portfolio-led.
@@ -198,7 +208,7 @@ Do not describe Labs 19 and 20 as existing repositories until they are created a
 The following work is still outstanding and must not be inferred as completed:
 1. Complete the deeper technical and subject-specific baseline audit for all 18 repositories, including workflow/release history, sources, tests, limitations and evidence maturity.
 2. Continue the remaining portions of the advanced work packages across the 18 repositories. Additional substantive implementations have now been merged in Labs 01-18, including the latest work in Labs 02-10, 13, 15, 17 and 18; this does not close every lab-specific work package. The detailed programme remains the controlling checklist, and work requiring external environments, authoritative country evidence or operational exercises remains open.
-3. Apply the Lab 12 models to a fully sourced, dated country case and integrate cross-border M&A decision scenarios, clearly separating desk research from field validation.
+3. The dated France–Côte d'Ivoire desk-research case and cross-border M&A decision scenarios are now merged in Lab 12. Remaining work is field validation: customer interviews, partner diligence, local legal/tax review and refreshed evidence from the new investment-promotion institution.
 4. Create standalone repositories 19 and 20 when repository creation is available; current integration supports repository contents and PRs but not repository creation.
 5. Tailor the published Door A and Door B employment cases to actual target vacancies and create evidence sheets for each application.
 6. Validate the EI service architecture against registration, insurance, contracts, tax, liability and delivery capability before commercial launch.
