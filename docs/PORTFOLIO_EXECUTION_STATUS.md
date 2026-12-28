@@ -93,6 +93,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Bilingual methodology and assumptions.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab14-it-governance-program-management/pull/10
 
+## Cross-pathway packages published
+
+- [Employment Positioning and Case Studies](EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): separate Door A and Door B propositions, interview cases, CV hierarchy and evidence discipline. Door A uses verified industrial CISO experience; Door B is explicitly portfolio-led.
+- [EI Consulting Service Architecture](EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): Door A, Door B and cross-door service designs with scope, deliverables, exclusions, client inputs, acceptance criteria, delivery lifecycle, commercial/legal controls and pricing variables.
+- [Doctoral Research Pathways](DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md): separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses, with questions, theoretical lenses, methods, data access, ethics, literature protocol and readiness gates.
+
+These are portfolio planning and positioning assets. They do not constitute signed consulting engagements, submitted doctoral applications, approved ethics protocols, completed literature reviews or empirical research.
+
 ## Proposed standalone repositories
 
 Repository creation is not exposed by the currently available GitHub integration. The specifications are in main, and tracked issues are open:
@@ -108,10 +116,10 @@ The following work is still outstanding and must not be inferred as completed:
 2. Implement and validate the remaining advanced work packages in Labs 02-06, 08, 10, 13, 15-18, beyond existing baselines and pathway mapping.
 3. Apply the Lab 12 models to a fully sourced, dated country case and integrate cross-border M&A decision scenarios, clearly separating desk research from field validation.
 4. Create standalone repositories 19 and 20 when repository creation is available; current integration supports repository contents and PRs but not repository creation.
-5. Build separate Door A and Door B employment case studies.
-6. Build scoped EI consulting service methods and client-ready deliverables.
-7. Build two distinct doctoral research packages with defensible research questions, literature strategies, methods, data access and ethics.
-8. Build institutional/international case studies and enterprise/investment outputs.
+5. Tailor the published Door A and Door B employment cases to actual target vacancies and create evidence sheets for each application.
+6. Validate the EI service architecture against registration, insurance, contracts, tax, liability and delivery capability before commercial launch.
+7. Progress both doctoral prospectuses through supervisor/programme fit, structured literature review, research design, data access, ethics and funding feasibility.
+8. Build sourced institutional/international case studies and enterprise/investment outputs.
 9. Validate any claims involving live cloud, identity, OT/ICS, tabletop exercises, client delivery or independent review in the appropriate authorised environment.
 
 ## Maturity labels
