@@ -12,7 +12,7 @@ This page helps reviewers distinguish executable engineering work, automated che
 | Verification item | Observed result | What it establishes |
 |---|---|---|
 | Main-branch integration | All 20 repositories are on `main`; the hardening changes and the Lab 19 and Lab 20 initial implementations are published | The portfolio is browsable from the default branch |
-| Repository Quality workflow | All 20 repositories have successful main-branch quality evidence. Lab 14's latest documentation-only update is awaiting runner assignment; its preceding run passed. | The checks implemented in each repository's workflow passed for that commit |
+| Repository Quality workflow | Successful latest push-triggered run on the current `main` commit in all 20 repositories, checked 28 Dec 2026. | The checks implemented in each repository's workflow passed for that commit |
 | Lab 4 dedicated pipeline | Successful Secure DevSecOps Pipeline run | Seeded SAST findings were verified; secure image build, health smoke test and configured Trivy scan completed for that run |
 | Lab 11 container check | Workflow includes image build and local Modbus/TCP listener smoke test | The simulator container starts and accepts a local TCP connection in CI; this is not a test against a real PLC |
 | Lab 17 container check | Workflow includes image build and HTTP health smoke test | The sample container starts and its health endpoint responds in CI |
@@ -73,7 +73,7 @@ A repository can have strong technical design and automated checks without havin
 | Élément vérifié | Résultat observé | Ce que cela établit |
 |---|---|---|
 | Intégration sur la branche principale | Les 20 dépôts sont sur `main` ; les travaux de durcissement et les premières implémentations des Labs 19 et 20 sont publiés | Le portefeuille est consultable depuis la branche par défaut |
-| Workflow Repository Quality | Les 20 dépôts disposent d'une exécution qualité réussie sur leur branche principale. La dernière mise à jour documentaire du Lab 14 attend l'affectation d'un runner ; l'exécution précédente a réussi. | Les contrôles définis dans chaque workflow ont réussi pour ce commit |
+| Workflow Repository Quality | Dernière exécution déclenchée par push réussie sur le commit `main` courant dans les 20 dépôts, vérifiée le 28 décembre 2026. | Les contrôles définis dans chaque workflow ont réussi pour ce commit |
 | Pipeline dédié du Lab 4 | Exécution Secure DevSecOps Pipeline réussie | Les détections SAST attendues ont été vérifiées ; l'image sécurisée, son test de santé et le scan Trivy configuré ont été exécutés |
 | Contrôle conteneur du Lab 11 | Le workflow construit l'image et teste l'écoute TCP Modbus locale | Le conteneur du simulateur démarre et accepte une connexion TCP locale en CI ; il ne s'agit pas d'un test sur un véritable automate |
 | Contrôle conteneur du Lab 17 | Le workflow construit l'image et teste le point de santé HTTP | Le conteneur d'exemple démarre et son point de santé répond en CI |
