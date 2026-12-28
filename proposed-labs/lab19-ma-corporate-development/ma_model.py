@@ -4,7 +4,7 @@ Illustrative only: outputs depend on user-supplied assumptions and are not
 transaction, accounting, tax, legal or investment advice.
 """
 from __future__ import annotations
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from math import isfinite
 from typing import Sequence
 
@@ -145,3 +145,23 @@ def value_target(inputs: DCFInputs) -> dict:
             "Synergy realisation and integration costs are explicit assumptions; avoid double counting in standalone forecasts.",
             "Negative or highly terminal-value-dependent outcomes require specialist review."],
     }
+
+
+def dcf_sensitivity(inputs: DCFInputs, wacc_values: Sequence[float], terminal_growth_values: Sequence[float]) -> dict:
+    """Return a deterministic enterprise-value sensitivity grid for WACC and terminal growth."""
+    if not wacc_values or not terminal_growth_values:
+        raise ModelInputError("at least one WACC and one terminal-growth value are required")
+    rows = []
+    for wacc in wacc_values:
+        for growth in terminal_growth_values:
+            _finite("sensitivity WACC", wacc, minimum=0)
+            _finite("sensitivity terminal growth", growth, minimum=0)
+            if wacc <= growth or wacc >= 1:
+                raise ModelInputError("each sensitivity point must satisfy 0 <= growth < WACC < 1")
+            result = value_target(replace(inputs, wacc=wacc, terminal_growth=growth))
+            rows.append({"wacc": wacc, "terminal_growth": growth,
+                         "enterprise_value": result["enterprise_value"],
+                         "equity_value": result["equity_value"]})
+    return {"rows": rows, "method": "Recalculate the full DCF at each WACC / terminal-growth pair.",
+            "limitations": ["Sensitivity is conditional on the supplied forecast and all other assumptions.",
+                            "It is not a probability distribution or valuation confidence interval."]}
