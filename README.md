@@ -3,6 +3,17 @@
 
 [Website](https://gbahou.com) | [LinkedIn](https://linkedin.com/in/tr-yann) | [GitHub](https://github.com/tr-yann)
 
+## Featured repositories
+
+The following six repositories provide a focused entry point into the portfolio. They are selected examples across cyber risk, industrial security, IT governance, assurance, corporate development and geopolitical risk.
+
+1. **[Lab 1 - NIS2 and DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management)** - Regulatory obligations, enterprise risk, risk-treatment governance and compliance evidence.
+2. **[Lab 11 - OT and ICS Security Architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture)** - Industrial security architecture, zone and conduit assurance, Purdue-level segmentation and safety constraints.
+3. **[Lab 14 - IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management)** - Executive governance, programme oversight, M&A due diligence, post-merger integration and DCF valuation.
+4. **[Lab 7 - ISO/IEC 27001 Lead Auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor)** - Risk-based audit methodology, evidence sampling, audit workpapers and evidence-integrity controls.
+5. **[Lab 19 - M&A and Corporate Development](https://github.com/tr-yann/lab19-ma-corporate-development)** - Transaction strategy, multidisciplinary due diligence, valuation, deal gates and integration governance.
+6. **[Lab 20 - Geopolitical and Country Risk](https://github.com/tr-yann/lab20-geopolitical-country-risk)** - Country exposure, evidence quality, scenario analysis, early-warning indicators and investment governance.
+
 I work across information security governance, enterprise risk, security architecture and international management. My experience spans industrial operations, multi-sector advisory work and the European Union Delegation in Togo.
 
 My work focuses on making governance operational: translating regulatory obligations, risk decisions and business priorities into architectures, controls, accountable processes and verifiable evidence. My interests include cross-border operations, industrial and critical-infrastructure resilience, cloud and identity security, third-party risk, crisis management and sustainable international expansion.
