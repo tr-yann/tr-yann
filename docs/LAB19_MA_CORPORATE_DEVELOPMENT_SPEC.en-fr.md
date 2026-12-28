@@ -194,12 +194,12 @@ Le registre des synergies doit préciser la référence initiale, la méthode de
 The standalone repository must contain, at minimum / Le dépôt autonome doit contenir au minimum :
 
 - `README.md` and `README.fr.md` with equivalent scope and instructions.
-- `docs/specification_en.md` and `docs/specification_fr.md`.
-- `docs/methodology_en.md` and `docs/methodology_fr.md`.
-- `docs/data_dictionary_en.md` and `docs/data_dictionary_fr.md`.
-- `docs/diligence_playbook_en.md` and `docs/diligence_playbook_fr.md`.
-- `docs/integration_playbook_en.md` and `docs/integration_playbook_fr.md`.
-- `docs/model_assumptions_en.md` and `docs/model_assumptions_fr.md`.
+- `docs/specification.en.md` and `docs/specification.fr.md`.
+- `docs/methodology.en.md` and `docs/methodology.fr.md`.
+- `docs/data_dictionary.en.md` and `docs/data_dictionary.fr.md`.
+- `docs/diligence_playbook.en.md` and `docs/diligence_playbook.fr.md`.
+- `docs/integration_playbook.en.md` and `docs/integration_playbook.fr.md`.
+- `docs/model_assumptions.en.md` and `docs/model_assumptions.fr.md`.
 - `src/` for deterministic analytical components.
 - `tests/` for unit, boundary, negative and regression tests.
 - `data/sample/` for clearly fictional sample data.
