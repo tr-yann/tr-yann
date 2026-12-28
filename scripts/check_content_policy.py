@@ -74,6 +74,7 @@ def scan_file(repository: str, root: Path, path: Path) -> list[str]:
         return [f"{repository}/{path.relative_to(root)}: invalid UTF-8"]
     errors = []
     relative = path.relative_to(root)
+    content = content.lstrip("\ufeff")
     for line_number, line in enumerate(content.splitlines(), start=1):
         if FORBIDDEN_ACRONYMS.search(line) or FORBIDDEN_TERMS.search(line):
             errors.append(f"{repository}/{relative}:{line_number}: prohibited terminology")
