@@ -28,6 +28,8 @@ REPOSITORIES = [
     "lab16-cloud-security-posture",
     "lab17-software-supply-chain-security",
     "lab18-crisis-management",
+    "lab19-ma-corporate-development",
+    "lab20-geopolitical-country-risk",
 ]
 
 INFO_SUFFIXES = {".md", ".mdx", ".rst", ".txt", ".adoc", ".html", ".yml", ".yaml"}
@@ -94,7 +96,7 @@ def main() -> int:
                 scanned += 1
                 errors.extend(scan_file(repository, root, path))
 
-    print(f"Scanned {scanned} informational files across the profile and 18 laboratories.")
+    print(f"Scanned {scanned} informational files across the profile and 20 laboratories.")
     if errors:
         print("\n".join(errors))
         print(f"\nFAILED: {len(errors)} content-policy finding(s).")
