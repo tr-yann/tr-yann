@@ -197,7 +197,7 @@ Do not describe Labs 19 and 20 as existing repositories until they are created a
 
 The following work is still outstanding and must not be inferred as completed:
 1. Complete the deeper technical and subject-specific baseline audit for all 18 repositories, including workflow/release history, sources, tests, limitations and evidence maturity.
-2. Implement and validate the remaining advanced work packages in Labs 02-06, 08, 10, 13, 15-18, beyond existing baselines and pathway mapping.
+2. Continue the remaining portions of the advanced work packages across the 18 repositories. Additional substantive implementations have now been merged in Labs 01-18, including the latest work in Labs 02-10, 13, 15, 17 and 18; this does not close every lab-specific work package. The detailed programme remains the controlling checklist, and work requiring external environments, authoritative country evidence or operational exercises remains open.
 3. Apply the Lab 12 models to a fully sourced, dated country case and integrate cross-border M&A decision scenarios, clearly separating desk research from field validation.
 4. Create standalone repositories 19 and 20 when repository creation is available; current integration supports repository contents and PRs but not repository creation.
 5. Tailor the published Door A and Door B employment cases to actual target vacancies and create evidence sheets for each application.
