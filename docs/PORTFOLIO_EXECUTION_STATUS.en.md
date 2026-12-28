@@ -299,3 +299,6 @@ The 20 laboratories now use a consistent language suffix convention: `.en.md` fo
 All internal document references, test path expectations and the repository quality workflow validators were updated. The temporary migration utility and workflow were removed from all 20 laboratories after the migration. The 22 accessible portfolio repositories were also checked for temporary, staging, backup, scratch and cache artifacts; none were found. The canonical convention is documented in [the bilingual naming standard](PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md).
 
 The rename was structural only. Existing technical content, implementation, tests, evidence and scope were preserved. The naming migration does not itself constitute an independent technical audit or live operational validation.
+
+
+The final language contract is now enforced in every laboratory repository. Each laboratory has an automated test for its bilingual README index and canonical language suffixes. Labs 19 and 20 additionally test that every combined `.en-fr.md` specification includes both English and French content markers. The repository quality workflows continue to validate local Markdown links and English/French document pairs where that validator is configured.
