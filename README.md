@@ -148,4 +148,5 @@ The 18 public laboratories include bilingual English and French documentation, w
 
 - [Dual-Door Portfolio Pathway Matrix (EN/FR)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md)
 - [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md)
-- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): scoped Door A, Door B and cross-door service designs with delivery, contractual and commercial controls.: separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses.: detailed applicability and evidence products for all five pathways across 18 existing and 2 proposed labs.
+- [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md)
+- [Employment Positioning and Case Studies (EN/FR)](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): separate senior Door A and Door B propositions with evidence boundaries.: scoped Door A, Door B and cross-door service designs with delivery, contractual and commercial controls.: separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses.: detailed applicability and evidence products for all five pathways across 18 existing and 2 proposed labs.
