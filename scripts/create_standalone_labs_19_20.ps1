@@ -50,6 +50,20 @@ $labs = @(
     }
 )
 
+# Preflight both names before creating either repository, avoiding a partial run
+# caused by one name already being occupied.
+foreach ($lab in $labs) {
+    $fullName = "$owner/$($lab.Repo)"
+    & gh repo view $fullName --json name 2>$null | Out-Null
+    $viewExitCode = $LASTEXITCODE
+    if ($viewExitCode -eq 0) {
+        throw "Repository already exists: $fullName. No repositories were created."
+    }
+    if ($viewExitCode -ne 1) {
+        throw "Could not verify repository availability for $fullName (gh exit code $viewExitCode)."
+    }
+}
+
 try {
     Invoke-Native -File 'git' -Arguments @('clone', '--depth', '1', $centralUrl, $tempRoot)
 
@@ -57,20 +71,15 @@ try {
         $fullName = "$owner/$($lab.Repo)"
         $destination = Join-Path $tempRoot $lab.Repo
 
-        # Do not overwrite or modify an existing repository.
-        & gh repo view $fullName --json name 2>$null | Out-Null
-        if ($LASTEXITCODE -eq 0) {
-            throw "Repository already exists: $fullName. No changes were made to it."
-        }
-
         New-Item -ItemType Directory -Path $destination | Out-Null
-        Copy-Item -Path (Join-Path $tempRoot (Join-Path 'tr-yann' $lab.Staging) '*') -Destination $destination -Recurse -Force
+        $stagingSource = Join-Path $tempRoot $lab.Staging
+        Copy-Item -Path (Join-Path $stagingSource '*') -Destination $destination -Recurse -Force
 
         $docs = Join-Path $destination 'docs'
         New-Item -ItemType Directory -Path $docs -Force | Out-Null
-        Copy-Item -Path (Join-Path $tempRoot (Join-Path 'tr-yann' $lab.Spec)) -Destination (Join-Path $docs 'advanced-specification.md')
-        Copy-Item -Path (Join-Path $tempRoot 'tr-yann/docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md') -Destination $docs
-        Copy-Item -Path (Join-Path $tempRoot 'tr-yann/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md') -Destination $docs
+        Copy-Item -Path (Join-Path $tempRoot $lab.Spec) -Destination (Join-Path $docs 'advanced-specification.md')
+        Copy-Item -Path (Join-Path $tempRoot 'docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md') -Destination $docs
+        Copy-Item -Path (Join-Path $tempRoot 'docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md') -Destination $docs
 
         Push-Location $destination
         try {
