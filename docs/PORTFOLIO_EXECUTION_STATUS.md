@@ -23,7 +23,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 01 | NIS2/DORA Risk Management | Verified | Risk-register governance assurance added: score reconciliation, residual risk, treatment governance, appetite escalation and validation of all 30 register entries. PR #9 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
 | 02 | Cloud Landing Zone | Verified | KMS-backed S3 and CloudTrail log encryption, automatic key rotation, scoped CloudTrail key access and TLS-only bucket transport merged in PR #10 after Terraform tests and secret scan passed. Live AWS validation not performed. |
 | 03 | Detection and Response | Verified | Static Wazuh custom-rule assurance, severity/group/MITRE/correlation validation and fail-closed illustrative response gates (IP validation, allowlist, reputation lookup, human approval, temporary block and rollback) merged in PR #9. CI and secret scan passed; no production firewall integration. |
-| 04 | DevSecOps | Verified | Additional secure-companion regression tests for SQL injection bypass, password-hash storage, token non-issuance and health-endpoint disclosure proposed in PR #8; CI pending. Intentionally vulnerable SAST fixture remains isolated. |
+| 04 | DevSecOps | Verified | Secure-companion regression tests for SQL injection bypass, password-hash storage, token non-issuance and health-endpoint disclosure merged in PR #8 after CI, Semgrep/Trivy security scans and secret scan passed. Intentionally vulnerable SAST fixture remains isolated. |
 | 05 | Zero Trust IAM | Verified | Keycloak scanner now requires HTTPS for non-loopback hosts and fails closed on repeated/duplicate pagination pages, malformed resources and excessive pagination. PR #10 merged after CI and secret scan passed. Direct group-membership scope retained; no live Keycloak validation. |
 | 06 | Threat Intelligence | Verified | Detection export now requires confidence >=70, source provenance and explicit analyst review; fictional training actor/domain corrected. PR #10 merged after CI, secret scan and runtime MISP stack smoke test passed. No real-world attribution or production ingestion is claimed. |
 | 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
@@ -37,7 +37,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 15 | Deterministic Governance | Verified | Versioned deterministic rules engine merged in PR #10: exact predicates, mandatory-rule precedence, conflict-to-review, no-match-to-review, time-bound authorised overrides and SHA-256 decision trace. CI and secret scan passed. No statistical/model-based decision systems. |
 | 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved. Local five-pathway mapping tailored and merged. |
 | 17 | Software Supply Chain Security | Verified | CycloneDX structural validator and image-bound SBOM SHA-256 manifest proposed in PR #10; CI pending. Manifest is explicitly unsigned and not an attestation. |
-| 18 | Crisis Management | Verified | Existing crisis governance and exercise-design baseline preserved. Local five-pathway mapping tailored and merged. |
+| 18 | Crisis Management | Verified | Deterministic tabletop decision-log and recovery-gate validator proposed in PR #10; CI pending. Designed exercise remains explicitly not conducted. |
 
 ## New advanced implementation delivered
 
@@ -154,6 +154,18 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Policy and decision SHA-256 digests with full rule-by-rule trace.
 - PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab15-algorithmic-governance/pull/10
 - Digests are not signatures or trusted timestamps; production needs authenticated identity and immutable external logging. The system remains strictly deterministic and rule-based.
+
+### Lab 04 — Secure application regression assurance
+- Added SQL-injection authentication-bypass regression, one-way password-hash persistence verification, no improvised token issuance and minimal health-endpoint disclosure tests.
+- Preserved the deliberately vulnerable fixture as an isolated SAST training target and retained the secure companion's production limitations.
+- PR #8 merged after source validation, secret scan and the existing Semgrep/Trivy security-scan workflow passed: https://github.com/tr-yann/lab4-secure-devsecops-pipeline/pull/8
+
+### Lab 18 — Crisis decision-log and recovery-gate assurance
+- Added a deterministic validator for unique decision IDs, timezone-aware timestamps, evidence, uncertainty, impact, authority, action owner, deadline, dependency, review trigger and approval status.
+- Conducted-exercise records require participant/facilitator metadata, after-action review and six recovery acceptance gates with owners and evidence references.
+- Design-only packs are explicitly distinguished from conducted exercises; untested or failed gates prevent executive-readiness status.
+- PR #10 open pending CI and secret scan: https://github.com/tr-yann/lab18-crisis-management/pull/10
+- The validator does not declare a real service recovered or accept residual risk.
 
 ## Cross-pathway packages published
 
