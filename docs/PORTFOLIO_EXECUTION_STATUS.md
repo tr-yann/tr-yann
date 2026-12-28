@@ -25,14 +25,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 03 | Detection and Response | Verified | Static Wazuh custom-rule assurance, severity/group/MITRE/correlation validation and fail-closed illustrative response gates (IP validation, allowlist, reputation lookup, human approval, temporary block and rollback) merged in PR #9. CI and secret scan passed; no production firewall integration. |
 | 04 | DevSecOps | Verified | Existing secure pipeline and isolated vulnerable fixture preserved. Local five-pathway mapping tailored and merged. |
 | 05 | Zero Trust IAM | Verified | Keycloak scanner now requires HTTPS for non-loopback hosts and fails closed on repeated/duplicate pagination pages, malformed resources and excessive pagination. PR #10 merged after CI and secret scan passed. Direct group-membership scope retained; no live Keycloak validation. |
-| 06 | Threat Intelligence | Verified | Detection export now requires confidence >=70, source provenance and explicit analyst review; fictional training actor/domain corrected. PR #10 open; runtime MISP stack validation pending. |
+| 06 | Threat Intelligence | Verified | Detection export now requires confidence >=70, source provenance and explicit analyst review; fictional training actor/domain corrected. PR #10 merged after CI, secret scan and runtime MISP stack smoke test passed. No real-world attribution or production ingestion is claimed. |
 | 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
 | 08 | Vulnerability Management | Verified | Deterministic evidence-aware prioritisation engine added with separate inherent/residual scores, mandatory P1 escalation gates, separate evidence coverage and automated tests. PR #9 merged after CI and secret scan passed. |
 | 09 | TOGAF Enterprise Architecture | Verified | Deterministic capability-investment portfolio optimiser added with budget constraints, mandatory initiatives, dependency closure, cycle detection, tie-breaking and automated tests. Local five-pathway mapping tailored and merged. |
 | 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved. Local five-pathway mapping tailored and merged. |
 | 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
 | 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains. Local five-pathway mapping tailored and merged. |
-| 13 | Data Privacy Governance | Verified | Existing privacy and transfer-governance baseline preserved. Local five-pathway mapping tailored and merged. |
+| 13 | Data Privacy Governance | Verified | Deterministic cross-border transfer assurance engine proposed in PR #9 with mechanism-specific evidence gates, onward-transfer/processor controls, risk escalation and human-review-only outcome; CI pending. No legal approval is automated. |
 | 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged. Local five-pathway mapping tailored and merged. |
 | 15 | Deterministic Governance | Verified | Deterministic rule-based scope preserved; no model-based decision systems. Local five-pathway mapping tailored and merged; CI explicitly guards the repository's deterministic scope. |
 | 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved. Local five-pathway mapping tailored and merged. |
@@ -116,6 +116,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Regression tests and bilingual assurance guidance.
 - PR #10 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab5-zero-trust-iam/pull/10
 - Scope remains direct membership in the two configured groups; effective permissions, nested role composition and live service-account permissions are not fully assessed.
+
+### Lab 06 — CTI provenance and detection-enablement gate
+- IOCs remain non-detection by default.
+- MISP detection export requires confidence >=70, a source reference and explicit analyst review.
+- Confidence, source provenance and review status are preserved in the exported attribute comment.
+- Training actor and domain are explicitly fictional.
+- PR #10 merged after source validation, runtime MISP stack smoke test and secret scan passed: https://github.com/tr-yann/lab6-threat-intelligence-pipeline/pull/10
+- Confidence is an analyst judgement, not a calibrated probability or proof of maliciousness; no real-world attribution or production ingestion is claimed.
 
 ### Lab 08 — Evidence-aware vulnerability prioritisation
 - Deterministic weighted model covering CVSS, asset criticality, exposure, exploit evidence, threat relevance and business impact.
