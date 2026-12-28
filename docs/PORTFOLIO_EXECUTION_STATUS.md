@@ -287,3 +287,6 @@ The final quality workflows additionally scan all tracked Markdown, Python, YAML
 - The content policy audit now includes all 20 laboratories and the central portfolio. Run 52376753307 passed after scanning 621 informational files, with no prohibited terminology, typographic dash characters or pictographic symbols.
 - The obsolete staging prototypes, staging-only workflow and repository-creation bootstrap script have been removed from the central repository. Permanent bilingual specifications remain in the central `docs/` directory.
 - No local Windows temporary folders were deleted because the local workstation filesystem is not accessible through the connected GitHub integration. The repository-side cleanup is complete.
+
+
+The final documentation policy now checks all 20 laboratories and the central portfolio for restricted terminology, typographic dash characters, pictographic symbols, decorative separators, non-ASCII symbols and embedded format controls. A leading UTF-8 byte-order mark is treated as an encoding signature rather than visible content. Mathematical, financial and process notation in the affected bilingual documents has been converted to plain text without changing the underlying meaning.
