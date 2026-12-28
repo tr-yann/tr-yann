@@ -1,4 +1,4 @@
-# Matrice des parcours du portfolio à double identité — Version française
+# Matrice des parcours du portfolio à double identité - Version française
 
 **Version :** 1.0  
 **Date :** 28 décembre 2026  
@@ -13,11 +13,11 @@ Voir également la [version anglaise et les définitions détaillées](PORTFOLIO
 
 Les cinq parcours de valorisation sont les suivants :
 
-- **EMP — Emploi salarié :** postes d'expertise senior, management, direction et fonctions exécutives.
-- **CONSULT — Conseil et entrepreneuriat :** missions de conseil de l'EI et évolution vers une entreprise.
-- **PHD — Recherche doctorale :** préparation de recherches distinctes pour les Portes A et B.
-- **INST — Institutionnel et international :** institutions, secteur public, programmes de développement et initiatives transfrontalières.
-- **ENTERPRISE — Investissement et développement d'entreprise :** création, partenariats, investissement, acquisitions, intégration et création de valeur.
+- **EMP - Emploi salarié :** postes d'expertise senior, management, direction et fonctions exécutives.
+- **CONSULT - Conseil et entrepreneuriat :** missions de conseil de l'EI et évolution vers une entreprise.
+- **PHD - Recherche doctorale :** préparation de recherches distinctes pour les Portes A et B.
+- **INST - Institutionnel et international :** institutions, secteur public, programmes de développement et initiatives transfrontalières.
+- **ENTERPRISE - Investissement et développement d'entreprise :** création, partenariats, investissement, acquisitions, intégration et création de valeur.
 
 ## 2. Définition des niveaux
 
@@ -57,7 +57,7 @@ Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif e
 
 ## 4. Livrables attendus par laboratoire et par parcours
 
-### Laboratoires 01 à 08 — Gouvernance et ingénierie cyber
+### Laboratoires 01 à 08 - Gouvernance et ingénierie cyber
 
 | Lab | EMP : preuve emploi | CONSULT : actif de conseil | PHD : recherche | INST : institutionnel | ENTERPRISE : valeur |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif e
 | 07 | Programme d'audit, échantillonnage, preuves, constats et reporting. | Préparation ISO 27001 ou audit interne, registre de preuves et actions correctives. | Qualité des preuves et pratiques d'assurance des SMSI. | Auditabilité des programmes institutionnels et financés par bailleurs. | Assurance des contrôles internes, investissements et acquisitions. |
 | 08 | Priorisation des vulnérabilités, SLA, exceptions et retests. | Diagnostic de maturité, backlog de remédiation et gouvernance des exceptions. | Comportement de remédiation et propriété du risque. | Divulgation coordonnée et remédiation des fournisseurs critiques. | Investissement de réduction d'exposition et cycle de vie technologique. |
 
-### Laboratoires 09 à 18 — Stratégie, architecture, gouvernance et résilience
+### Laboratoires 09 à 18 - Stratégie, architecture, gouvernance et résilience
 
 | Lab | EMP : preuve emploi | CONSULT : actif de conseil | PHD : recherche | INST : institutionnel | ENTERPRISE : valeur |
 |---|---|---|---|---|---|
@@ -85,7 +85,7 @@ Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif e
 | 17 | SBOM, dépendances, provenance, signature et attestations de release. | Revue de chaîne logicielle et exigences de preuves fournisseurs. | Gouvernance des risques de chaîne logicielle. | Achats logiciels sécurisés et assurance fournisseurs publics. | Concentration fournisseurs et due diligence technologique d'acquisition. |
 | 18 | Leadership de crise, décisions, communication et reprise. | Évaluation de préparation, conception de tabletop et plan d'amélioration. | Résilience organisationnelle et décision de crise. | Coordination multi-acteurs et réponse public-privé. | Continuité, perturbations géopolitiques et protection de valeur. |
 
-### Laboratoires 19 et 20 — Ajouts proposés Porte B
+### Laboratoires 19 et 20 - Ajouts proposés Porte B
 
 | Lab | EMP | CONSULT | PHD | INST | ENTERPRISE |
 |---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Un niveau Principal exige un dossier de preuves dédié. Un niveau Contributif e
 
 ## 5. Deux directions doctorales
 
-### Porte A — Gouvernance de la cybersécurité industrielle et résilience cyber-physique
+### Porte A - Gouvernance de la cybersécurité industrielle et résilience cyber-physique
 
 Question centrale possible : comment les dispositifs de gouvernance et les mécanismes de coordination entre sûreté et cybersécurité influencent-ils la mise en œuvre des capacités de cyber-résilience dans les organisations industrielles multi-sites ?
 
@@ -102,7 +102,7 @@ Laboratoires principaux : 1, 3, 7, 11, 16 et 18. Laboratoires en appui : 2, 4, 5
 
 Méthodes possibles : études de cas comparatives, analyse documentaire, entretiens semi-directifs sous réserve d'approbation éthique, traçage de processus et triangulation. Données potentielles : politiques, registres de risques, audits, dossiers d'incidents, continuité, accès tiers et entretiens. Les informations industrielles sensibles doivent rester protégées.
 
-### Porte B — Gouvernance de la croissance transfrontalière sous incertitude géopolitique et institutionnelle
+### Porte B - Gouvernance de la croissance transfrontalière sous incertitude géopolitique et institutionnelle
 
 Question centrale possible : comment les entreprises en expansion internationale intègrent-elles les risques géopolitiques et institutionnels dans la gouvernance des décisions d'entrée sur les marchés et d'acquisition transfrontalière, et comment ces choix influencent-ils l'adaptation et la performance organisationnelle ?
 
