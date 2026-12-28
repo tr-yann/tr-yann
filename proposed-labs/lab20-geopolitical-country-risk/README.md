@@ -1,4 +1,4 @@
-# Lab 20 prototype — Geopolitical and Country Risk Intelligence
+# Lab 20 prototype - Geopolitical and Country Risk Intelligence
 
 **Status / Statut :** Advanced prototype staged in the central portfolio repository. The standalone repository is not yet created.  
 **Door:** B primary; Door A supports cyber, critical infrastructure, supplier and operational resilience analysis.  
