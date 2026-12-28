@@ -10,7 +10,7 @@ This prototype implements two bounded analytical components from the approved La
 
 - Evidence-aware weighted country-risk scoring, separating inherent exposure, control effectiveness, residual exposure and evidence coverage.
 - Validation and structured output for at least three geopolitical scenarios, including drivers, early-warning indicators, business impacts, response options, horizon and analyst confidence.
-- Explicit rule that low evidence coverage makes the risk band provisional.
+- Explicit provisional status when weighted evidence coverage is below 70%, with validation of ordinal ratings, duplicate dimensions and scenario integrity.
 - No probability weighting, predictive claim, sanctions clearance or automated legal determination.
 
 Run from this directory:
