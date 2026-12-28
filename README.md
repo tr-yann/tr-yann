@@ -7,6 +7,16 @@ I work across information security governance, enterprise risk, security archite
 
 My work focuses on making governance operational: translating regulatory obligations, risk decisions and business priorities into architectures, controls, accountable processes and verifiable evidence. My interests include cross-border operations, industrial and critical-infrastructure resilience, cloud and identity security, third-party risk, crisis management and sustainable international expansion.
 
+## Professional portfolio architecture
+
+This portfolio supports two complementary professional tracks and five application pathways:
+
+- **Door A:** IT, Digital Governance and Cybersecurity Leadership.
+- **Door B:** International Business and Organisational Governance, including international strategy, M&A, corporate development, geopolitics and country risk.
+- **Pathways:** senior employment; entrepreneurship and consulting; doctoral research; institutional and international opportunities; investment and enterprise development.
+
+The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research boundaries and evidence standards are documented in the [Dual-Track Professional Portfolio Master Specification](docs/PORTFOLIO_MASTER_SPEC_EN.md). This is a target architecture, not a claim that all planned enhancements are complete.
+
 ## Portfolio at a glance
 
 **18 applied laboratories · 9 code-enabled technical labs · 9 governance and strategy case studies · English and French documentation**
