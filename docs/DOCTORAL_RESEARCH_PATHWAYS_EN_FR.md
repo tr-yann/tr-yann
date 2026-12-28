@@ -217,9 +217,9 @@ Les données potentielles comprennent les sources pays et réglementaires, docum
 
 ### Portfolio links / Laboratoires associés
 
-Primary: Labs 9, 12, 14, 18, 19 and 20. Supporting: Labs 10 and 13. Lab 19 and Lab 20 remain proposed standalone repositories; current M&A and country-risk implementations are housed in Labs 14 and 12 respectively.
+Primary: Labs 9, 12, 14, 18, 19 and 20. Supporting: Labs 10 and 13. Labs 19 and 20 are active standalone repositories with dedicated M&A and geopolitical country-risk implementations.
 
-Principaux : laboratoires 9, 12, 14, 18, 19 et 20. En appui : laboratoires 10 et 13. Les laboratoires 19 et 20 restent des dépôts autonomes proposés ; les implémentations M&A et risque pays actuelles sont respectivement hébergées dans les laboratoires 14 et 12.
+Principaux : laboratoires 9, 12, 14, 18, 19 et 20. En appui : laboratoires 10 et 13. Les laboratoires 19 et 20 sont des dépôts autonomes actifs qui comportent des implémentations dédiées au M&A et au risque géopolitique pays.
 
 ### Potential contribution / Contribution possible
 
@@ -284,9 +284,9 @@ Une proposition de recherche, une étude pilote, une étude empirique et une th�
 ## 6. Portfolio implementation map / Cartographie des laboratoires
 
 - Door A: Labs 1, 2, 3, 4, 5, 6, 7, 8, 11 and 16 provide the strongest governance, engineering and assurance evidence; Labs 17 and 18 support supply-chain and resilience dimensions.
-- Door B: Labs 9, 12 and 14 provide enterprise architecture, international expansion, M&A governance and valuation foundations; proposed Labs 19 and 20 provide dedicated future specialisation in M&A and geopolitical country risk.
+- Door B: Labs 9, 12 and 14 provide enterprise architecture, international expansion, M&A governance and valuation foundations; Labs 19 and 20 provide dedicated implementations and evidence in M&A and geopolitical country risk.
 - Cross-door: Labs 10, 13, 15 and 18 connect international context, privacy, accountability and organisational crisis governance.
 
 - Porte A : les laboratoires 1, 2, 3, 4, 5, 6, 7, 8, 11 et 16 fournissent les principales preuves de gouvernance, d'ingénierie et d'assurance ; les laboratoires 17 et 18 complètent les dimensions chaîne d'approvisionnement et résilience.
-- Porte B : les laboratoires 9, 12 et 14 fournissent les fondations en architecture d'entreprise, expansion internationale, gouvernance M&A et valorisation ; les laboratoires 19 et 20 proposés apportent une spécialisation future dédiée au M&A et au risque géopolitique pays.
+- Porte B : les laboratoires 9, 12 et 14 fournissent les fondations en architecture d'entreprise, expansion internationale, gouvernance M&A et valorisation ; les laboratoires 19 et 20 apportent des implémentations et des preuves dédiées au M&A et au risque géopolitique pays.
 - Transversal : les laboratoires 10, 13, 15 et 18 relient contexte international, confidentialité, responsabilité et gouvernance des crises organisationnelles.
