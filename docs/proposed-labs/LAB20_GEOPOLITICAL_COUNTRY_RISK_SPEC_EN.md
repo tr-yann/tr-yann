@@ -1,4 +1,4 @@
-# Lab 20 — Geopolitical and Country Risk Intelligence
+# Lab 20 - Geopolitical and Country Risk Intelligence
 ## Advanced analytical laboratory specification
 
 **Door:** B primary; Door A contributes cyber, infrastructure, supplier, continuity and operational resilience analysis.
