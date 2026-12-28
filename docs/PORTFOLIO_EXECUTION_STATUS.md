@@ -248,3 +248,13 @@ Use only the highest evidence-backed label:
 - Operationally adopted
 
 A documentation merge does not imply implementation. Passing CI proves only the checks actually run. Simulations and fictional case studies are not client results.
+
+
+## Bilingual Lab 19 and Lab 20 specifications published
+
+- Published full advanced English and French specifications for Lab 19 in `docs/proposed-labs/LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md`.
+- Published full advanced English and French specifications for Lab 20 in `docs/proposed-labs/LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md`.
+- Added separate French README files for both prototypes. Each prototype now has `README.md` and `README.fr.md`.
+- Updated `scripts/create_standalone_labs_19_20.ps1` to copy the bilingual specifications, require both README language files and implementation/test directories, and run tests before repository publication.
+- Standalone repository creation is still pending local execution with authenticated GitHub CLI because the connected GitHub integration does not expose a repository-creation operation.
+- The prototypes remain advanced staged implementations, not completed standalone laboratories. Their full required artefacts, independent review and external validation remain governed by the bilingual specifications.
