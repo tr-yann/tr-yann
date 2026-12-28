@@ -145,3 +145,5 @@ La documentation fait l'objet de contrôles automatiques de cohérence terminolo
 </details>
 
 The 18 public laboratories include bilingual English and French documentation, with scope and evidence limitations stated in each relevant project.
+
+- [Dual-Door Portfolio Pathway Matrix (EN/FR)](docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md): detailed applicability and evidence products for all five pathways across 18 existing and 2 proposed labs.
