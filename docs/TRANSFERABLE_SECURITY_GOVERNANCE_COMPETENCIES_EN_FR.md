@@ -3,7 +3,7 @@
 ## English
 
 ### Purpose
-The 18 laboratories are designed as a connected portfolio, not 18 isolated tool demonstrations. They show how reusable security and governance capabilities can be adapted to different technologies, operating models, sectors and regulatory environments.
+The 20 laboratories are designed as a connected portfolio, not 20 isolated tool demonstrations. They show how reusable security and governance capabilities can be adapted to different technologies, operating models, sectors and regulatory environments.
 
 A framework is not a tool, a certification or a substitute for professional judgement. Framework mappings in these laboratories are scoped learning and design references. Applicability, control selection and legal interpretation must be validated for each organisation.
 
@@ -11,18 +11,18 @@ A framework is not a tool, a certification or a substitute for professional judg
 
 | Transferable capability | What can be reused across environments | Representative labs |
 |---|---|---|
-| Risk identification, analysis and treatment | Context, assets, threats, vulnerabilities, impact, likelihood, treatment, residual risk and acceptance | 1, 2, 8, 11, 12, 13, 16, 18 |
-| Control design and assurance | Translate obligations and risk into control objectives, implementation evidence, testing and remediation | 1, 2, 4, 7, 9, 13, 14, 17 |
+| Risk identification, analysis and treatment | Context, assets, threats, vulnerabilities, impact, likelihood, treatment, residual risk and acceptance | 1, 2, 8, 11, 12, 13, 16, 18, 19, 20 |
+| Control design and assurance | Translate obligations and risk into control objectives, implementation evidence, testing and remediation | 1, 2, 4, 7, 9, 13, 14, 17, 19, 20 |
 | Identity and access governance | Identity lifecycle, least privilege, segregation of duties, privileged access, service identities and periodic review | 2, 5, 11, 13, 16 |
-| Secure architecture and engineering | Security requirements, architecture decisions, segmentation, secure defaults, threat modelling and change control | 2, 4, 5, 9, 11, 16, 17 |
+| Secure architecture and engineering | Security requirements, architecture decisions, segmentation, secure defaults, threat modelling and change control | 2, 4, 5, 9, 11, 16, 17, 19 |
 | Detection, investigation and response | Telemetry, triage, incident classification, containment, evidence preservation, escalation and lessons learned | 3, 6, 8, 10, 11, 16, 17, 18 |
 | Vulnerability and exposure management | Discovery, validation, prioritisation, ownership, remediation, exception handling and retesting | 4, 6, 8, 11, 16, 17 |
-| Third-party and supply-chain assurance | Due diligence, dependency/supplier visibility, contractual controls, evidence requests, monitoring and exit planning | 1, 2, 6, 13, 14, 17 |
-| Privacy and information governance | Data inventory, classification, lawful processing, minimisation, impact assessment, transfer controls and retention | 1, 2, 3, 6, 13, 18 |
-| Regulatory mapping and auditability | Applicability assessment, obligations-to-controls traceability, evidence quality, findings and corrective actions | 1, 2, 3, 7, 13, 14, 18 |
-| Operational resilience and crisis leadership | Critical service priorities, dependencies, roles, communications, recovery objectives, exercises and improvement | 3, 8, 11, 14, 16, 18 |
-| Enterprise and international governance | Decision rights, accountability, stakeholder alignment, market/context analysis, operating model and performance oversight | 9, 10, 12, 14, 18 |
-| Security measurement and continual improvement | Baselines, KPIs/KRIs, control effectiveness, trends, exceptions, lessons and improvement backlogs | 1, 3, 7, 8, 14, 16, 18 |
+| Third-party and supply-chain assurance | Due diligence, dependency/supplier visibility, contractual controls, evidence requests, monitoring and exit planning | 1, 2, 6, 13, 14, 17, 19, 20 |
+| Privacy and information governance | Data inventory, classification, lawful processing, minimisation, impact assessment, transfer controls and retention | 1, 2, 3, 6, 13, 18, 19, 20 |
+| Regulatory mapping and auditability | Applicability assessment, obligations-to-controls traceability, evidence quality, findings and corrective actions | 1, 2, 3, 7, 13, 14, 18, 19, 20 |
+| Operational resilience and crisis leadership | Critical service priorities, dependencies, roles, communications, recovery objectives, exercises and improvement | 3, 8, 11, 14, 16, 18, 19, 20 |
+| Enterprise and international governance | Decision rights, accountability, stakeholder alignment, market/context analysis, operating model and performance oversight | 9, 10, 12, 14, 18, 19, 20 |
+| Security measurement and continual improvement | Baselines, KPIs/KRIs, control effectiveness, trends, exceptions, lessons and improvement backlogs | 1, 3, 7, 8, 14, 16, 18, 19, 20 |
 
 ### 2. Frameworks as complementary lenses
 
@@ -62,6 +62,8 @@ The reusable asset is the method and control objective. The implementation must 
 - **From privacy to supplier assurance:** reuse data classification, processing records, transfer assessments and evidence requests when evaluating cloud providers and subcontractors.
 - **From software supply chain to vulnerability management:** connect SBOM and provenance (Lab 17) to exposure triage, remediation ownership, exception approval and retesting (Lab 8).
 - **From enterprise architecture to international expansion:** reuse capability mapping, decision rights, risk ownership and performance measures when entering a new jurisdiction or integrating an acquired entity.
+- **From M&A diligence to integration governance:** use Lab 19 to connect target screening, evidence quality, valuation assumptions, mandatory deal gates, Day 1 readiness and synergy ownership.
+- **From geopolitical exposure to capital allocation:** use Lab 20 to connect country-risk evidence, scenarios, early-warning indicators, supplier dependencies and staged investment decisions.
 
 ### 5. Sector and organisational applicability
 
@@ -96,7 +98,7 @@ Together, the laboratories demonstrate a lifecycle: understand context and risk;
 ## Français
 
 ### Objet
-Les 18 laboratoires constituent un portefeuille cohérent, et non 18 démonstrations isolées d'outils. Ils illustrent l'adaptation de capacités réutilisables de sécurité et de gouvernance à différentes technologies, organisations, activités et réglementations.
+Les 20 laboratoires constituent un portefeuille cohérent, et non 20 démonstrations isolées d'outils. Ils illustrent l'adaptation de capacités réutilisables de sécurité et de gouvernance à différentes technologies, organisations, activités et réglementations.
 
 Un référentiel n'est ni un outil, ni une certification, ni un substitut au jugement professionnel. Les correspondances présentées sont des références pédagogiques et de conception limitées au périmètre de chaque laboratoire. L'applicabilité, le choix des contrôles et l'interprétation juridique doivent être validés pour chaque organisation.
 
@@ -104,18 +106,18 @@ Un référentiel n'est ni un outil, ni une certification, ni un substitut au jug
 
 | Compétence transférable | Éléments réutilisables dans différents environnements | Laboratoires représentatifs |
 |---|---|---|
-| Identification, analyse et traitement des risques | Contexte, actifs, menaces, vulnérabilités, impacts, vraisemblance, traitement, risque résiduel et acceptation | 1, 2, 8, 11, 12, 13, 16, 18 |
-| Conception et assurance des contrôles | Traduction des obligations et risques en objectifs de contrôle, preuves de mise en œuvre, tests et remédiation | 1, 2, 4, 7, 9, 13, 14, 17 |
+| Identification, analyse et traitement des risques | Contexte, actifs, menaces, vulnérabilités, impacts, vraisemblance, traitement, risque résiduel et acceptation | 1, 2, 8, 11, 12, 13, 16, 18, 19, 20 |
+| Conception et assurance des contrôles | Traduction des obligations et risques en objectifs de contrôle, preuves de mise en œuvre, tests et remédiation | 1, 2, 4, 7, 9, 13, 14, 17, 19, 20 |
 | Gouvernance des identités et des accès | Cycle de vie des identités, moindre privilège, séparation des tâches, accès privilégiés, identités de service et revues périodiques | 2, 5, 11, 13, 16 |
-| Architecture et ingénierie sécurisées | Exigences de sécurité, décisions d'architecture, segmentation, paramètres sécurisés, modélisation des menaces et gestion des changements | 2, 4, 5, 9, 11, 16, 17 |
+| Architecture et ingénierie sécurisées | Exigences de sécurité, décisions d'architecture, segmentation, paramètres sécurisés, modélisation des menaces et gestion des changements | 2, 4, 5, 9, 11, 16, 17, 19 |
 | Détection, investigation et réponse | Télémétrie, qualification, classification, confinement, préservation des preuves, escalade et retour d'expérience | 3, 6, 8, 10, 11, 16, 17, 18 |
 | Gestion des vulnérabilités et de l'exposition | Découverte, validation, priorisation, responsabilité, remédiation, dérogations et contre-tests | 4, 6, 8, 11, 16, 17 |
-| Assurance des tiers et de la chaîne d'approvisionnement | Due diligence, visibilité des dépendances/fournisseurs, contrôles contractuels, demandes de preuves, surveillance et sortie | 1, 2, 6, 13, 14, 17 |
-| Protection de la vie privée et gouvernance de l'information | Inventaire, classification, licéité, minimisation, analyse d'impact, transferts et conservation | 1, 2, 3, 6, 13, 18 |
-| Cartographie réglementaire et auditabilité | Analyse d'applicabilité, traçabilité obligations-contrôles, qualité des preuves, constats et actions correctives | 1, 2, 3, 7, 13, 14, 18 |
-| Résilience opérationnelle et pilotage de crise | Priorités des services critiques, dépendances, rôles, communications, objectifs de reprise, exercices et amélioration | 3, 8, 11, 14, 16, 18 |
-| Gouvernance d'entreprise et internationale | Droits de décision, responsabilités, alignement des parties prenantes, analyse du contexte et des marchés, modèle opérationnel et pilotage | 9, 10, 12, 14, 18 |
-| Mesure de la sécurité et amélioration continue | Référentiels de base, KPI/KRI, efficacité des contrôles, tendances, dérogations, retours d'expérience et plans d'amélioration | 1, 3, 7, 8, 14, 16, 18 |
+| Assurance des tiers et de la chaîne d'approvisionnement | Due diligence, visibilité des dépendances/fournisseurs, contrôles contractuels, demandes de preuves, surveillance et sortie | 1, 2, 6, 13, 14, 17, 19, 20 |
+| Protection de la vie privée et gouvernance de l'information | Inventaire, classification, licéité, minimisation, analyse d'impact, transferts et conservation | 1, 2, 3, 6, 13, 18, 19, 20 |
+| Cartographie réglementaire et auditabilité | Analyse d'applicabilité, traçabilité obligations-contrôles, qualité des preuves, constats et actions correctives | 1, 2, 3, 7, 13, 14, 18, 19, 20 |
+| Résilience opérationnelle et pilotage de crise | Priorités des services critiques, dépendances, rôles, communications, objectifs de reprise, exercices et amélioration | 3, 8, 11, 14, 16, 18, 19, 20 |
+| Gouvernance d'entreprise et internationale | Droits de décision, responsabilités, alignement des parties prenantes, analyse du contexte et des marchés, modèle opérationnel et pilotage | 9, 10, 12, 14, 18, 19, 20 |
+| Mesure de la sécurité et amélioration continue | Référentiels de base, KPI/KRI, efficacité des contrôles, tendances, dérogations, retours d'expérience et plans d'amélioration | 1, 3, 7, 8, 14, 16, 18, 19, 20 |
 
 ### 2. Référentiels comme angles complémentaires
 
