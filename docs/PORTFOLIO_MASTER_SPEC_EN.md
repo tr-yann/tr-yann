@@ -43,7 +43,7 @@ A repository can serve several pathways through distinct outputs. A generic READ
 2. **One shared portfolio, differentiated propositions:** maintain common infrastructure while keeping role narratives, case studies, service catalogues and research directions distinct.
 3. **Evidence before claims:** distinguish implemented code, automated tests, simulated exercises, analytical case studies, desk research, real client work, live deployment and independently validated outcomes.
 4. **No invented experience:** repositories are portfolio evidence, not proof of client delivery, production operation, certification, academic credit or completed research unless separately substantiated.
-5. **No automated decision systems scope:** do not add automated decision systems, opaque automated decision systems, opaque automated decision systems, prompt engineering or model-based decision systems. Lab 15 remains explicitly deterministic and rule-based.
+5. **Deterministic scope:** keep portfolio decision engines explicit, deterministic and rule-based. Do not introduce model-driven decision systems or prompt-engineering projects. Lab 15 remains explicitly rule-based.
 6. **Research integrity:** no fabricated sources, data, interviews, fieldwork, results or literature reviews. Label research proposals and desk-based analyses accurately.
 7. **Commercial integrity:** consulting assets must include scope, assumptions, exclusions, authorisation requirements, confidentiality, data handling, deliverables and acceptance criteria where relevant.
 8. **Bilingual delivery:** English and French documentation should be equivalent in substance. Prefer one bilingual document where practical; otherwise use clearly paired EN/FR files.
@@ -161,7 +161,7 @@ The following is the target scope for the existing 18 repositories and two propo
 | 12 | lab12-international-governance-expansion | B/A | International strategy, market selection, entry modes, country risk, legal/regulatory exposure, partnerships, operating models and expansion roadmap. | EMP, CONSULT, INST, ENTERPRISE, PHD |
 | 13 | lab13-data-privacy-governance | A/B | Privacy accountability, processing inventory, DPIA, retention, international transfers and regulatory governance. | EMP, CONSULT, INST; PHD supporting |
 | 14 | lab14-it-governance-program-management | A/B | IT and corporate governance, strategic alignment, portfolio prioritisation, investment oversight, programme delivery, budgets, KPIs and executive reporting. | EMP, CONSULT, INST, ENTERPRISE; PHD supporting |
-| 15 | lab15-algorithmic-governance | A/B | Deterministic, explicit-rule governance only: decision rights, rule traceability, logs, change control, accountability and assurance. No automated decision systems or model-based decision systems. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
+| 15 | lab15-algorithmic-governance | A/B | Deterministic, explicit-rule governance only: decision rights, rule traceability, logs, change control, accountability and assurance. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
 | 16 | lab16-cloud-security-posture | A | Multi-account posture, drift detection, guarded remediation, exception handling, evidence and change assurance. | EMP, CONSULT; PHD supporting |
 | 17 | lab17-software-supply-chain-security | A | SBOM lifecycle, dependency risk, provenance, signing, vulnerability gates and release attestations. | EMP, CONSULT, INST; PHD supporting |
 | 18 | lab18-crisis-management | A/B | Cyber and enterprise crisis governance, scenario exercises, decision logs, communications, recovery objectives, lessons learned and improvement tracking. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
@@ -207,13 +207,13 @@ M&A is included as a dedicated capability in Lab 19. It is not represented as a 
 
 ### Excluded scope
 
-Do not add prompt engineering, NLP/opaque automated decision systems, automated decision systems, opaque automated decision systems or model-based decision systems. Keep Lab 15 deterministic and rule-based. Where a source curriculum contains such modules, they are intentionally excluded from this portfolio's scope.
+Keep the portfolio within its defined cybersecurity, governance, industrial resilience and international management scope. Lab 15 remains deterministic and rule-based. Unrelated curriculum topics are outside this portfolio's scope.
 
 ---
 
 ## 7. Doctoral research architecture
 
-The portfolio preserves two non-automated decision systems doctoral directions.
+The portfolio preserves two separate doctoral research directions.
 
 ### Door A research direction
 Industrial and critical-infrastructure cybersecurity, OT/ICS security, cyber-physical resilience, cybersecurity governance in complex industrial organisations, cross-site risk management, continuity and recovery.
@@ -237,7 +237,7 @@ Candidate labs: 9, 12, 14, 15, 18, 19 and 20, with 10 and 13 as supporting evide
 - Limitations and feasible contribution.
 - Research proposal or working-paper outline.
 
-Do not claim completed empirical research when only a desk study or proposed design exists. No automated decision systems-related research themes are in scope.
+Do not claim completed empirical research when only a desk study or proposed design exists. Research themes must remain within the two defined doctoral directions.
 
 ---
 
@@ -353,7 +353,7 @@ The portfolio succeeds when it can support, without conflating them:
 - A coherent Door A senior executive / employee proposition.
 - A coherent Door B international management / strategy proposition.
 - Credible and scoped consulting offers for the EI and future enterprise.
-- Research-ready materials for both non-automated decision systems doctoral directions.
+- Research-ready materials for both doctoral directions.
 - Institutional and international case studies.
 - Corporate development, M&A and geopolitical analysis capabilities.
 - Reproducible, technically sound evidence where implementation is claimed.
