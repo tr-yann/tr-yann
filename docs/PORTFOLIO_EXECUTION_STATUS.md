@@ -20,14 +20,14 @@ A read-only verification snapshot confirms that all 18 expected repositories are
 
 ## Lab 19 and Lab 20 prototype work - staged 28 December 2026
 
-Advanced executable prototypes have been added under `proposed-labs/` in this central repository while standalone repository creation remains open.
+Advanced standalone repositories have now been created and populated. The central `proposed-labs/` copies remain the source prototypes and specifications.
 
 - **Lab 19 - M&A / Corporate Development:** target screening with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and a separate gross-debt/cash/debt-like-items/working-capital bridge; WACC and terminal-growth sensitivity grid; regression tests. Local test execution: 7/7 passed.
 - **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, explicit provisional status below 70% evidence coverage, and a three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 7/7 passed.
 - Both prototypes are bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. Lab 15 remains strictly deterministic and rule-based.
-- These files are **staging prototypes inside the central repository**, not standalone Lab 19 and Lab 20 repositories. The original specifications and issues remain authoritative for the complete deliverables and repository migration.
-- A dedicated [prototype quality workflow](../.github/workflows/proposed-labs-quality.yml) now compiles and runs both test suites on relevant pushes and pull requests. The local test runs passed 7/7 per prototype; a GitHub-hosted run for this new workflow has not yet been verified.
-- A guarded PowerShell bootstrap is available at [scripts/create_standalone_labs_19_20.ps1](../scripts/create_standalone_labs_19_20.ps1). It requires local Git, Python, GitHub CLI authentication and an explicit public/private visibility choice. It preflights both repository names, runs tests, and refuses to overwrite an existing repository.
+- The standalone repositories are now populated with bilingual READMEs, executable deterministic models, supplementary governance modules, automated tests, synthetic case data, bilingual methodology, data dictionaries, governance guidance, advanced specifications and GitHub Actions quality workflows. The original specifications remain authoritative for the complete scope.
+- Each standalone repository now has its own GitHub Actions workflow for unit tests, Python compilation and the content character policy. Lab 19's first GitHub-hosted workflow run completed successfully. Lab 20's first run was queued at the time of this update and remains subject to final CI confirmation.
+- The repositories were created directly by the owner and populated through the GitHub integration. No local bootstrap is required for the initial publication.
 
 Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
 
@@ -258,3 +258,28 @@ A documentation merge does not imply implementation. Passing CI proves only the 
 - Updated `scripts/create_standalone_labs_19_20.ps1` to copy the bilingual specifications, require both README language files and implementation/test directories, and run tests before repository publication.
 - Standalone repository creation is still pending local execution with authenticated GitHub CLI because the connected GitHub integration does not expose a repository-creation operation.
 - The prototypes remain advanced staged implementations, not completed standalone laboratories. Their full required artefacts, independent review and external validation remain governed by the bilingual specifications.
+
+
+## Lab 19 and Lab 20 standalone implementation - 28 December 2026
+
+Both repositories have been created by the owner and populated on their `main` branches.
+
+### Lab 19 - M&A, Corporate Development and Investment Governance
+- Repository: https://github.com/tr-yann/lab19-ma-corporate-development
+- Implemented deterministic target screening, evidence-aware DCF valuation, enterprise-to-equity bridge and WACC / terminal-growth sensitivity.
+- Added a due diligence evidence register, evidence freshness checks, mandatory deal gates, integration workstream governance, Day 1 readiness checks and synergy tracking.
+- Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
+- Added synthetic case data and GitHub Actions quality workflow.
+- GitHub Actions run 1 completed successfully. Unit tests, Python compilation and content policy check passed.
+- CI success confirms the configured software checks only. It does not validate valuation assumptions, evidence quality, transaction suitability or a real integration.
+
+### Lab 20 - Geopolitical Risk, Country Intelligence and International Investment Strategy
+- Repository: https://github.com/tr-yann/lab20-geopolitical-country-risk
+- Implemented evidence-aware inherent and residual risk assessment, evidence coverage, scenario validation and deterministic early-warning indicator thresholds.
+- Added stale-data escalation, source references, indicator ownership, exposure links and review limitations.
+- Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
+- Added synthetic country case data and GitHub Actions quality workflow.
+- First GitHub Actions run was queued during this update. Final CI status must be confirmed before claiming the repository checks passed.
+- No live country intelligence, sanctions screening, field validation, legal clearance or investment decision is claimed.
+
+Both repositories are public and use MIT licensing. Their models are deterministic and transparent. Neither laboratory introduces AI or machine-learning functionality. All sample data is synthetic.
