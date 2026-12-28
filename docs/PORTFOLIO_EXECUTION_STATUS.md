@@ -1,5 +1,5 @@
 # Dual-Track Portfolio Execution Status
-## Verified status | 28 December 2026 — refreshed after additional implementation PRs
+## Verified status | 28 December 2026 - refreshed after additional implementation PRs
 
 This register separates completed GitHub changes from planned work and external validation that has not been performed. It is not a claim that every target enhancement is complete.
 
@@ -14,17 +14,17 @@ This register separates completed GitHub changes from planned work and external 
 | Lab 19 M&A specification | Merged | [M&A specification](proposed-labs/LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN.md) |
 | Lab 20 geopolitical/country-risk specification | Merged | [Geopolitical specification](proposed-labs/LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN.md) |
 
-## Repository baseline verification — 28 December 2026
+## Repository baseline verification - 28 December 2026
 
 A read-only verification snapshot confirms that all 18 expected repositories are visible, all 18 default-branch README files are retrievable, and the latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run. Lab 04 also has a successful dedicated `Secure DevSecOps Pipeline` run. This is a minimum continuity/CI check, not a full code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
 
-## Lab 19 and Lab 20 prototype work — staged 28 December 2026
+## Lab 19 and Lab 20 prototype work - staged 28 December 2026
 
 Advanced executable prototypes have now been added under `proposed-labs/` in this central repository while the standalone repository-creation dependency remains open.
 
-- **Lab 19 — M&A / Corporate Development:** target-screening model with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and enterprise-to-equity bridge; regression tests. Local test execution: 4/4 passed.
-- **Lab 20 — Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, evidence-coverage threshold and three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 3/3 passed.
-- Both prototypes are deliberately bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. They do not introduce AI/ML.
+- **Lab 19 - M&A / Corporate Development:** target-screening model with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and enterprise-to-equity bridge; regression tests. Local test execution: 4/4 passed.
+- **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, evidence-coverage threshold and three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 3/3 passed.
+- Both prototypes are deliberately bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. They do not introduce automated decision systems/ML.
 - These files are **staging prototypes inside the central repository**, not the standalone Lab 19 and Lab 20 repositories. The original specifications and issues remain authoritative for the complete deliverables and repository migration.
 
 Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
@@ -46,7 +46,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 09 | TOGAF Enterprise Architecture | Verified | Deterministic capability-investment portfolio optimiser added with budget constraints, mandatory initiatives, dependency closure, cycle detection, tie-breaking and automated tests. Local five-pathway mapping tailored and merged. |
 | 10 | Cyber Diplomacy | Verified | Deterministic evidence-completeness validator merged in PR #9; distinguishes technical activity, infrastructure, actor clustering, state sponsorship and public attribution, enforces provenance/cut-off/independent-source gates and never produces an automated attribution. CI and secret scan passed. |
 | 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
-| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines plus a dated, fully sourced France–Côte d'Ivoire desk-research case and cross-border M&A decision scenarios merged in PR #12. Customer discovery, partner due diligence and field validation remain open. |
+| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines plus a dated, fully sourced France-Côte d'Ivoire desk-research case and cross-border M&A decision scenarios merged in PR #12. Customer discovery, partner due diligence and field validation remain open. |
 | 13 | Data Privacy Governance | Verified | Deterministic cross-border transfer assurance engine merged in PR #9 after CI and secret scan passed; mechanism-specific evidence gates, processor/onward-transfer controls, risk escalation and human-review-only outcome. No legal approval is automated. |
 | 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged. Local five-pathway mapping tailored and merged. |
 | 15 | Deterministic Governance | Verified | Versioned deterministic rules engine merged in PR #10: exact predicates, mandatory-rule precedence, conflict-to-review, no-match-to-review, time-bound authorised overrides and SHA-256 decision trace. CI and secret scan passed. No statistical/model-based decision systems. |
@@ -56,27 +56,27 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 
 ## New advanced implementation delivered
 
-### Lab 01 — Risk-register governance assurance
+### Lab 01 - Risk-register governance assurance
 - Reconciles inherent risk scores and constrains residual exposure.
 - Validates risk ownership, treatment, framework-control mappings and accepted-risk governance.
 - Escalates residual exposure against an explicit risk-appetite threshold.
 - Tests the actual 30-risk repository register, not only synthetic unit-test records.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab1-nis2-dora-risk-management/pull/9
 
-### Lab 07 — Evidence provenance and integrity
+### Lab 07 - Evidence provenance and integrity
 - Metadata-only evidence manifest with source, control, collector, timestamp, classification, retention and SHA-256 digest.
 - Integrity verification detects content changes without storing the evidence payload.
 - Bilingual handling, privacy and assurance limitations documented.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab7-iso27001-lead-auditor/pull/11
 
-### Lab 11 — OT zone and conduit design assurance
+### Lab 11 - OT zone and conduit design assurance
 - Deterministic zone/conduit model with Purdue level, SL-T/SL-A, direction, protocol/ports, owner, approval, risk reference, monitoring and encryption.
 - Flags unsafe design patterns and missing assurance evidence, including Level 0/1 bidirectional paths.
 - Bilingual methodology and automated tests; CI also builds and health-checks the isolated PLC simulator.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab11-ot-ics-security-architecture/pull/8
 - No live plant, PLC or operational network validation was performed.
 
-### Lab 09 — Capability-investment portfolio optimiser
+### Lab 09 - Capability-investment portfolio optimiser
 - Deterministic initiative scoring across strategic alignment, expected benefit, urgency and risk reduction.
 - Budget-constrained exhaustive selection with mandatory initiatives, dependency closure and cycle detection.
 - Deterministic tie-breaking and bounded search size.
@@ -85,7 +85,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab9-togaf-enterprise-architecture/pull/8
 - Scores are ordinal management judgements, not forecasts or guaranteed financial returns.
 
-### Lab 12 — Market-entry decision model
+### Lab 12 - Market-entry decision model
 - Deterministic weighted scoring with source references and evidence-quality labels.
 - Evidence-quality sensitivity bounds, clearly distinguished from statistical confidence intervals.
 - Mandatory gates override the weighted score.
@@ -94,7 +94,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Methodology and limitations documented in English and French.
 - Merged into main. The code is illustrative decision support, not a real market assessment or automated investment decision.
 
-### Lab 14 — M&A governance
+### Lab 14 - M&A governance
 - Integrated stage gates and workstreams for commercial, financial, legal, tax, operational, HR, technology, cyber, privacy, ESG and geopolitical diligence.
 - Evidence quality, red-flag classification and transaction decision impact.
 - Pre-close, Day 1, 30-day and 100-day integration control model.
@@ -102,14 +102,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Full English/French deliverables and repository-contract test.
 - Merged into main. Illustrative framework only, not evidence of a real transaction.
 
-### Lab 14 — DCF valuation model
+### Lab 14 - DCF valuation model
 - Deterministic DCF, terminal value, enterprise-to-equity bridge and sensitivity grid.
 - Input validation and automated tests, including edge cases.
 - Bilingual methodology and assumptions.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab14-it-governance-program-management/pull/10
 
 
-### Lab 02 — KMS-backed audit-log archive
+### Lab 02 - KMS-backed audit-log archive
 - Dedicated customer-managed KMS key with automatic rotation and a 30-day deletion recovery window.
 - CloudTrail log-file encryption and S3 default encryption use the dedicated key.
 - CloudTrail key access scoped to the expected source account and trail ARN.
@@ -118,26 +118,26 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #10 merged after Terraform source validation/tests and secret scan passed: https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/pull/10
 - No live AWS deployment, CloudTrail delivery test or operational recovery validation is claimed.
 
-### Lab 03 — Detection engineering and response assurance
+### Lab 03 - Detection engineering and response assurance
 - Static validation of custom Wazuh rules, including XML validity, unique rule IDs, severity, description, groups, MITRE references, correlation thresholds and field declarations.
 - Fail-closed response sequence with IP validation, allowlist checks, reputation lookup, mandatory human approval, time-bounded containment and scheduled rollback.
 - Regression tests assert ordering, approval evidence, failure behaviour and rollback timing.
 - PR #9 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab3-detection-response-reporting/pull/9
 - No production firewall, reputation, ticketing or approval connector is implemented; the playbook action names are illustrative contracts.
 
-### Lab 05 — IAM scanner transport and pagination integrity
+### Lab 05 - IAM scanner transport and pagination integrity
 - HTTPS required for non-loopback Keycloak endpoints; embedded credentials, query strings and fragments rejected.
 - Pagination fails closed on malformed items, repeated pages, duplicate resource IDs and excessive page counts.
 - Regression tests and bilingual assurance guidance.
 - PR #10 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab5-zero-trust-iam/pull/10
 - Scope remains direct membership in the two configured groups; effective permissions, nested role composition and live service-account permissions are not fully assessed.
 
-### Lab 04 — Secure application regression assurance
+### Lab 04 - Secure application regression assurance
 - Added SQL-injection authentication-bypass regression, one-way password-hash persistence verification, no improvised token issuance and minimal health-endpoint disclosure tests.
 - Preserved the deliberately vulnerable fixture as an isolated SAST training target and retained the secure companion's production limitations.
 - PR #8 merged after source validation, secret scan and the existing Semgrep/Trivy security-scan workflow passed: https://github.com/tr-yann/lab4-secure-devsecops-pipeline/pull/8
 
-### Lab 06 — CTI provenance and detection-enablement gate
+### Lab 06 - CTI provenance and detection-enablement gate
 - IOCs remain non-detection by default.
 - MISP detection export requires confidence >=70, a source reference and explicit analyst review.
 - Confidence, source provenance and review status are preserved in the exported attribute comment.
@@ -145,7 +145,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #10 merged after source validation, runtime MISP stack smoke test and secret scan passed: https://github.com/tr-yann/lab6-threat-intelligence-pipeline/pull/10
 - Confidence is an analyst judgement, not a calibrated probability or proof of maliciousness; no real-world attribution or production ingestion is claimed.
 
-### Lab 08 — Evidence-aware vulnerability prioritisation
+### Lab 08 - Evidence-aware vulnerability prioritisation
 - Deterministic weighted model covering CVSS, asset criticality, exposure, exploit evidence, threat relevance and business impact.
 - Separate inherent and residual scores; mandatory P1 gates for confirmed exploitation, safety impact and critical internet-exposed assets.
 - Evidence-field coverage reported separately and never used to discount risk.
@@ -153,7 +153,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #9 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab8-vulnerability-management/pull/9
 - Ordinal inputs are management judgements, not calibrated probabilities or automated risk acceptance.
 
-### Lab 13 — Cross-border transfer assurance
+### Lab 13 - Cross-border transfer assurance
 - Deterministic evidence gates for adequacy, SCCs, BCRs and derogations.
 - Common evidence requirements for onward transfers, processor chain, government access, access controls, encryption and key control.
 - Distinguishes blocked, held, escalated and ready-for-human-review outcomes; never approves a transfer automatically.
@@ -162,7 +162,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #9 merged after source validation and secret scan passed: https://github.com/tr-yann/lab13-data-privacy-governance/pull/9
 - No legal opinion, TIA/DPIA or lawful-transfer determination is claimed.
 
-### Lab 15 — Deterministic decision trace and override assurance
+### Lab 15 - Deterministic decision trace and override assurance
 - Versioned rules with exact scalar predicates, unique IDs, explicit rationales and deterministic precedence.
 - Mandatory rules cannot be overridden; conflicting mandatory rules and conflicting same-priority rules default to REVIEW.
 - No-match defaults to REVIEW; non-mandatory overrides require actor, independent approver, reason, timestamp and expiry.
@@ -170,14 +170,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab15-algorithmic-governance/pull/10
 - Digests are not signatures or trusted timestamps; production needs authenticated identity and immutable external logging. The system remains strictly deterministic and rule-based.
 
-### Lab 18 — Crisis decision-log and recovery-gate assurance
+### Lab 18 - Crisis decision-log and recovery-gate assurance
 - Added a deterministic validator for unique decision IDs, timezone-aware timestamps, evidence, uncertainty, impact, authority, action owner, deadline, dependency, review trigger and approval status.
 - Conducted-exercise records require participant/facilitator metadata, after-action review and six recovery acceptance gates with owners and evidence references.
 - Design-only packs are explicitly distinguished from conducted exercises; untested or failed gates prevent executive-readiness status.
 - PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab18-crisis-management/pull/10
 - The validator does not declare a real service recovered or accept residual risk.
 
-### Lab 17 — CycloneDX SBOM integrity and image binding
+### Lab 17 - CycloneDX SBOM integrity and image binding
 - Validates CycloneDX version, component identities, Package URL syntax, supported hash algorithms/digest lengths, duplicate bom-ref values and dependency references.
 - Binds the SBOM SHA-256 digest to the local Docker image ID and image reference in a separate manifest.
 - CI validates the generated SBOM before Grype scanning and retains the manifest as a 30-day artifact.
@@ -185,14 +185,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - PR #10 merged after source validation, Grype scan and secret scan passed: https://github.com/tr-yann/lab17-software-supply-chain-security/pull/10
 - Manifest is explicitly unsigned; it is not a digital signature, trusted timestamp or SLSA build attestation.
 
-### Lab 10 — Cyber attribution evidence assurance
+### Lab 10 - Cyber attribution evidence assurance
 - Added a deterministic evidence-completeness validator distinguishing technical activity, infrastructure relationships, actor clustering, state sponsorship and public attribution.
 - Requires provenance, collection cut-off, integrity, chain of custody, source independence, direction, alternative hypotheses and explicit limitations.
 - State-level claims require at least three independent source groups, intelligence corroboration, legal review and dissenting assessment; public attribution additionally requires an authorised policy-decision reference.
 - PR #9 merged after source validation and secret scan passed: https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/pull/9
 - No confidence score, actor identification, state-responsibility determination or public attribution is automated.
 
-### Lab 12 — France–Côte d'Ivoire market-entry case
+### Lab 12 - France-Côte d'Ivoire market-entry case
 - Added a bilingual, dated desk-research case using IMF, World Bank, French Treasury, Ivorian Customs, CEPICI and Presidency sources.
 - Explicitly reconciles different macroeconomic forecast vintages rather than presenting a false consensus.
 - Analyses the December 2026 reform of the investment-promotion institution and flags transition-related process uncertainty.
@@ -223,7 +223,7 @@ Do not describe Labs 19 and 20 as existing repositories until they are created a
 The following work is still outstanding and must not be inferred as completed:
 1. Complete the deeper technical and subject-specific baseline audit for all 18 repositories, including workflow/release history, sources, tests, limitations and evidence maturity.
 2. Continue the remaining portions of the advanced work packages across the 18 repositories. Additional substantive implementations have now been merged in Labs 01-18, including the latest work in Labs 02-10, 13, 15, 17 and 18; this does not close every lab-specific work package. The detailed programme remains the controlling checklist, and work requiring external environments, authoritative country evidence or operational exercises remains open.
-3. The dated France–Côte d'Ivoire desk-research case and cross-border M&A decision scenarios are now merged in Lab 12. Remaining work is field validation: customer interviews, partner diligence, local legal/tax review and refreshed evidence from the new investment-promotion institution.
+3. The dated France-Côte d'Ivoire desk-research case and cross-border M&A decision scenarios are now merged in Lab 12. Remaining work is field validation: customer interviews, partner diligence, local legal/tax review and refreshed evidence from the new investment-promotion institution.
 4. Create standalone repositories 19 and 20 when repository creation is available; current integration supports repository contents and PRs but not repository creation.
 5. Tailor the published Door A and Door B employment cases to actual target vacancies and create evidence sheets for each application.
 6. Validate the EI service architecture against registration, insurance, contracts, tax, liability and delivery capability before commercial launch.
