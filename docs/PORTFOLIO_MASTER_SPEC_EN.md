@@ -143,7 +143,7 @@ Do not create empty boilerplate files merely to satisfy the structure. A concise
 
 ## 5. Repository master register
 
-The following is the target scope for the existing 18 repositories and two proposed additions. Door labels indicate the main identity served. The pathway emphasis is not exclusive; all five pathways must still be assessed in each lab's applicability matrix.
+The following is the active scope for all 20 standalone laboratory repositories. Door labels indicate the main identity served. The pathway emphasis is not exclusive; all five pathways must still be assessed in each lab's applicability matrix.
 
 | Lab | Repository | Door | Subject and target enhancement | Pathway emphasis |
 |---|---|---|---|---|
@@ -165,10 +165,10 @@ The following is the target scope for the existing 18 repositories and two propo
 | 16 | lab16-cloud-security-posture | A | Multi-account posture, drift detection, guarded remediation, exception handling, evidence and change assurance. | EMP, CONSULT; PHD supporting |
 | 17 | lab17-software-supply-chain-security | A | SBOM lifecycle, dependency risk, provenance, signing, vulnerability gates and release attestations. | EMP, CONSULT, INST; PHD supporting |
 | 18 | lab18-crisis-management | A/B | Cyber and enterprise crisis governance, scenario exercises, decision logs, communications, recovery objectives, lessons learned and improvement tracking. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
-| 19 | lab19-mergers-acquisitions-corporate-development (proposed) | B/A | M&A lifecycle: strategic rationale, target screening, commercial/financial/legal/tax/operational/HR/technology/cyber due diligence, valuation, deal structure, negotiation, post-merger integration and synergy realisation. | EMP, CONSULT, ENTERPRISE, INST; PHD |
-| 20 | lab20-geopolitical-country-risk-intelligence (proposed) | B/A | Country and political risk, geopolitical exposure, sanctions and trade restrictions, macroeconomic and sovereign risk, strategic resources, supply-chain dependencies, scenario analysis and executive intelligence briefs. | EMP, CONSULT, INST, ENTERPRISE, PHD |
+| 19 | lab19-ma-corporate-development | B/A | M&A lifecycle: strategic rationale, target screening, commercial/financial/legal/tax/operational/HR/technology/cyber due diligence, valuation, deal structure, negotiation, post-merger integration and synergy realisation. | EMP, CONSULT, ENTERPRISE, INST; PHD |
+| 20 | lab20-geopolitical-country-risk | B/A | Country and political risk, geopolitical exposure, sanctions and trade restrictions, macroeconomic and sovereign risk, strategic resources, supply-chain dependencies, scenario analysis and executive intelligence briefs. | EMP, CONSULT, INST, ENTERPRISE, PHD |
 
-**Repositories 19 and 20 are planned additions, not existing repositories.** Their creation and publication require a separate repository-creation operation.
+**Laboratories 19 and 20 are active standalone repositories.** Their current implementation and validation evidence is recorded in the execution status register and in each repository's GitHub Actions history.
 
 ---
 
@@ -272,7 +272,7 @@ Each service definition must include: target client, problem, scope, method, inp
 This is a gated programme, not a promise that 20 fully validated repositories can be completed in one uninterrupted pass.
 
 ### Phase 0 - Baseline and inventory
-- Verify all 18 existing repositories, default branches, README files, documentation, tests, workflows, releases and outstanding workflow runs.
+- Verify all 20 active laboratory repositories, default branches, bilingual README files, documentation, tests, workflows, releases and outstanding workflow runs.
 - Record existing capabilities and gaps before editing.
 - Identify duplication and cross-repository dependencies.
 - Preserve clean branch-based change control and pull-request review.
@@ -280,12 +280,12 @@ This is a gated programme, not a promise that 20 fully validated repositories ca
 ### Phase 1 - Portfolio-wide architecture
 - Publish this master specification.
 - Add a concise dual-track / five-pathway index to the profile portfolio.
-- Add a consistent pathway matrix to each existing lab.
+- Maintain a consistent pathway matrix across all 20 active laboratories.
 - Preserve existing project-specific technical scope and validated work.
 
 ### Phase 2 - Door B foundations
 - Strengthen Labs 12, 14 and 9.
-- Add M&A and geopolitical case-study repositories 19 and 20.
+- Maintain and extend the active M&A and geopolitical case-study laboratories 19 and 20.
 - Map INSEEC subject domains to concrete analytical outputs.
 
 ### Phase 3 - Door A flagship assurance
