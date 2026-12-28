@@ -284,7 +284,7 @@ The final quality workflows additionally scan all tracked Markdown, Python, YAML
 - All 20 laboratory repositories have an English and French README. The first 18 use a combined bilingual README; Labs 19 and 20 use separate English and French README files. The substantive specifications, methodology, governance and worked cases are bilingual where applicable.
 - Latest push-triggered Repository quality runs on the main branch completed successfully for all 20 laboratories. Lab 04 also passed its dedicated Secure DevSecOps Pipeline workflow.
 - The standalone Lab 19 and Lab 20 quality workflows each passed their tests, Python compilation, integrated synthetic case execution and content policy checks.
-- The content policy audit now includes all 20 laboratories and the central portfolio. Run 52376753307 passed after scanning 621 informational files, with no prohibited terminology, typographic dash characters or pictographic symbols.
+- The latest central content policy run, [52382493570](https://github.com/tr-yann/tr-yann/actions/runs/52382493570), scanned 642 informational files across the profile and all 20 laboratories. It passed checks for prohibited terminology, typographic dashes, pictographic symbols, decorative separators, non-ASCII symbols and format controls.
 - The obsolete staging prototypes, staging-only workflow and repository-creation bootstrap script have been removed from the central repository. Permanent bilingual specifications remain in the central `docs/` directory.
 - No local Windows temporary folders were deleted because the local workstation filesystem is not accessible through the connected GitHub integration. The repository-side cleanup is complete.
 
@@ -296,6 +296,6 @@ The final documentation policy now checks all 20 laboratories and the central po
 
 The 20 laboratories now use a consistent language suffix convention: `.en.md` for English-only files, `.fr.md` for French-only files and `.en-fr.md` for genuinely combined bilingual files. The root `README.md` in each laboratory is a short bilingual index. Labs 01 to 18 retain their full combined overview in `README.en-fr.md`; Labs 19 and 20 retain separate `README.en.md` and `README.fr.md` files.
 
-All internal document references, test path expectations and the repository quality workflow validators were updated. The temporary migration utility and workflow were removed from all 20 laboratories after the migration. The canonical convention is documented in [the bilingual naming standard](PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md).
+All internal document references, test path expectations and the repository quality workflow validators were updated. The temporary migration utility and workflow were removed from all 20 laboratories after the migration. The 22 accessible portfolio repositories were also checked for temporary, staging, backup, scratch and cache artifacts; none were found. The canonical convention is documented in [the bilingual naming standard](PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md).
 
 The rename was structural only. Existing technical content, implementation, tests, evidence and scope were preserved. The naming migration does not itself constitute an independent technical audit or live operational validation.
