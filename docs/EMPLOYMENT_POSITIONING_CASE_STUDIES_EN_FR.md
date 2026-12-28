@@ -1,4 +1,4 @@
-# Employment Positioning and Case Studies — Door A and Door B / Positionnement salarié et études de cas — Portes A et B
+# Employment Positioning and Case Studies - Door A and Door B / Positionnement salarié et études de cas - Portes A et B
 
 **Status:** Evidence-based positioning and interview preparation. The document separates verified professional experience from portfolio demonstrations.  
 **Statut :** Positionnement fondé sur les preuves et préparation aux entretiens. Le document distingue l'expérience professionnelle vérifiée des démonstrations issues du portfolio.
@@ -9,7 +9,7 @@ Maintain two coherent employment propositions rather than one CV listing unrelat
 
 Conserver deux propositions professionnelles cohérentes plutôt qu'un seul CV énumérant des métiers sans lien.
 
-### Door A — Senior IT governance and cybersecurity leadership
+### Door A - Senior IT governance and cybersecurity leadership
 
 **French positioning**
 
@@ -26,7 +26,7 @@ A senior IT and cybersecurity professional with experience in information system
 **Primary roles:** RSSI/CISO; Director of Cybersecurity; IT Governance Director; GRC Director; Cybersecurity Programme Director.  
 **Secondary roles:** DSI/CIO; IT Director; Head of Security Architecture; CISO-as-a-Service.
 
-### Door B — International business, corporate governance and strategy
+### Door B - International business, corporate governance and strategy
 
 **French positioning**
 
@@ -45,7 +45,7 @@ The portfolio supports this proposition through market-entry analysis, country-r
 
 ---
 
-## 2. Door A — Verified professional case study / Étude de cas professionnelle vérifiée
+## 2. Door A - Verified professional case study / Étude de cas professionnelle vérifiée
 
 ### Industrial cybersecurity governance across a multi-site group
 
@@ -83,7 +83,7 @@ Labs 1, 3, 7, 11, 16 and 18 can be used to demonstrate current technical and gov
 
 ---
 
-## 3. Door B — Portfolio-led case study / Étude de cas issue du portfolio
+## 3. Door B - Portfolio-led case study / Étude de cas issue du portfolio
 
 ### Cross-border growth decision governance
 
