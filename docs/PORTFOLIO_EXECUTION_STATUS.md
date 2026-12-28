@@ -14,6 +14,10 @@ This register separates completed GitHub changes from planned work and external 
 | Lab 19 M&A specification | Merged | [M&A specification](proposed-labs/LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN.md) |
 | Lab 20 geopolitical/country-risk specification | Merged | [Geopolitical specification](proposed-labs/LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN.md) |
 
+## Repository baseline verification — 28 December 2026
+
+A read-only verification snapshot confirms that all 18 expected repositories are visible, all 18 default-branch README files are retrievable, and the latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run. Lab 04 also has a successful dedicated `Secure DevSecOps Pipeline` run. This is a minimum continuity/CI check, not a full code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
+
 ## Existing 18 repositories
 
 The bilingual pathway mapping file is present on the main branch of all 18 existing repositories. All 18 local notes have now been replaced with subject-specific Door A/Door B positioning, five pathway statuses, concrete evidence products and assurance limitations. The central matrix provides the portfolio-wide crosswalk. Pathway mapping does not imply that every planned technical or commercial deliverable is complete.
