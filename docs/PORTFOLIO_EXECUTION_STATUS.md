@@ -7,16 +7,16 @@ This register separates completed GitHub changes from planned work and external 
 
 | Deliverable | Status | Evidence |
 |---|---|---|
-| Door A / Door B dual-identity architecture | Merged | [Master specification](PORTFOLIO_MASTER_SPEC_EN.md) |
-| Five pathways across the portfolio | Merged | [Detailed bilingual matrix for all 20 active laboratories](PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) |
+| Door A / Door B dual-identity architecture | Merged | [Master specification](PORTFOLIO_MASTER_SPEC.en.md) |
+| Five pathways across the portfolio | Merged | [Detailed bilingual matrix for all 20 active laboratories](PORTFOLIO_PATHWAY_MATRIX.en-fr.md) |
 | INSEEC MSc IBM subject mapping | Merged | Master specification, curriculum-to-lab mapping |
-| Advanced-level non-dilution standard | Merged | [Advanced 20-lab programme](ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md) |
-| Lab 19 M&A specification | Merged | [M&A specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md) |
-| Lab 20 geopolitical/country-risk specification | Merged | [Geopolitical specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md) |
+| Advanced-level non-dilution standard | Merged | [Advanced 20-lab programme](ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME.en.md) |
+| Lab 19 M&A specification | Merged | [M&A specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC.en-fr.md) |
+| Lab 20 geopolitical/country-risk specification | Merged | [Geopolitical specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC.en-fr.md) |
 
 ## Original 18 repository baseline verification - 28 December 2026
 
-This historical read-only snapshot covered the original 18 laboratories, before the standalone publication of Labs 19 and 20. All 18 default-branch README files were retrievable at that point. The latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run; all 18 source-validation jobs and all 18 secret-scan jobs also completed successfully. Lab 04 additionally passed its dedicated `Secure DevSecOps Pipeline` and `Security Scans` job. This is repository continuity and CI evidence, not a full source-code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
+This historical read-only snapshot covered the original 18 laboratories, before the standalone publication of Labs 19 and 20. All 18 default-branch README files were retrievable at that point. The latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run; all 18 source-validation jobs and all 18 secret-scan jobs also completed successfully. Lab 04 additionally passed its dedicated `Secure DevSecOps Pipeline` and `Security Scans` job. This is repository continuity and CI evidence, not a full source-code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28.en.md).
 
 ## Lab 19 and Lab 20 standalone implementation - current status
 
@@ -28,7 +28,7 @@ Both laboratories are active standalone repositories. The central repository ret
 - Both models are deterministic and transparent. Lab 15 remains strictly deterministic and rule-based. No probabilistic scoring or opaque decision mechanisms are used.
 - Synthetic data and examples are not real transaction, investment, legal, sanctions or country-intelligence decisions.
 
-Links: [Lab 19 repository](https://github.com/tr-yann/lab19-ma-corporate-development) | [Lab 20 repository](https://github.com/tr-yann/lab20-geopolitical-country-risk) | [Lab 19 bilingual specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md) | [Lab 20 bilingual specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md).
+Links: [Lab 19 repository](https://github.com/tr-yann/lab19-ma-corporate-development) | [Lab 20 repository](https://github.com/tr-yann/lab20-geopolitical-country-risk) | [Lab 19 bilingual specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC.en-fr.md) | [Lab 20 bilingual specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC.en-fr.md).
 
 ## Portfolio content-policy remediation - 28 December 2026
 
@@ -209,9 +209,9 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 
 ## Cross-pathway packages published
 
-- [Employment Positioning and Case Studies](EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md): separate Door A and Door B propositions, interview cases, CV hierarchy and evidence discipline. Door A uses verified industrial CISO experience; Door B is explicitly portfolio-led.
-- [EI Consulting Service Architecture](EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md): Door A, Door B and cross-door service designs with scope, deliverables, exclusions, client inputs, acceptance criteria, delivery lifecycle, commercial/legal controls and pricing variables.
-- [Doctoral Research Pathways](DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md): separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses, with questions, theoretical lenses, methods, data access, ethics, literature protocol and readiness gates.
+- [Employment Positioning and Case Studies](EMPLOYMENT_POSITIONING_CASE_STUDIES.en-fr.md): separate Door A and Door B propositions, interview cases, CV hierarchy and evidence discipline. Door A uses verified industrial CISO experience; Door B is explicitly portfolio-led.
+- [EI Consulting Service Architecture](EI_CONSULTING_SERVICE_ARCHITECTURE.en-fr.md): Door A, Door B and cross-door service designs with scope, deliverables, exclusions, client inputs, acceptance criteria, delivery lifecycle, commercial/legal controls and pricing variables.
+- [Doctoral Research Pathways](DOCTORAL_RESEARCH_PATHWAYS.en-fr.md): separate Door A industrial cyber-resilience and Door B international growth/M&A/geopolitical governance prospectuses, with questions, theoretical lenses, methods, data access, ethics, literature protocol and readiness gates.
 
 These are portfolio planning and positioning assets. They do not constitute signed consulting engagements, submitted doctoral applications, approved ethics protocols, completed literature reviews or empirical research.
 
