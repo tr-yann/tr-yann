@@ -80,6 +80,7 @@ The laboratories are listed below in numerical order for direct access. The deta
 
 - [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.
 - [Portfolio language naming standard (EN/FR)](docs/PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md) : consistent .en, .fr and .en-fr suffixes, bilingual README entry points and link validation.
+Language-specific English documents use the .en suffix, French documents use .fr, and genuinely combined documents use .en-fr. Shared technical folders remain language-neutral.
 Documentation is checked automatically for terminology and typography consistency across all public laboratories.
 
 ## Methods and frameworks
@@ -194,6 +195,7 @@ ISO/IEC 27001 et 27005, EBIOS Risk Manager, NIS2, DORA, NIST Cybersecurity Frame
 
 - [Matrice de validation et des preuves du portefeuille (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : distinction, laboratoire par laboratoire, entre artefacts exécutables, contrôles automatisés, preuves d'exécution, livrables analytiques et limites des validations externes.
 - [Convention de nommage linguistique du portfolio (EN/FR)](docs/PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md) : suffixes .en, .fr et .en-fr, points d'entrée bilingues et validation des liens.
+Les documents en anglais utilisent le suffixe .en, les documents en français le suffixe .fr et les documents réellement bilingues le suffixe .en-fr. Les dossiers techniques partagés conservent des noms neutres.
 La documentation fait l'objet de contrôles automatiques de cohérence terminologique et typographique dans les laboratoires publics.
 
 **Périmètre et validation :** ces dépôts sont des implémentations de référence et des études de cas documentées, et ne constituent pas des déclarations de déploiement en production. Les résultats des workflows s'appliquent aux branches et commits indiqués dans GitHub Actions. Les déploiements cloud réels, intégrations d'entreprise et exercices opérationnels de reprise nécessitent des environnements, autorisations et tests de réception distincts.
