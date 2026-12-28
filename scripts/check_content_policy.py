@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 REPOSITORIES = [
@@ -45,6 +46,7 @@ PICTOGRAPH_RANGES = re.compile(
     "[\\U0001F000-\\U0001FAFF\\U00002600-\\U000027BF"
     "\\U0001FC00-\\U0001FFFF]"
 )
+DECORATIVE_SEPARATORS = re.compile("[\\u00B7\\u2022]")
 
 
 def clone_repositories(destination: Path) -> list[tuple[str, Path]]:
@@ -79,6 +81,10 @@ def scan_file(repository: str, root: Path, path: Path) -> list[str]:
             errors.append(f"{repository}/{relative}:{line_number}: typographic dash")
         if PICTOGRAPH_RANGES.search(line):
             errors.append(f"{repository}/{relative}:{line_number}: pictographic symbol")
+        if DECORATIVE_SEPARATORS.search(line):
+            errors.append(f"{repository}/{relative}:{line_number}: decorative separator")
+        if any(ord(char) > 127 and (unicodedata.category(char).startswith("S") or unicodedata.category(char) == "Cf") for char in line):
+            errors.append(f"{repository}/{relative}:{line_number}: non-ASCII symbol or format control")
     return errors
 
 
