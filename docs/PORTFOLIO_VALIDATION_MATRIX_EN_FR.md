@@ -49,7 +49,7 @@ This page helps reviewers distinguish executable engineering work, automated che
 
 **Digital governance, risk and international management:** start with Labs 1, 7, 9, 12, 13, 14, 18, 19 and 20. Labs 2, 3, 10, 11, 15, 16 and 17 show how governance decisions connect to architecture, operational evidence, suppliers and resilience.
 
-The strongest cross-track reading sequence is **Lab 1 → Lab 2 → Lab 3 → Lab 14 → Lab 18**: risk and obligations, architecture and controls, operational detection, programme accountability, and crisis/recovery governance.
+The strongest cross-track reading sequence is **Lab 1, followed by Lab 2, Lab 3, Lab 14 and Lab 18**: risk and obligations, architecture and controls, operational detection, programme accountability, and crisis/recovery governance.
 
 ### Evidence standard
 
@@ -110,7 +110,7 @@ A repository can have strong technical design and automated checks without havin
 
 **Gouvernance numérique, risques et management international :** commencer par les Labs 1, 7, 9, 12, 13, 14, 18, 19 et 20. Les Labs 2, 3, 10, 11, 15, 16 et 17 montrent le lien entre décisions de gouvernance, architecture, preuves opérationnelles, fournisseurs et résilience.
 
-Le parcours transversal le plus représentatif est **Lab 1 → Lab 2 → Lab 3 → Lab 14 → Lab 18** : risques et obligations, architecture et contrôles, détection opérationnelle, responsabilité de programme, puis gouvernance de crise et de reprise.
+La séquence transversale la plus représentative est **Lab 1, puis Lab 2, Lab 3, Lab 14 et Lab 18** : risques et obligations, architecture et contrôles, détection opérationnelle, responsabilité de programme, puis gouvernance de crise et de reprise.
 
 ### Norme de preuve
 
