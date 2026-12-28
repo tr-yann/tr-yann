@@ -23,7 +23,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 01 | NIS2/DORA Risk Management | Verified | Risk-register governance assurance added: score reconciliation, residual risk, treatment governance, appetite escalation and validation of all 30 register entries. PR #9 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
 | 02 | Cloud Landing Zone | Verified | KMS-backed S3 and CloudTrail log encryption, automatic key rotation, scoped CloudTrail key access and TLS-only bucket transport merged in PR #10 after Terraform tests and secret scan passed. Live AWS validation not performed. |
 | 03 | Detection and Response | Verified | Static Wazuh custom-rule assurance, severity/group/MITRE/correlation validation and fail-closed illustrative response gates (IP validation, allowlist, reputation lookup, human approval, temporary block and rollback) merged in PR #9. CI and secret scan passed; no production firewall integration. |
-| 04 | DevSecOps | Verified | Existing secure pipeline and isolated vulnerable fixture preserved. Local five-pathway mapping tailored and merged. |
+| 04 | DevSecOps | Verified | Additional secure-companion regression tests for SQL injection bypass, password-hash storage, token non-issuance and health-endpoint disclosure proposed in PR #8; CI pending. Intentionally vulnerable SAST fixture remains isolated. |
 | 05 | Zero Trust IAM | Verified | Keycloak scanner now requires HTTPS for non-loopback hosts and fails closed on repeated/duplicate pagination pages, malformed resources and excessive pagination. PR #10 merged after CI and secret scan passed. Direct group-membership scope retained; no live Keycloak validation. |
 | 06 | Threat Intelligence | Verified | Detection export now requires confidence >=70, source provenance and explicit analyst review; fictional training actor/domain corrected. PR #10 merged after CI, secret scan and runtime MISP stack smoke test passed. No real-world attribution or production ingestion is claimed. |
 | 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
@@ -116,6 +116,11 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Regression tests and bilingual assurance guidance.
 - PR #10 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab5-zero-trust-iam/pull/10
 - Scope remains direct membership in the two configured groups; effective permissions, nested role composition and live service-account permissions are not fully assessed.
+
+### Lab 04 — Secure application regression assurance
+- Added SQL-injection authentication-bypass regression, one-way password-hash persistence verification, no improvised token issuance and minimal health-endpoint disclosure tests.
+- Preserved the deliberately vulnerable fixture as an isolated SAST training target and retained the secure companion's production limitations.
+- PR #8 open pending source-validation, secret scan and the existing DevSecOps security-scan workflow: https://github.com/tr-yann/lab4-secure-devsecops-pipeline/pull/8
 
 ### Lab 06 — CTI provenance and detection-enablement gate
 - IOCs remain non-detection by default.
