@@ -45,9 +45,9 @@ This page helps reviewers distinguish executable engineering work, automated che
 
 ### How to review the two professional tracks
 
-**Security engineering and technical operations:** start with Labs 2, 3, 4, 5, 6, 11, 16 and 17. Lab 1 and Lab 8 show how technical findings feed risk treatment and remediation governance.
+**Security engineering and technical operations:** start with Labs 2, 3, 4, 5, 6, 11, 16 and 17. Lab 1 and Lab 8 show how technical findings feed risk treatment and remediation governance. Lab 19 adds the technology and cyber due diligence workstream to a transaction.
 
-**Digital governance, risk and international management:** start with Labs 1, 7, 9, 12, 13, 14 and 18. Labs 2, 3, 10, 11, 15, 16 and 17 show how governance decisions connect to architecture, operational evidence, suppliers and resilience.
+**Digital governance, risk and international management:** start with Labs 1, 7, 9, 12, 13, 14, 18, 19 and 20. Labs 2, 3, 10, 11, 15, 16 and 17 show how governance decisions connect to architecture, operational evidence, suppliers and resilience.
 
 The strongest cross-track reading sequence is **Lab 1 → Lab 2 → Lab 3 → Lab 14 → Lab 18**: risk and obligations, architecture and controls, operational detection, programme accountability, and crisis/recovery governance.
 
@@ -106,9 +106,9 @@ A repository can have strong technical design and automated checks without havin
 
 ### Parcours de lecture des deux axes professionnels
 
-**Ingénierie de sécurité et opérations techniques :** commencer par les Labs 2, 3, 4, 5, 6, 11, 16 et 17. Les Labs 1 et 8 montrent comment les constats techniques alimentent le traitement des risques et la gouvernance des remédiations.
+**Ingénierie de sécurité et opérations techniques :** commencer par les Labs 2, 3, 4, 5, 6, 11, 16 et 17. Les Labs 1 et 8 montrent comment les constats techniques alimentent le traitement des risques et la gouvernance des remédiations. Le Lab 19 ajoute le volet technologique et cyber de la due diligence transactionnelle.
 
-**Gouvernance numérique, risques et management international :** commencer par les Labs 1, 7, 9, 12, 13, 14 et 18. Les Labs 2, 3, 10, 11, 15, 16 et 17 montrent le lien entre décisions de gouvernance, architecture, preuves opérationnelles, fournisseurs et résilience.
+**Gouvernance numérique, risques et management international :** commencer par les Labs 1, 7, 9, 12, 13, 14, 18, 19 et 20. Les Labs 2, 3, 10, 11, 15, 16 et 17 montrent le lien entre décisions de gouvernance, architecture, preuves opérationnelles, fournisseurs et résilience.
 
 Le parcours transversal le plus représentatif est **Lab 1 → Lab 2 → Lab 3 → Lab 14 → Lab 18** : risques et obligations, architecture et contrôles, détection opérationnelle, responsabilité de programme, puis gouvernance de crise et de reprise.
 
