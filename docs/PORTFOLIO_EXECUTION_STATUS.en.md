@@ -311,3 +311,37 @@ The root `README.md` now includes a complete numbered index of all 20 active lab
 The English-only implementation documents identified during the final naming audit were moved to explicit `.en.md` paths and given matching `.fr.md` counterparts in Labs 01, 02, 03, 04 and 06. The original unsuffixed files were removed only after both language-specific files were published. The remaining repository-level `CHANGELOG.md`, `CONTRIBUTING.md` and `SECURITY.md` files are standard repository metadata entry points; shared technical folders remain language-neutral rather than being given misleading language suffixes.
 
 The EI SaaS repository `tr-yann/davy-yann-gbahou-ei-saas-platform` was rechecked and remains private.
+
+
+## Final verification and repository state - 28 December 2026
+
+All 20 laboratories have a completed successful latest main-branch Repository quality workflow after the final language-document changes. The runs below are the verified latest runs for this completion pass.
+
+| Lab | Repository quality run |
+|---|---|
+| 01 | [52386618847](https://github.com/tr-yann/lab1-nis2-dora-risk-management/actions/runs/52386618847) |
+| 02 | [52386626764](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/actions/runs/52386626764) |
+| 03 | [52387230107](https://github.com/tr-yann/lab3-detection-response-reporting/actions/runs/52387230107) |
+| 04 | [52386646733](https://github.com/tr-yann/lab4-secure-devsecops-pipeline/actions/runs/52386646733) |
+| 05 | [52383245883](https://github.com/tr-yann/lab5-zero-trust-iam/actions/runs/52383245883) |
+| 06 | [52386653161](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/actions/runs/52386653161) |
+| 07 | [52383267941](https://github.com/tr-yann/lab7-iso27001-lead-auditor/actions/runs/52383267941) |
+| 08 | [52383274717](https://github.com/tr-yann/lab8-vulnerability-management/actions/runs/52383274717) |
+| 09 | [52383281200](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/actions/runs/52383281200) |
+| 10 | [52383287123](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/actions/runs/52383287123) |
+| 11 | [52383307000](https://github.com/tr-yann/lab11-ot-ics-security-architecture/actions/runs/52383307000) |
+| 12 | [52383314290](https://github.com/tr-yann/lab12-international-governance-expansion/actions/runs/52383314290) |
+| 13 | [52383320559](https://github.com/tr-yann/lab13-data-privacy-governance/actions/runs/52383320559) |
+| 14 | [52383325755](https://github.com/tr-yann/lab14-it-governance-program-management/actions/runs/52383325755) |
+| 15 | [52383333720](https://github.com/tr-yann/lab15-algorithmic-governance/actions/runs/52383333720) |
+| 16 | [52383349645](https://github.com/tr-yann/lab16-cloud-security-posture/actions/runs/52383349645) |
+| 17 | [52383356463](https://github.com/tr-yann/lab17-software-supply-chain-security/actions/runs/52383356463) |
+| 18 | [52383363607](https://github.com/tr-yann/lab18-crisis-management/actions/runs/52383363607) |
+| 19 | [52383180544](https://github.com/tr-yann/lab19-ma-corporate-development/actions/runs/52383180544) |
+| 20 | [52383187468](https://github.com/tr-yann/lab20-geopolitical-country-risk/actions/runs/52383187468) |
+
+The final central content policy run, [52387703513](https://github.com/tr-yann/tr-yann/actions/runs/52387703513), passed after the README and language-document updates. It scanned 642 informational files across the central profile and all 20 laboratories. No prohibited terminology, typographic dashes, pictographic symbols, decorative separators or non-ASCII symbols were reported.
+
+The final repository-tree audit found no legacy language suffixes and no temporary, staging, backup, scratch or cache artifacts in the 20 laboratories, central portfolio repository or EI SaaS repository. The account inventory contains 22 repositories: 20 public laboratories, the public central portfolio and the private EI SaaS platform. The EI SaaS repository remains private.
+
+The connected GitHub account does not provide access to the user's local Windows filesystem. Local untracked temporary files outside the 22 repositories have therefore not been inspected or deleted. That local workspace check belongs in the download and population phase and must be run on the user's computer.
