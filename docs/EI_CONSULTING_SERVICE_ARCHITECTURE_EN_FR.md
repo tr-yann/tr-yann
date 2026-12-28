@@ -1,4 +1,4 @@
-# EI Consulting Service Architecture — Door A and Door B / Architecture des services de conseil de l'EI — Portes A et B
+# EI Consulting Service Architecture - Door A and Door B / Architecture des services de conseil de l'EI - Portes A et B
 
 **Status:** Service architecture and packaging framework. These are proposed offers, not evidence of signed contracts, current client engagements, professional accreditation or guaranteed outcomes.  
 **Statut :** Cadre d'architecture et de structuration des offres. Il s'agit de prestations proposées, et non de preuves de contrats signés, de missions clients en cours, d'accréditations professionnelles ou de résultats garantis.
@@ -7,13 +7,13 @@
 
 The EI service portfolio should preserve two distinct propositions under one legal and administrative structure:
 
-- **Door A — IT, Digital Governance and Cybersecurity:** senior advisory and delivery for information systems governance, cyber risk, security architecture, industrial resilience and IT performance.
-- **Door B — International Business and Corporate Governance:** international strategy, market entry, country risk, M&A governance, corporate development and organisational transformation.
+- **Door A - IT, Digital Governance and Cybersecurity:** senior advisory and delivery for information systems governance, cyber risk, security architecture, industrial resilience and IT performance.
+- **Door B - International Business and Corporate Governance:** international strategy, market entry, country risk, M&A governance, corporate development and organisational transformation.
 
 La gamme de services de l'EI doit préserver deux propositions distinctes au sein d'une même structure juridique et administrative :
 
-- **Porte A — Gouvernance IT, numérique et cybersécurité :** conseil senior et accompagnement en gouvernance des systèmes d'information, risques cyber, architecture de sécurité, résilience industrielle et performance IT.
-- **Porte B — Management international et gouvernance d'entreprise :** stratégie internationale, entrée sur les marchés, risque pays, gouvernance M&A, développement corporate et transformation organisationnelle.
+- **Porte A - Gouvernance IT, numérique et cybersécurité :** conseil senior et accompagnement en gouvernance des systèmes d'information, risques cyber, architecture de sécurité, résilience industrielle et performance IT.
+- **Porte B - Management international et gouvernance d'entreprise :** stratégie internationale, entrée sur les marchés, risque pays, gouvernance M&A, développement corporate et transformation organisationnelle.
 
 The two propositions may be cross-sold where a client mandate genuinely spans both, for example technology and cyber due diligence in an acquisition or cyber/regulatory risk in international expansion. Do not merge them into an unclear generic consultancy.
 
