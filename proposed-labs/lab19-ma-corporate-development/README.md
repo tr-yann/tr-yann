@@ -1,4 +1,4 @@
-# Lab 19 prototype — M&A and Corporate Development
+# Lab 19 prototype - M&A and Corporate Development
 
 **Status / Statut :** Advanced prototype staged in the central portfolio repository. The standalone repository is not yet created.  
 **Door:** B primary; Door A supporting through technology, cybersecurity, privacy, operational resilience and integration assurance.  
