@@ -36,7 +36,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged. Local five-pathway mapping tailored and merged. |
 | 15 | Deterministic Governance | Verified | Versioned deterministic rules engine merged in PR #10: exact predicates, mandatory-rule precedence, conflict-to-review, no-match-to-review, time-bound authorised overrides and SHA-256 decision trace. CI and secret scan passed. No statistical/model-based decision systems. |
 | 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved. Local five-pathway mapping tailored and merged. |
-| 17 | Software Supply Chain Security | Verified | CycloneDX structural validator and image-bound SBOM SHA-256 manifest proposed in PR #10; CI pending. Manifest is explicitly unsigned and not an attestation. |
+| 17 | Software Supply Chain Security | Verified | CycloneDX structural validator and image-bound SBOM SHA-256 manifest merged in PR #10 after CI, Grype and secret scan passed. CI retained the unsigned manifest as an artifact; it is not a signed attestation. |
 | 18 | Crisis Management | Verified | Deterministic tabletop decision-log and recovery-gate validator merged in PR #10 after CI and secret scan passed. Designed exercise remains explicitly not conducted; no real exercise or recovery is claimed. |
 
 ## New advanced implementation delivered
@@ -161,6 +161,14 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Design-only packs are explicitly distinguished from conducted exercises; untested or failed gates prevent executive-readiness status.
 - PR #10 merged after CI and secret scan passed: https://github.com/tr-yann/lab18-crisis-management/pull/10
 - The validator does not declare a real service recovered or accept residual risk.
+
+### Lab 17 — CycloneDX SBOM integrity and image binding
+- Validates CycloneDX version, component identities, Package URL syntax, supported hash algorithms/digest lengths, duplicate bom-ref values and dependency references.
+- Binds the SBOM SHA-256 digest to the local Docker image ID and image reference in a separate manifest.
+- CI validates the generated SBOM before Grype scanning and retains the manifest as a 30-day artifact.
+- Generator uses temporary files so an invalid SBOM does not replace the previous output.
+- PR #10 merged after source validation, Grype scan and secret scan passed: https://github.com/tr-yann/lab17-software-supply-chain-security/pull/10
+- Manifest is explicitly unsigned; it is not a digital signature, trusted timestamp or SLSA build attestation.
 
 ## Cross-pathway packages published
 
