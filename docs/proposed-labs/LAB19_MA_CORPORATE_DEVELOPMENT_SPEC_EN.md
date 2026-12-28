@@ -1,4 +1,4 @@
-# Lab 19 — Mergers & Acquisitions and Corporate Development
+# Lab 19 - Mergers & Acquisitions and Corporate Development
 ## Advanced analytical laboratory specification
 
 **Door:** B primary; Door A contributes technology, cybersecurity, privacy, operational resilience and integration assurance.
