@@ -12,7 +12,7 @@ This matrix makes the two professional identities explicit across the 18 existin
 - **Door B:** international management, corporate strategy, market expansion, M&A, geopolitics, country risk, organisational transformation and sustainable performance.
 - **EMP:** employee-based roles, from senior specialist through management and executive positions.
 - **CONSULT:** EI consulting and advisory contracts, with potential evolution into a future enterprise.
-- **PHD:** doctoral research readiness, with separate non-automated decision systems research directions for Door A and Door B.
+- **PHD:** doctoral research readiness, with separate research directions for Door A and Door B.
 - **INST:** institutional, public-sector, development-programme and international opportunities.
 - **ENTERPRISE:** business creation, partnerships, investment, acquisitions, integration and long-term value creation.
 
@@ -22,7 +22,7 @@ Cette matrice explicite les deux identités professionnelles au sein des 18 labo
 - **Porte B :** management international, stratégie d'entreprise, expansion des marchés, fusions-acquisitions, géopolitique, risque pays, transformation organisationnelle et performance durable.
 - **EMP :** fonctions salariées, de l'expertise senior à la direction et aux fonctions exécutives.
 - **CONSULT :** missions de conseil et d'accompagnement au titre de l'EI, avec évolution possible vers une entreprise.
-- **PHD :** préparation à la recherche doctorale, avec deux directions distinctes sans systèmes de décision automatisés pour les Portes A et B.
+- **PHD :** préparation à la recherche doctorale, avec deux axes de recherche distincts pour les Portes A et B.
 - **INST :** institutions, secteur public, programmes de développement et missions internationales.
 - **ENTERPRISE :** création d'entreprise, partenariats, investissement, acquisitions, intégration et création de valeur à long terme.
 
@@ -137,9 +137,9 @@ Laboratoires candidats : 9, 12, 14, 15, 18, 19 et 20, avec les laboratoires 10 e
 
 Méthodes possibles : études de cas comparatives pays/entreprises, revue de littérature structurée, analyse documentaire financière et stratégique, traçage de processus, comparaison institutionnelle transfrontalière et entretiens sous réserve d'approbation éthique. Tout modèle de valorisation ou de risque pays doit expliciter ses hypothèses et ne doit pas être présenté comme une prévision ou une recommandation d'investissement.
 
-No automated decision systems, opaque automated decision systems, opaque automated decision systems or model-based decision-system research is included in either direction. Lab 15 remains limited to deterministic rules and explicit governance.
+Neither direction includes research on model-driven or probabilistic decision systems. Lab 15 remains limited to deterministic rules and explicit governance.
 
-Aucune recherche en systèmes de décision automatisés, apprentissage automatique, opaque automated decision systems ou système de décision fondé sur des modèles n'est incluse dans ces deux directions. Le laboratoire 15 demeure limité aux règles déterministes et à la gouvernance explicite.
+Aucune des deux directions ne porte sur des systèmes décisionnels fondés sur des modèles ou des approches probabilistes. Le laboratoire 15 demeure limité aux règles déterministes et à la gouvernance explicite.
 
 ## 6. INSEEC MSc International Business Management subject coverage
 
