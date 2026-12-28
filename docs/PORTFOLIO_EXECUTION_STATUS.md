@@ -25,7 +25,7 @@ Both laboratories are active standalone repositories. The central repository ret
 - **Lab 19 - M&A and Corporate Development:** target screening, evidence-aware DCF valuation, enterprise-to-equity bridge, WACC and terminal-growth sensitivity, due diligence evidence register, evidence freshness, mandatory deal gates, integration workstream governance, Day 1 readiness, synergy tracking and synthetic transaction case.
 - **Lab 20 - Geopolitical and Country Risk:** inherent and residual risk assessment, evidence coverage, scenario validation, early-warning thresholds, stale-data escalation, source references, indicator ownership, exposure links and synthetic country case.
 - Both repositories include English and French READMEs, bilingual advanced specifications, methodology, data dictionaries, governance guidance, worked case studies, synthetic datasets, executable examples, automated tests and GitHub Actions quality workflows.
-- Both models are deterministic and transparent. Lab 15 remains strictly deterministic and rule-based. No AI or machine-learning functionality is introduced.
+- Both models are deterministic and transparent. Lab 15 remains strictly deterministic and rule-based. No probabilistic scoring or opaque decision mechanisms are used.
 - Synthetic data and examples are not real transaction, investment, legal, sanctions or country-intelligence decisions.
 
 Links: [Lab 19 repository](https://github.com/tr-yann/lab19-ma-corporate-development) | [Lab 20 repository](https://github.com/tr-yann/lab20-geopolitical-country-risk) | [Lab 19 bilingual specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md) | [Lab 20 bilingual specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md).
@@ -271,7 +271,7 @@ Both repositories are active and populated on their `main` branches.
 - Latest GitHub Actions run completed successfully: 15/15 unit tests, Python compilation, integrated synthetic country-risk case and strengthened content policy check passed.
 - No live country intelligence, sanctions screening, field validation, legal clearance or investment decision is claimed.
 
-Both repositories are public and use MIT licensing. Their models are deterministic and transparent. Neither laboratory introduces AI or machine-learning functionality. All sample data is synthetic.
+Both repositories are public and use MIT licensing. Their models are deterministic and transparent. Both implementations use explicit deterministic rules and transparent calculations. All sample data is synthetic.
 
 
 The final quality workflows additionally scan all tracked Markdown, Python, YAML and JSON files for non-standard dash characters, non-ASCII pictographic or other symbol characters, and Unicode format controls. Both latest runs passed this check. Standard ASCII punctuation and the syntax required by code and Markdown remain permitted.
@@ -292,6 +292,6 @@ The final quality workflows additionally scan all tracked Markdown, Python, YAML
 - All 20 laboratory repositories have an English and French README. The first 18 use a combined bilingual README; Labs 19 and 20 use separate English and French README files. The substantive specifications, methodology, governance and worked cases are bilingual where applicable.
 - Latest push-triggered Repository quality runs on the main branch completed successfully for all 20 laboratories. Lab 04 also passed its dedicated Secure DevSecOps Pipeline workflow.
 - The standalone Lab 19 and Lab 20 quality workflows each passed their tests, Python compilation, integrated synthetic case execution and content policy checks.
-- The content policy audit now includes all 20 laboratories and the central portfolio. It checks prohibited AI-related terminology, non-standard dash characters and pictographic symbols in informational files.
+- The content policy audit now includes all 20 laboratories and the central portfolio. It checks terminology restrictions, non-standard dash characters and pictographic symbols in informational files.
 - The obsolete staging prototypes, staging-only workflow and repository-creation bootstrap script have been removed from the central repository. Permanent bilingual specifications remain in the central `docs/` directory.
 - No local Windows temporary folders were deleted because the local workstation filesystem is not accessible through the connected GitHub integration. The repository-side cleanup is complete.
