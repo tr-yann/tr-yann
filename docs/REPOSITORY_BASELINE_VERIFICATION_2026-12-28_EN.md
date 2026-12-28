@@ -49,7 +49,7 @@ Lab 04 additionally returned a completed, successful "Secure DevSecOps Pipeline"
 
 ## Non-dilution and scope constraints
 
-All future work must preserve existing advanced capabilities and add technical depth, analytical rigour, assurance quality, reproducibility or decision usefulness. No laboratory may be downgraded to an introductory tutorial. No automated decision systems, opaque automated decision systems, opaque automated decision systems or model-based decision systems are to be introduced. Lab 15 remains strictly deterministic and rule-based.
+All future work must preserve existing advanced capabilities and add technical depth, analytical rigour, assurance quality, reproducibility or decision usefulness. No laboratory may be downgraded to an introductory tutorial. All decision logic must remain explicit, deterministic and rule-based. Lab 15 retains its defined scope. Lab 15 remains strictly deterministic and rule-based.
 
 ## Next assurance actions
 
