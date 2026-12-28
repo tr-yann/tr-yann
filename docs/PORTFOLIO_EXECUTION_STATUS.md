@@ -8,34 +8,33 @@ This register separates completed GitHub changes from planned work and external 
 | Deliverable | Status | Evidence |
 |---|---|---|
 | Door A / Door B dual-identity architecture | Merged | [Master specification](PORTFOLIO_MASTER_SPEC_EN.md) |
-| Five pathways across the portfolio | Merged | [Detailed bilingual matrix for 18 existing and 2 proposed labs](PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) |
+| Five pathways across the portfolio | Merged | [Detailed bilingual matrix for all 20 active laboratories](PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) |
 | INSEEC MSc IBM subject mapping | Merged | Master specification, curriculum-to-lab mapping |
 | Advanced-level non-dilution standard | Merged | [Advanced 20-lab programme](ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md) |
-| Lab 19 M&A specification | Merged | [M&A specification](proposed-labs/LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN.md) |
-| Lab 20 geopolitical/country-risk specification | Merged | [Geopolitical specification](proposed-labs/LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN.md) |
+| Lab 19 M&A specification | Merged | [M&A specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md) |
+| Lab 20 geopolitical/country-risk specification | Merged | [Geopolitical specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md) |
 
-## Repository baseline verification - 28 December 2026
+## Original 18 repository baseline verification - 28 December 2026
 
-A read-only verification snapshot confirms that all 18 expected repositories are visible and all 18 default-branch README files are retrievable. The latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run; all 18 source-validation jobs and all 18 secret-scan jobs also completed successfully. Lab 04 additionally passed its dedicated `Secure DevSecOps Pipeline` and `Security Scans` job. This is repository continuity and CI evidence, not a full source-code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
+This historical read-only snapshot covered the original 18 laboratories, before the standalone publication of Labs 19 and 20. All 18 default-branch README files were retrievable at that point. The latest commit in each repository has a completed, successful push-triggered `Repository quality` workflow run; all 18 source-validation jobs and all 18 secret-scan jobs also completed successfully. Lab 04 additionally passed its dedicated `Secure DevSecOps Pipeline` and `Security Scans` job. This is repository continuity and CI evidence, not a full source-code audit, independent review, live deployment or operational-effectiveness assessment. The detailed scope, repository list and limitations are recorded in [the baseline verification report](REPOSITORY_BASELINE_VERIFICATION_2026-12-28_EN.md).
 
-## Lab 19 and Lab 20 prototype work - staged 28 December 2026
+## Lab 19 and Lab 20 standalone implementation - current status
 
-Advanced standalone repositories have now been created and populated. The central `proposed-labs/` copies remain the source prototypes and specifications.
+Both laboratories are active standalone repositories. The central repository retains only their permanent specifications and portfolio records. Temporary prototype copies have been removed.
 
-- **Lab 19 - M&A / Corporate Development:** target screening with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and a separate gross-debt/cash/debt-like-items/working-capital bridge; WACC and terminal-growth sensitivity grid; regression tests. Local test execution: 7/7 passed.
-- **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, explicit provisional status below 70% evidence coverage, and a three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 7/7 passed.
-- Both prototypes are bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. Lab 15 remains strictly deterministic and rule-based.
-- The standalone repositories are now populated with bilingual READMEs, executable deterministic models, supplementary governance modules, automated tests, synthetic case data, bilingual methodology, data dictionaries, governance guidance, advanced specifications and GitHub Actions quality workflows. The original specifications remain authoritative for the complete scope.
-- Each standalone repository now has its own GitHub Actions workflow for unit tests, Python compilation and the content character policy. Lab 19's first GitHub-hosted workflow run completed successfully. Lab 20's latest GitHub-hosted workflow run completed successfully: 15/15 unit tests passed, followed by Python compilation and the strengthened content policy check.
-- The repositories were created directly by the owner and populated through the GitHub integration. No local bootstrap is required for the initial publication.
+- **Lab 19 - M&A and Corporate Development:** target screening, evidence-aware DCF valuation, enterprise-to-equity bridge, WACC and terminal-growth sensitivity, due diligence evidence register, evidence freshness, mandatory deal gates, integration workstream governance, Day 1 readiness, synergy tracking and synthetic transaction case.
+- **Lab 20 - Geopolitical and Country Risk:** inherent and residual risk assessment, evidence coverage, scenario validation, early-warning thresholds, stale-data escalation, source references, indicator ownership, exposure links and synthetic country case.
+- Both repositories include English and French READMEs, bilingual advanced specifications, methodology, data dictionaries, governance guidance, worked case studies, synthetic datasets, executable examples, automated tests and GitHub Actions quality workflows.
+- Both models are deterministic and transparent. Lab 15 remains strictly deterministic and rule-based. No AI or machine-learning functionality is introduced.
+- Synthetic data and examples are not real transaction, investment, legal, sanctions or country-intelligence decisions.
 
-Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
+Links: [Lab 19 repository](https://github.com/tr-yann/lab19-ma-corporate-development) | [Lab 20 repository](https://github.com/tr-yann/lab20-geopolitical-country-risk) | [Lab 19 bilingual specification](LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md) | [Lab 20 bilingual specification](LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md).
 
 ## Portfolio content-policy remediation - 28 December 2026
 
-The public documentation policy check initially reported 189 findings across 607 informational files. The affected documents were normalized without removing technical lab scope: typographic dash characters were replaced with standard hyphens, and unrelated topic references were rewritten as concise scope statements. The successful workflow run for commit `1a5e9c6eeb2b2e99325627288ae946451e98f44d` scanned 607 informational files across the profile and all 18 laboratories and reported: `PASSED: no prohibited terminology, typographic dashes or pictographic symbols found.` The two later prototype README edits were also manually checked against the same patterns.
+The public documentation policy check initially reported 189 findings across 607 informational files. The affected documents were normalized without removing technical lab scope: typographic dash characters were replaced with standard hyphens, and unrelated topic references were rewritten as concise scope statements. The successful workflow run for commit `1a5e9c6eeb2b2e99325627288ae946451e98f44d` scanned 607 informational files across the profile and the original 18 laboratories and reported: `PASSED: no prohibited terminology, typographic dashes or pictographic symbols found.` The final 20-laboratory content-policy workflow now scans the profile and all 20 active laboratory repositories.
 
-## Existing 18 repositories
+## Original 18 laboratories: implementation record
 
 The bilingual pathway mapping file is present on the main branch of all 18 existing repositories. All 18 local notes have now been replaced with subject-specific Door A/Door B positioning, five pathway statuses, concrete evidence products and assurance limitations. The central matrix provides the portfolio-wide crosswalk. Pathway mapping does not imply that every planned technical or commercial deliverable is complete.
 
@@ -250,19 +249,9 @@ Use only the highest evidence-backed label:
 A documentation merge does not imply implementation. Passing CI proves only the checks actually run. Simulations and fictional case studies are not client results.
 
 
-## Bilingual Lab 19 and Lab 20 specifications published
-
-- Published full advanced English and French specifications for Lab 19 in `docs/proposed-labs/LAB19_MA_CORPORATE_DEVELOPMENT_SPEC_EN_FR.md`.
-- Published full advanced English and French specifications for Lab 20 in `docs/proposed-labs/LAB20_GEOPOLITICAL_COUNTRY_RISK_SPEC_EN_FR.md`.
-- Added separate French README files for both prototypes. Each prototype now has `README.md` and `README.fr.md`.
-- Updated `scripts/create_standalone_labs_19_20.ps1` to copy the bilingual specifications, require both README language files and implementation/test directories, and run tests before repository publication.
-- Standalone repository creation is still pending local execution with authenticated GitHub CLI because the connected GitHub integration does not expose a repository-creation operation.
-- The prototypes remain advanced staged implementations, not completed standalone laboratories. Their full required artefacts, independent review and external validation remain governed by the bilingual specifications.
-
-
 ## Lab 19 and Lab 20 standalone implementation - 28 December 2026
 
-Both repositories have been created by the owner and populated on their `main` branches.
+Both repositories are active and populated on their `main` branches.
 
 ### Lab 19 - M&A, Corporate Development and Investment Governance
 - Repository: https://github.com/tr-yann/lab19-ma-corporate-development
@@ -270,7 +259,7 @@ Both repositories have been created by the owner and populated on their `main` b
 - Added a due diligence evidence register, evidence freshness checks, mandatory deal gates, integration workstream governance, Day 1 readiness checks and synergy tracking.
 - Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
 - Added synthetic case data, an integrated runnable case script, a bilingual worked case study and a GitHub Actions quality workflow.
-- GitHub Actions run 1 completed successfully. Unit tests, Python compilation and content policy check passed.
+- Latest GitHub Actions run completed successfully: 18/18 unit tests, Python compilation, integrated synthetic transaction case and strengthened content policy check passed.
 - CI success confirms the configured software checks only. It does not validate valuation assumptions, evidence quality, transaction suitability or a real integration.
 
 ### Lab 20 - Geopolitical Risk, Country Intelligence and International Investment Strategy
@@ -279,7 +268,7 @@ Both repositories have been created by the owner and populated on their `main` b
 - Added stale-data escalation, source references, indicator ownership, exposure links and review limitations.
 - Added English and French READMEs, advanced bilingual specification, methodology, data dictionary and governance guidance.
 - Added synthetic country case data, an integrated runnable case script, a bilingual worked case study and a GitHub Actions quality workflow.
-- Latest GitHub Actions run completed successfully: 15/15 unit tests, Python compilation and strengthened content policy check passed.
+- Latest GitHub Actions run completed successfully: 15/15 unit tests, Python compilation, integrated synthetic country-risk case and strengthened content policy check passed.
 - No live country intelligence, sanctions screening, field validation, legal clearance or investment decision is claimed.
 
 Both repositories are public and use MIT licensing. Their models are deterministic and transparent. Neither laboratory introduces AI or machine-learning functionality. All sample data is synthetic.
@@ -295,3 +284,14 @@ The final quality workflows additionally scan all tracked Markdown, Python, YAML
 - Lab 19: 18/18 unit tests passed; Python compilation passed; integrated synthetic transaction case ran successfully; content policy passed across 15 text files.
 - Lab 20: 15/15 unit tests passed; Python compilation passed; integrated synthetic country-risk case ran successfully; content policy passed across 14 text files.
 - The content policy checks non-standard Unicode dash characters, non-ASCII symbols and pictographs, and Unicode format controls. It permits ordinary ASCII syntax and French accents.
+
+
+## Complete portfolio inventory and cleanup verification
+
+- The linked GitHub account exposes 22 repositories in this portfolio set: 20 numbered laboratories, the central portfolio repository and the separate EI SaaS platform repository.
+- All 20 laboratory repositories have an English and French README. The first 18 use a combined bilingual README; Labs 19 and 20 use separate English and French README files. The substantive specifications, methodology, governance and worked cases are bilingual where applicable.
+- Latest push-triggered Repository quality runs on the main branch completed successfully for all 20 laboratories. Lab 04 also passed its dedicated Secure DevSecOps Pipeline workflow.
+- The standalone Lab 19 and Lab 20 quality workflows each passed their tests, Python compilation, integrated synthetic case execution and content policy checks.
+- The content policy audit now includes all 20 laboratories and the central portfolio. It checks prohibited AI-related terminology, non-standard dash characters and pictographic symbols in informational files.
+- The obsolete staging prototypes, staging-only workflow and repository-creation bootstrap script have been removed from the central repository. Permanent bilingual specifications remain in the central `docs/` directory.
+- No local Windows temporary folders were deleted because the local workstation filesystem is not accessible through the connected GitHub integration. The repository-side cleanup is complete.
