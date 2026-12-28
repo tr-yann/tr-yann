@@ -158,12 +158,12 @@ Distinguer les indicateurs techniques, les incidents confirmés, les inférences
 The standalone repository must contain, at minimum / Le dépôt autonome doit contenir au minimum :
 
 - `README.md` and `README.fr.md` with equivalent scope and instructions.
-- `docs/specification_en.md` and `docs/specification_fr.md`.
-- `docs/methodology_en.md` and `docs/methodology_fr.md`.
-- `docs/source_register_method_en.md` and `docs/source_register_method_fr.md`.
-- `docs/scenario_method_en.md` and `docs/scenario_method_fr.md`.
-- `docs/monitoring_protocol_en.md` and `docs/monitoring_protocol_fr.md`.
-- `docs/data_dictionary_en.md` and `docs/data_dictionary_fr.md`.
+- `docs/specification.en.md` and `docs/specification.fr.md`.
+- `docs/methodology.en.md` and `docs/methodology.fr.md`.
+- `docs/source_register_method.en.md` and `docs/source_register_method.fr.md`.
+- `docs/scenario_method.en.md` and `docs/scenario_method.fr.md`.
+- `docs/monitoring_protocol.en.md` and `docs/monitoring_protocol.fr.md`.
+- `docs/data_dictionary.en.md` and `docs/data_dictionary.fr.md`.
 - `src/` for deterministic analytical components.
 - `tests/` for positive, negative, boundary and regression tests.
 - `data/sample/` for fictional or dated public source examples.
