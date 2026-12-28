@@ -19,7 +19,7 @@ The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research bounda
 
 ## Portfolio at a glance
 
-**18 applied laboratories · 11 code-enabled technical and analytical labs · 7 governance and strategy case studies · English and French documentation**
+**18 applied laboratories · advanced technical implementations, analytical models and governance/strategy case studies · English and French documentation**
 
 The numbers identify the corresponding GitHub repositories. They are repository identifiers, not rankings. The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
@@ -95,7 +95,7 @@ Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MAS
 
 ## Vue d'ensemble du portfolio
 
-**18 laboratoires appliqués · 11 laboratoires techniques et analytiques avec code/configuration exécutable · 7 études de cas en gouvernance et stratégie · Documentation FR/EN**
+**18 laboratoires appliqués · implémentations techniques avancées, modèles analytiques et études de cas en gouvernance/stratégie · Documentation FR/EN**
 
 Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constituent ni un classement ni un ordre de priorité. Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
