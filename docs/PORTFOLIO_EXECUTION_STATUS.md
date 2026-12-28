@@ -16,28 +16,28 @@ This register separates completed GitHub changes from planned work and external 
 
 ## Existing 18 repositories
 
-The bilingual pathway mapping file is present on the main branch of all 18 existing repositories. Each mapping distinguishes intended pathway applications from completed evidence.
+The bilingual pathway mapping file is present on the main branch of all 18 existing repositories. All 18 local notes have now been replaced with subject-specific Door A/Door B positioning, five pathway statuses, concrete evidence products and assurance limitations. The central matrix provides the portfolio-wide crosswalk. Pathway mapping does not imply that every planned technical or commercial deliverable is complete.
 
 | Lab | Repository | Mapping on main | Advanced implementation status in this phase |
 |---|---|---:|---|
-| 01 | NIS2/DORA Risk Management | Verified | Risk-register governance assurance added: score reconciliation, residual risk, treatment governance, appetite escalation and validation of all 30 register entries. PR #9 merged after CI and secret scan passed. |
-| 02 | Cloud Landing Zone | Verified | Existing Terraform and control-mapping baseline preserved; live AWS validation not performed |
-| 03 | Detection and Response | Verified | Existing Wazuh/SOC baseline preserved; further detection-engineering enhancement not yet implemented |
-| 04 | DevSecOps | Verified | Existing secure pipeline and isolated vulnerable fixture preserved |
-| 05 | Zero Trust IAM | Verified | Existing scanner baseline preserved; live identity-provider validation not performed |
-| 06 | Threat Intelligence | Verified | Existing ingestion/validation baseline preserved |
-| 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. |
-| 08 | Vulnerability Management | Verified | Existing remediation and risk-prioritisation baseline preserved |
-| 09 | TOGAF Enterprise Architecture | Verified | Existing architecture and investment-governance baseline preserved |
-| 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved |
-| 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. |
-| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains |
-| 13 | Data Privacy Governance | Verified | Existing privacy and transfer-governance baseline preserved |
-| 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged |
-| 15 | Deterministic Governance | Verified | Deterministic rule-based scope preserved; no AI/model-based decision systems |
-| 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved |
-| 17 | Software Supply Chain Security | Verified | Existing SBOM and vulnerability gate baseline preserved |
-| 18 | Crisis Management | Verified | Existing crisis governance and exercise-design baseline preserved |
+| 01 | NIS2/DORA Risk Management | Verified | Risk-register governance assurance added: score reconciliation, residual risk, treatment governance, appetite escalation and validation of all 30 register entries. PR #9 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
+| 02 | Cloud Landing Zone | Verified | Existing Terraform and control-mapping baseline preserved; live AWS validation not performed. Local five-pathway mapping tailored and merged. |
+| 03 | Detection and Response | Verified | Existing Wazuh/SOC baseline preserved; further detection-engineering enhancement not yet implemented. Local five-pathway mapping tailored and merged. |
+| 04 | DevSecOps | Verified | Existing secure pipeline and isolated vulnerable fixture preserved. Local five-pathway mapping tailored and merged. |
+| 05 | Zero Trust IAM | Verified | Existing scanner baseline preserved; live identity-provider validation not performed. Local five-pathway mapping tailored and merged. |
+| 06 | Threat Intelligence | Verified | Existing ingestion/validation baseline preserved. Local five-pathway mapping tailored and merged. |
+| 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
+| 08 | Vulnerability Management | Verified | Existing remediation and risk-prioritisation baseline preserved. Local five-pathway mapping tailored and merged. |
+| 09 | TOGAF Enterprise Architecture | Verified | Deterministic capability-investment portfolio optimiser added with budget constraints, mandatory initiatives, dependency closure, cycle detection, tie-breaking and automated tests. Local five-pathway mapping tailored and merged. |
+| 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved. Local five-pathway mapping tailored and merged. |
+| 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
+| 12 | International Governance and Expansion | Verified | Advanced deterministic market-entry and country-risk engines merged; sourced country case and cross-border M&A scenario work remains. Local five-pathway mapping tailored and merged. |
+| 13 | Data Privacy Governance | Verified | Existing privacy and transfer-governance baseline preserved. Local five-pathway mapping tailored and merged. |
+| 14 | IT Governance and Programme Management | Verified | Advanced M&A due diligence and integration governance work product and deterministic DCF valuation model merged. Local five-pathway mapping tailored and merged. |
+| 15 | Deterministic Governance | Verified | Deterministic rule-based scope preserved; no model-based decision systems. Local five-pathway mapping tailored and merged; CI explicitly guards the repository's deterministic scope. |
+| 16 | Cloud Security Posture | Verified | Existing guarded remediation and account-boundary controls preserved. Local five-pathway mapping tailored and merged. |
+| 17 | Software Supply Chain Security | Verified | Existing SBOM and vulnerability gate baseline preserved. Local five-pathway mapping tailored and merged. |
+| 18 | Crisis Management | Verified | Existing crisis governance and exercise-design baseline preserved. Local five-pathway mapping tailored and merged. |
 
 ## New advanced implementation delivered
 
@@ -60,6 +60,15 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Bilingual methodology and automated tests; CI also builds and health-checks the isolated PLC simulator.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab11-ot-ics-security-architecture/pull/8
 - No live plant, PLC or operational network validation was performed.
+
+### Lab 09 — Capability-investment portfolio optimiser
+- Deterministic initiative scoring across strategic alignment, expected benefit, urgency and risk reduction.
+- Budget-constrained exhaustive selection with mandatory initiatives, dependency closure and cycle detection.
+- Deterministic tie-breaking and bounded search size.
+- Automated tests for budget feasibility, dependencies, mandatory commitments, invalid inputs and reproducibility.
+- Bilingual methodology, governance roles and five pathway applications.
+- Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab9-togaf-enterprise-architecture/pull/8
+- Scores are ordinal management judgements, not forecasts or guaranteed financial returns.
 
 ### Lab 12 — Market-entry decision model
 - Deterministic weighted scoring with source references and evidence-quality labels.
@@ -95,16 +104,15 @@ Do not describe Labs 19 and 20 as existing repositories until they are created a
 ## Remaining programme work
 
 The following work is still outstanding and must not be inferred as completed:
-1. Complete the fresh baseline and technical gap audit for all 18 repositories, including workflow/release and subject-specific evidence review.
-2. Implement and validate the remaining advanced work packages in Labs 02-06, 08-10, 13, 15-18, beyond the existing baseline.
+1. Complete the deeper technical and subject-specific baseline audit for all 18 repositories, including workflow/release history, sources, tests, limitations and evidence maturity.
+2. Implement and validate the remaining advanced work packages in Labs 02-06, 08, 10, 13, 15-18, beyond existing baselines and pathway mapping.
 3. Apply the Lab 12 models to a fully sourced, dated country case and integrate cross-border M&A decision scenarios, clearly separating desk research from field validation.
-4. Create standalone repositories 19 and 20 when repository creation is available.
-5. Replace generic local pathway notes with subject-specific evidence matrices and pathway deliverables.
-6. Build separate Door A and Door B employment case studies.
-7. Build scoped EI consulting service methods and client-ready deliverables.
-8. Build two distinct doctoral research packages with defensible research questions, literature strategies, methods, data access and ethics.
-9. Build institutional/international case studies and enterprise/investment outputs.
-10. Validate any claims involving live cloud, identity, OT/ICS, tabletop exercises, client delivery or independent review in the appropriate authorised environment.
+4. Create standalone repositories 19 and 20 when repository creation is available; current integration supports repository contents and PRs but not repository creation.
+5. Build separate Door A and Door B employment case studies.
+6. Build scoped EI consulting service methods and client-ready deliverables.
+7. Build two distinct doctoral research packages with defensible research questions, literature strategies, methods, data access and ethics.
+8. Build institutional/international case studies and enterprise/investment outputs.
+9. Validate any claims involving live cloud, identity, OT/ICS, tabletop exercises, client delivery or independent review in the appropriate authorised environment.
 
 ## Maturity labels
 
