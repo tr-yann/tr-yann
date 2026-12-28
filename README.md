@@ -23,6 +23,31 @@ The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research bounda
 
 The numbers identify the corresponding GitHub repositories. They are repository identifiers, not rankings. The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
+The laboratories are listed below in numerical order for direct access. The detailed sections that follow group them by professional and technical domain.
+
+| Lab | Repository and subject |
+|---|---|
+| 01 | [NIS2 and DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management) |
+| 02 | [Multi-Framework Cloud Landing Zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone) |
+| 03 | [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting) |
+| 04 | [Secure DevSecOps Pipeline](https://github.com/tr-yann/lab4-secure-devsecops-pipeline) |
+| 05 | [Zero Trust and IAM](https://github.com/tr-yann/lab5-zero-trust-iam) |
+| 06 | [Threat Intelligence Pipeline](https://github.com/tr-yann/lab6-threat-intelligence-pipeline) |
+| 07 | [ISO 27001 Lead Auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor) |
+| 08 | [Vulnerability Management](https://github.com/tr-yann/lab8-vulnerability-management) |
+| 09 | [TOGAF Enterprise Architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture) |
+| 10 | [Cyber Diplomacy and Attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution) |
+| 11 | [OT and ICS Security Architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture) |
+| 12 | [International Governance and Expansion](https://github.com/tr-yann/lab12-international-governance-expansion) |
+| 13 | [Data Privacy Governance](https://github.com/tr-yann/lab13-data-privacy-governance) |
+| 14 | [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management) |
+| 15 | [Deterministic Governance](https://github.com/tr-yann/lab15-algorithmic-governance) |
+| 16 | [Cloud Security Posture](https://github.com/tr-yann/lab16-cloud-security-posture) |
+| 17 | [Software Supply Chain Security](https://github.com/tr-yann/lab17-software-supply-chain-security) |
+| 18 | [Crisis Management](https://github.com/tr-yann/lab18-crisis-management) |
+| 19 | [M&A and Corporate Development](https://github.com/tr-yann/lab19-ma-corporate-development) |
+| 20 | [Geopolitical and Country Risk](https://github.com/tr-yann/lab20-geopolitical-country-risk) |
+
 ### Governance, risk and assurance
 **Lab 01.** [NIS2 and DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/main) : regulatory obligations, enterprise risk, FAIR-oriented analysis and compliance evidence.
 **Lab 02.** [Multi-Framework Cloud Landing Zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/main) : AWS architecture, Terraform guardrails and cloud control assurance.
@@ -46,7 +71,7 @@ The numbers identify the corresponding GitHub repositories. They are repository 
 **Lab 10.** [Cyber Diplomacy and Attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/main) : evidence-led technical attribution, confidence and legal/political context.
 **Lab 11.** [OT and ICS Security Architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/main) : Purdue segmentation, IEC 62443 concepts, safety constraints and recovery.
 **Lab 13.** [Data Privacy Governance](https://github.com/tr-yann/lab13-data-privacy-governance/tree/main) : accountability, DPIA, records of processing and data-transfer governance.
-**Lab 15.** [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : deterministic, rule-based decision systems and governance safeguards;
+**Lab 15.** [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : deterministic, rule-based decision systems, versioned rules, decision traceability and controlled overrides.
 **Lab 18.** [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/main) : business impact, crisis roles, communications, recovery objectives and exercise evidence.
 
 ## Transferable competencies across the 20 labs
@@ -102,6 +127,31 @@ Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MAS
 
 Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constituent ni un classement ni un ordre de priorité. Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
+Les laboratoires sont présentés ci-dessous dans l'ordre numérique afin de faciliter leur consultation. Les sections détaillées qui suivent les regroupent par domaine professionnel et technique.
+
+| Lab | Dépôt et sujet |
+|---|---|
+| 01 | [Gestion des risques NIS2 et DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management) |
+| 02 | [Landing zone cloud multi-référentiels](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone) |
+| 03 | [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting) |
+| 04 | [Pipeline DevSecOps sécurisé](https://github.com/tr-yann/lab4-secure-devsecops-pipeline) |
+| 05 | [Zero Trust et IAM](https://github.com/tr-yann/lab5-zero-trust-iam) |
+| 06 | [Pipeline de renseignement sur les menaces](https://github.com/tr-yann/lab6-threat-intelligence-pipeline) |
+| 07 | [Audit ISO 27001](https://github.com/tr-yann/lab7-iso27001-lead-auditor) |
+| 08 | [Gestion des vulnérabilités](https://github.com/tr-yann/lab8-vulnerability-management) |
+| 09 | [Architecture d'entreprise TOGAF](https://github.com/tr-yann/lab9-togaf-enterprise-architecture) |
+| 10 | [Cyberdiplomatie et attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution) |
+| 11 | [Architecture de sécurité OT et ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture) |
+| 12 | [Gouvernance internationale et expansion](https://github.com/tr-yann/lab12-international-governance-expansion) |
+| 13 | [Gouvernance de la protection des données](https://github.com/tr-yann/lab13-data-privacy-governance) |
+| 14 | [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management) |
+| 15 | [Gouvernance déterministe fondée sur des règles](https://github.com/tr-yann/lab15-algorithmic-governance) |
+| 16 | [Posture de sécurité cloud](https://github.com/tr-yann/lab16-cloud-security-posture) |
+| 17 | [Sécurité de la chaîne d'approvisionnement logicielle](https://github.com/tr-yann/lab17-software-supply-chain-security) |
+| 18 | [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management) |
+| 19 | [Fusions-acquisitions et développement corporate](https://github.com/tr-yann/lab19-ma-corporate-development) |
+| 20 | [Géopolitique et risque pays](https://github.com/tr-yann/lab20-geopolitical-country-risk) |
+
 ### Gouvernance, risques et assurance
 **Lab 01.** [Gestion des risques NIS2 et DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/main) : obligations réglementaires, risques d'entreprise, analyse inspirée de FAIR et preuves de conformité.
 **Lab 02.** [Landing zone cloud multi-référentiels](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/main) : architecture AWS, garde-fous Terraform et assurance des contrôles cloud.
@@ -125,7 +175,7 @@ Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constitu
 **Lab 10.** [Cyberdiplomatie et attribution](https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/tree/main) : attribution technique fondée sur les preuves, niveau de confiance et contexte juridique et politique.
 **Lab 11.** [Architecture de sécurité OT et ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/main) : segmentation Purdue, concepts IEC 62443, contraintes de sûreté et reprise.
 **Lab 13.** [Gouvernance de la protection des données](https://github.com/tr-yann/lab13-data-privacy-governance/tree/main) : responsabilité, AIPD, registre des traitements et gouvernance des transferts.
-**Lab 15.** [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : systèmes de décision déterministes fondés sur des règles et garanties de gouvernance.
+**Lab 15.** [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : moteur déterministe fondé sur des règles versionnées, traçabilité des décisions et dérogations contrôlées.
 **Lab 18.** [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/main) : analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.
 
 - [Compétences transversales en sécurité, gouvernance et résilience (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : cartographie des compétences reliant les laboratoires, les référentiels, les secteurs et les niveaux de validation.
