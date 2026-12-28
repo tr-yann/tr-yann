@@ -53,7 +53,7 @@ The numbers identify the corresponding GitHub repositories. They are repository 
 
 - [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : a capability map connecting the labs, frameworks, sectors and validation levels.
 
-- [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.
+- [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.\n- [Portfolio language naming standard (EN/FR)](docs/PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md) : consistent .en, .fr and .en-fr suffixes, bilingual README entry points and link validation.
 Documentation is checked automatically for terminology and typography consistency across all public laboratories.
 
 ## Methods and frameworks
@@ -141,7 +141,7 @@ ISO/IEC 27001 et 27005, EBIOS Risk Manager, NIS2, DORA, NIST Cybersecurity Frame
 - Documentation explicite des hypothèses, dérogations, risques résiduels et contraintes opérationnelles.
 - Prise en compte de la sûreté dans les environnements industriels et des fixtures de test de sécurité contrôlées.
 
-- [Matrice de validation et des preuves du portefeuille (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : distinction, laboratoire par laboratoire, entre artefacts exécutables, contrôles automatisés, preuves d'exécution, livrables analytiques et limites des validations externes.
+- [Matrice de validation et des preuves du portefeuille (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : distinction, laboratoire par laboratoire, entre artefacts exécutables, contrôles automatisés, preuves d'exécution, livrables analytiques et limites des validations externes.\n- [Convention de nommage linguistique du portfolio (EN/FR)](docs/PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md) : suffixes .en, .fr et .en-fr, points d'entrée bilingues et validation des liens.
 La documentation fait l'objet de contrôles automatiques de cohérence terminologique et typographique dans les laboratoires publics.
 
 **Périmètre et validation :** ces dépôts sont des implémentations de référence et des études de cas documentées, et ne constituent pas des déclarations de déploiement en production. Les résultats des workflows s'appliquent aux branches et commits indiqués dans GitHub Actions. Les déploiements cloud réels, intégrations d'entreprise et exercices opérationnels de reprise nécessitent des environnements, autorisations et tests de réception distincts.
