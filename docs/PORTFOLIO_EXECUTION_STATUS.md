@@ -20,14 +20,19 @@ A read-only verification snapshot confirms that all 18 expected repositories are
 
 ## Lab 19 and Lab 20 prototype work - staged 28 December 2026
 
-Advanced executable prototypes have now been added under `proposed-labs/` in this central repository while the standalone repository-creation dependency remains open.
+Advanced executable prototypes have been added under `proposed-labs/` in this central repository while standalone repository creation remains open.
 
-- **Lab 19 - M&A / Corporate Development:** target-screening model with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and enterprise-to-equity bridge; regression tests. Local test execution: 4/4 passed.
-- **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, evidence-coverage threshold and three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 3/3 passed.
-- Both prototypes are deliberately bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. Lab 15 remains strictly rule-based.
-- These files are **staging prototypes inside the central repository**, not the standalone Lab 19 and Lab 20 repositories. The original specifications and issues remain authoritative for the complete deliverables and repository migration.
+- **Lab 19 - M&A / Corporate Development:** target screening with weighted criteria and evidence confidence; DCF engine with explicit forecast drivers, synergy realisation, integration costs, terminal value and a separate gross-debt/cash/debt-like-items/working-capital bridge; WACC and terminal-growth sensitivity grid; regression tests. Local test execution: 7/7 passed.
+- **Lab 20 - Geopolitical / Country Risk:** evidence-aware inherent/residual country-risk scoring, explicit provisional status below 70% evidence coverage, and a three-scenario structure with drivers, early-warning indicators, business impacts and response options; regression tests. Local test execution: 7/7 passed.
+- Both prototypes are bounded, deterministic decision-support tools. They do not claim empirical forecasting, transaction execution, field intelligence, sanctions clearance or legal approval. Lab 15 remains strictly deterministic and rule-based.
+- These files are **staging prototypes inside the central repository**, not standalone Lab 19 and Lab 20 repositories. The original specifications and issues remain authoritative for the complete deliverables and repository migration.
+- A guarded PowerShell bootstrap is available at [scripts/create_standalone_labs_19_20.ps1](../scripts/create_standalone_labs_19_20.ps1). It requires local Git, Python, GitHub CLI authentication and an explicit public/private visibility choice. It preflights both repository names, runs tests, and refuses to overwrite an existing repository.
 
 Links: [Lab 19 prototype](proposed-labs/lab19-ma-corporate-development/README.md) · [Lab 20 prototype](proposed-labs/lab20-geopolitical-country-risk/README.md).
+
+## Portfolio content-policy remediation - 28 December 2026
+
+The public documentation policy check initially reported 189 findings across 607 informational files. The affected documents were normalized without removing technical lab scope: typographic dash characters were replaced with standard hyphens, and unrelated topic references were rewritten as concise scope statements. The successful workflow run for commit `1a5e9c6eeb2b2e99325627288ae946451e98f44d` scanned 607 informational files across the profile and all 18 laboratories and reported: `PASSED: no prohibited terminology, typographic dashes or pictographic symbols found.` The two later prototype README edits were also manually checked against the same patterns.
 
 ## Existing 18 repositories
 
