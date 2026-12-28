@@ -1,5 +1,5 @@
 # Dual-Track Portfolio Execution Status
-## Verified status | 28 December 2026
+## Verified status | 28 December 2026 — refreshed after additional implementation PRs
 
 This register separates completed GitHub changes from planned work and external validation that has not been performed. It is not a claim that every target enhancement is complete.
 
@@ -21,13 +21,13 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 | Lab | Repository | Mapping on main | Advanced implementation status in this phase |
 |---|---|---:|---|
 | 01 | NIS2/DORA Risk Management | Verified | Risk-register governance assurance added: score reconciliation, residual risk, treatment governance, appetite escalation and validation of all 30 register entries. PR #9 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
-| 02 | Cloud Landing Zone | Verified | Existing Terraform and control-mapping baseline preserved; live AWS validation not performed. Local five-pathway mapping tailored and merged. |
-| 03 | Detection and Response | Verified | Existing Wazuh/SOC baseline preserved; further detection-engineering enhancement not yet implemented. Local five-pathway mapping tailored and merged. |
+| 02 | Cloud Landing Zone | Verified | KMS-backed S3 and CloudTrail log encryption, key rotation, scoped CloudTrail key access and TLS-only bucket transport proposed in PR #10; CI remediation in progress after mock-provider ARN issue. Live AWS validation not performed. |
+| 03 | Detection and Response | Verified | Static Wazuh custom-rule assurance, severity/group/MITRE/correlation validation and fail-closed illustrative response gates (IP validation, allowlist, reputation lookup, human approval, temporary block and rollback) merged in PR #9. CI and secret scan passed; no production firewall integration. |
 | 04 | DevSecOps | Verified | Existing secure pipeline and isolated vulnerable fixture preserved. Local five-pathway mapping tailored and merged. |
-| 05 | Zero Trust IAM | Verified | Existing scanner baseline preserved; live identity-provider validation not performed. Local five-pathway mapping tailored and merged. |
-| 06 | Threat Intelligence | Verified | Existing ingestion/validation baseline preserved. Local five-pathway mapping tailored and merged. |
+| 05 | Zero Trust IAM | Verified | Keycloak scanner now requires HTTPS for non-loopback hosts and fails closed on repeated/duplicate pagination pages, malformed resources and excessive pagination. PR #10 merged after CI and secret scan passed. Direct group-membership scope retained; no live Keycloak validation. |
+| 06 | Threat Intelligence | Verified | Detection export now requires confidence >=70, source provenance and explicit analyst review; fictional training actor/domain corrected. PR #10 open; runtime MISP stack validation pending. |
 | 07 | ISO 27001 Audit | Verified | Evidence provenance and SHA-256 integrity manifest added with metadata validation, tamper detection tests and bilingual handling guidance. PR #11 merged after CI and secret scan passed. Local five-pathway mapping tailored and merged. |
-| 08 | Vulnerability Management | Verified | Existing remediation and risk-prioritisation baseline preserved. Local five-pathway mapping tailored and merged. |
+| 08 | Vulnerability Management | Verified | Deterministic evidence-aware prioritisation engine added with separate inherent/residual scores, mandatory P1 escalation gates, separate evidence coverage and automated tests. PR #9 merged after CI and secret scan passed. |
 | 09 | TOGAF Enterprise Architecture | Verified | Deterministic capability-investment portfolio optimiser added with budget constraints, mandatory initiatives, dependency closure, cycle detection, tie-breaking and automated tests. Local five-pathway mapping tailored and merged. |
 | 10 | Cyber Diplomacy | Verified | Existing evidence and attribution scope preserved. Local five-pathway mapping tailored and merged. |
 | 11 | OT/ICS Security | Verified | Deterministic zone/conduit design assurance added: Purdue-level adjacency, SL-T/SL-A gap, monitoring, encryption compensation, safety review and bidirectional Level 0/1 checks. PR #8 merged after CI and secret scan passed; no operational OT testing. Local five-pathway mapping tailored and merged. |
@@ -92,6 +92,29 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Input validation and automated tests, including edge cases.
 - Bilingual methodology and assumptions.
 - Merged into main after source-validation and secret-scan passed: https://github.com/tr-yann/lab14-it-governance-program-management/pull/10
+
+
+### Lab 03 — Detection engineering and response assurance
+- Static validation of custom Wazuh rules, including XML validity, unique rule IDs, severity, description, groups, MITRE references, correlation thresholds and field declarations.
+- Fail-closed response sequence with IP validation, allowlist checks, reputation lookup, mandatory human approval, time-bounded containment and scheduled rollback.
+- Regression tests assert ordering, approval evidence, failure behaviour and rollback timing.
+- PR #9 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab3-detection-response-reporting/pull/9
+- No production firewall, reputation, ticketing or approval connector is implemented; the playbook action names are illustrative contracts.
+
+### Lab 05 — IAM scanner transport and pagination integrity
+- HTTPS required for non-loopback Keycloak endpoints; embedded credentials, query strings and fragments rejected.
+- Pagination fails closed on malformed items, repeated pages, duplicate resource IDs and excessive page counts.
+- Regression tests and bilingual assurance guidance.
+- PR #10 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab5-zero-trust-iam/pull/10
+- Scope remains direct membership in the two configured groups; effective permissions, nested role composition and live service-account permissions are not fully assessed.
+
+### Lab 08 — Evidence-aware vulnerability prioritisation
+- Deterministic weighted model covering CVSS, asset criticality, exposure, exploit evidence, threat relevance and business impact.
+- Separate inherent and residual scores; mandatory P1 gates for confirmed exploitation, safety impact and critical internet-exposed assets.
+- Evidence-field coverage reported separately and never used to discount risk.
+- Bilingual methodology and regression tests.
+- PR #9 merged after source-validation and secret-scan passed: https://github.com/tr-yann/lab8-vulnerability-management/pull/9
+- Ordinal inputs are management judgements, not calibrated probabilities or automated risk acceptance.
 
 ## Cross-pathway packages published
 
