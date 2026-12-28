@@ -120,7 +120,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 ### Lab 04 — Secure application regression assurance
 - Added SQL-injection authentication-bypass regression, one-way password-hash persistence verification, no improvised token issuance and minimal health-endpoint disclosure tests.
 - Preserved the deliberately vulnerable fixture as an isolated SAST training target and retained the secure companion's production limitations.
-- PR #8 open pending source-validation, secret scan and the existing DevSecOps security-scan workflow: https://github.com/tr-yann/lab4-secure-devsecops-pipeline/pull/8
+- PR #8 merged after source validation, secret scan and the existing Semgrep/Trivy security-scan workflow passed: https://github.com/tr-yann/lab4-secure-devsecops-pipeline/pull/8
 
 ### Lab 06 — CTI provenance and detection-enablement gate
 - IOCs remain non-detection by default.
@@ -174,7 +174,7 @@ The bilingual pathway mapping file is present on the main branch of all 18 exist
 - Added a deterministic evidence-completeness validator distinguishing technical activity, infrastructure relationships, actor clustering, state sponsorship and public attribution.
 - Requires provenance, collection cut-off, integrity, chain of custody, source independence, direction, alternative hypotheses and explicit limitations.
 - State-level claims require at least three independent source groups, intelligence corroboration, legal review and dissenting assessment; public attribution additionally requires an authorised policy-decision reference.
-- PR #9 open pending CI and secret scan: https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/pull/9
+- PR #9 merged after source validation and secret scan passed: https://github.com/tr-yann/lab10-cyber-diplomacy-attribution/pull/9
 - No confidence score, actor identification, state-responsibility determination or public attribution is automated.
 
 ## Cross-pathway packages published
