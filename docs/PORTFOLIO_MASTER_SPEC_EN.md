@@ -27,11 +27,11 @@ Target roles include international business and operations leadership, strategy 
 
 Every laboratory must be assessed against all five pathways. The expected depth differs by lab. Use primary, supporting, exploratory or not applicable, with a reason where a pathway is not applicable.
 
-1. **EMP — Employment:** evidence for employee-based specialist, management, director and executive roles.
-2. **CONSULT — Entrepreneurship and consulting:** reusable methods, scoped services, client-ready deliverables, implementation approaches and commercial opportunities for the EI and future enterprise.
-3. **PHD — Doctoral research:** researchable questions, theoretical foundations, literature, methodology, data requirements, ethics, limitations and potential contributions.
-4. **INST — Institutional and international:** applicability to international organisations, public institutions, development programmes, cross-border initiatives and multi-stakeholder environments.
-5. **ENTERPRISE — Investment and enterprise development:** business creation, corporate development, partnerships, investment decisions, M&A, scalability and long-term organisational value.
+1. **EMP - Employment:** evidence for employee-based specialist, management, director and executive roles.
+2. **CONSULT - Entrepreneurship and consulting:** reusable methods, scoped services, client-ready deliverables, implementation approaches and commercial opportunities for the EI and future enterprise.
+3. **PHD - Doctoral research:** researchable questions, theoretical foundations, literature, methodology, data requirements, ethics, limitations and potential contributions.
+4. **INST - Institutional and international:** applicability to international organisations, public institutions, development programmes, cross-border initiatives and multi-stakeholder environments.
+5. **ENTERPRISE - Investment and enterprise development:** business creation, corporate development, partnerships, investment decisions, M&A, scalability and long-term organisational value.
 
 A repository can serve several pathways through distinct outputs. A generic README paragraph does not satisfy this requirement.
 
@@ -43,7 +43,7 @@ A repository can serve several pathways through distinct outputs. A generic READ
 2. **One shared portfolio, differentiated propositions:** maintain common infrastructure while keeping role narratives, case studies, service catalogues and research directions distinct.
 3. **Evidence before claims:** distinguish implemented code, automated tests, simulated exercises, analytical case studies, desk research, real client work, live deployment and independently validated outcomes.
 4. **No invented experience:** repositories are portfolio evidence, not proof of client delivery, production operation, certification, academic credit or completed research unless separately substantiated.
-5. **No AI scope:** do not add AI, machine learning, LLM, prompt engineering or model-based decision systems. Lab 15 remains explicitly deterministic and rule-based.
+5. **No automated decision systems scope:** do not add automated decision systems, opaque automated decision systems, opaque automated decision systems, prompt engineering or model-based decision systems. Lab 15 remains explicitly deterministic and rule-based.
 6. **Research integrity:** no fabricated sources, data, interviews, fieldwork, results or literature reviews. Label research proposals and desk-based analyses accurately.
 7. **Commercial integrity:** consulting assets must include scope, assumptions, exclusions, authorisation requirements, confidentiality, data handling, deliverables and acceptance criteria where relevant.
 8. **Bilingual delivery:** English and French documentation should be equivalent in substance. Prefer one bilingual document where practical; otherwise use clearly paired EN/FR files.
@@ -63,14 +63,14 @@ Each repository must contain a pathway applicability matrix with these statuses:
 
 For each applicable pathway, provide:
 
-### EMP — Employment
+### EMP - Employment
 - Relevant role families and seniority.
 - Competency and responsibility mapping.
 - One concise interview-ready case study.
 - Decisions, trade-offs, results and limitations.
 - Clear distinction between portfolio work and prior professional experience.
 
-### CONSULT — Entrepreneurship and consulting
+### CONSULT - Entrepreneurship and consulting
 - Potential service or advisory use case.
 - Client profile and problem statement.
 - Methodology, phases, inputs, outputs and acceptance criteria.
@@ -78,7 +78,7 @@ For each applicable pathway, provide:
 - Reusable templates and indicative delivery model.
 - No implied client engagement or endorsement.
 
-### PHD — Doctoral research
+### PHD - Doctoral research
 - Research problem and possible research questions.
 - Relevant concepts and candidate theoretical lenses.
 - Literature search strategy and source register.
@@ -88,14 +88,14 @@ For each applicable pathway, provide:
 - Accurate label: proposal, desk research, pilot, empirical study or completed research.
 - No claim of peer review, publication or doctoral validation unless it exists.
 
-### INST — Institutional and international
+### INST - Institutional and international
 - Institutional or cross-border use case.
 - Stakeholder and governance map.
 - Jurisdictional, regulatory, cultural and operational considerations.
 - Accountability and assurance model.
 - Adaptation limits across countries and institutional contexts.
 
-### ENTERPRISE — Investment and enterprise development
+### ENTERPRISE - Investment and enterprise development
 - Strategic or commercial rationale.
 - Business model, value drivers and dependencies.
 - Financial or resource implications where relevant.
@@ -161,7 +161,7 @@ The following is the target scope for the existing 18 repositories and two propo
 | 12 | lab12-international-governance-expansion | B/A | International strategy, market selection, entry modes, country risk, legal/regulatory exposure, partnerships, operating models and expansion roadmap. | EMP, CONSULT, INST, ENTERPRISE, PHD |
 | 13 | lab13-data-privacy-governance | A/B | Privacy accountability, processing inventory, DPIA, retention, international transfers and regulatory governance. | EMP, CONSULT, INST; PHD supporting |
 | 14 | lab14-it-governance-program-management | A/B | IT and corporate governance, strategic alignment, portfolio prioritisation, investment oversight, programme delivery, budgets, KPIs and executive reporting. | EMP, CONSULT, INST, ENTERPRISE; PHD supporting |
-| 15 | lab15-algorithmic-governance | A/B | Deterministic, explicit-rule governance only: decision rights, rule traceability, logs, change control, accountability and assurance. No AI or model-based decision systems. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
+| 15 | lab15-algorithmic-governance | A/B | Deterministic, explicit-rule governance only: decision rights, rule traceability, logs, change control, accountability and assurance. No automated decision systems or model-based decision systems. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
 | 16 | lab16-cloud-security-posture | A | Multi-account posture, drift detection, guarded remediation, exception handling, evidence and change assurance. | EMP, CONSULT; PHD supporting |
 | 17 | lab17-software-supply-chain-security | A | SBOM lifecycle, dependency risk, provenance, signing, vulnerability gates and release attestations. | EMP, CONSULT, INST; PHD supporting |
 | 18 | lab18-crisis-management | A/B | Cyber and enterprise crisis governance, scenario exercises, decision logs, communications, recovery objectives, lessons learned and improvement tracking. | EMP, CONSULT, INST, PHD; ENTERPRISE supporting |
@@ -199,7 +199,7 @@ Reference pages:
 | Change management and project management | 9, 12, 14, 18, 19 | Change impact, governance, programme plan, milestones and benefits tracking |
 | Business ethics, CSR and responsible management | 7, 12, 14, 18, 19, 20 | Ethics and stakeholder assessment, accountability and sustainability considerations |
 | Budget management and dashboards | 1, 12, 14, 19 | Budget model, KPI dashboard, variance and decision commentary |
-| Applied research and research methodology | All relevant labs, particularly 9–15 and 18–20 | Research question, source register, design, methods, limitations and ethics |
+| Applied research and research methodology | All relevant labs, particularly 9-15 and 18-20 | Research question, source register, design, methods, limitations and ethics |
 
 ### M&A is an explicit portfolio extension
 
@@ -207,13 +207,13 @@ M&A is included as a dedicated capability in Lab 19. It is not represented as a 
 
 ### Excluded scope
 
-Do not add prompt engineering, NLP/LLM, AI, machine learning or model-based decision systems. Keep Lab 15 deterministic and rule-based. Where a source curriculum contains such modules, they are intentionally excluded from this portfolio's scope.
+Do not add prompt engineering, NLP/opaque automated decision systems, automated decision systems, opaque automated decision systems or model-based decision systems. Keep Lab 15 deterministic and rule-based. Where a source curriculum contains such modules, they are intentionally excluded from this portfolio's scope.
 
 ---
 
 ## 7. Doctoral research architecture
 
-The portfolio preserves two non-AI doctoral directions.
+The portfolio preserves two non-automated decision systems doctoral directions.
 
 ### Door A research direction
 Industrial and critical-infrastructure cybersecurity, OT/ICS security, cyber-physical resilience, cybersecurity governance in complex industrial organisations, cross-site risk management, continuity and recovery.
@@ -237,7 +237,7 @@ Candidate labs: 9, 12, 14, 15, 18, 19 and 20, with 10 and 13 as supporting evide
 - Limitations and feasible contribution.
 - Research proposal or working-paper outline.
 
-Do not claim completed empirical research when only a desk study or proposed design exists. No AI-related research themes are in scope.
+Do not claim completed empirical research when only a desk study or proposed design exists. No automated decision systems-related research themes are in scope.
 
 ---
 
@@ -271,33 +271,33 @@ Each service definition must include: target client, problem, scope, method, inp
 
 This is a gated programme, not a promise that 20 fully validated repositories can be completed in one uninterrupted pass.
 
-### Phase 0 — Baseline and inventory
+### Phase 0 - Baseline and inventory
 - Verify all 18 existing repositories, default branches, README files, documentation, tests, workflows, releases and outstanding workflow runs.
 - Record existing capabilities and gaps before editing.
 - Identify duplication and cross-repository dependencies.
 - Preserve clean branch-based change control and pull-request review.
 
-### Phase 1 — Portfolio-wide architecture
+### Phase 1 - Portfolio-wide architecture
 - Publish this master specification.
 - Add a concise dual-track / five-pathway index to the profile portfolio.
 - Add a consistent pathway matrix to each existing lab.
 - Preserve existing project-specific technical scope and validated work.
 
-### Phase 2 — Door B foundations
+### Phase 2 - Door B foundations
 - Strengthen Labs 12, 14 and 9.
 - Add M&A and geopolitical case-study repositories 19 and 20.
 - Map INSEEC subject domains to concrete analytical outputs.
 
-### Phase 3 — Door A flagship assurance
+### Phase 3 - Door A flagship assurance
 - Prioritise Labs 7, 1, 11, 3, 16 and 2.
 - Validate reproducibility, tests, evidence, limitations and executive reporting.
 - Distinguish local simulation from live deployment and independent assurance.
 
-### Phase 4 — Supporting technical and governance depth
+### Phase 4 - Supporting technical and governance depth
 - Enhance Labs 4, 5, 6, 8 and 17.
 - Enhance Labs 10, 13, 15 and 18 for cross-border, institutional, organisational and research applications.
 
-### Phase 5 — Pathway packaging
+### Phase 5 - Pathway packaging
 - Produce separate Door A and Door B employment case studies.
 - Produce separate EI service catalogues and consulting deliverable samples.
 - Select doctoral research packages for each door.
@@ -353,7 +353,7 @@ The portfolio succeeds when it can support, without conflating them:
 - A coherent Door A senior executive / employee proposition.
 - A coherent Door B international management / strategy proposition.
 - Credible and scoped consulting offers for the EI and future enterprise.
-- Research-ready materials for both non-AI doctoral directions.
+- Research-ready materials for both non-automated decision systems doctoral directions.
 - Institutional and international case studies.
 - Corporate development, M&A and geopolitical analysis capabilities.
 - Reproducible, technically sound evidence where implementation is claimed.
