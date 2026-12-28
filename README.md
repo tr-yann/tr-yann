@@ -58,7 +58,7 @@ Documentation is checked automatically for terminology and typography consistenc
 
 ## Methods and frameworks
 
-ISO/IEC 27001 and 27005 · EBIOS Risk Manager · NIS2 · DORA · NIST Cybersecurity Framework 2.0 · GDPR · IEC 62443 · TOGAF · COBIT · FAIR-informed risk analysis · Zero Trust · cloud security · business continuity and crisis management.
+ISO/IEC 27001 and 27005, EBIOS Risk Manager, NIS2, DORA, NIST Cybersecurity Framework 2.0, GDPR, IEC 62443, TOGAF, COBIT, FAIR-informed risk analysis, Zero Trust, cloud security, business continuity and crisis management.
 
 ## Engineering and assurance approach
 
@@ -76,9 +76,9 @@ ISO/IEC 27001 and 27005 · EBIOS Risk Manager · NIS2 · DORA · NIST Cybersecur
 <summary>Version française</summary>
 
 # Davy Yann GBAHOU
-## Gouvernance numérique · Risques cyber · Stratégie internationale
+## Gouvernance numérique, risques cyber et stratégie internationale
 
-[Site web](https://gbahou.com) · [LinkedIn](https://linkedin.com/in/tr-yann) · [GitHub](https://github.com/tr-yann)
+[Site web](https://gbahou.com) | [LinkedIn](https://linkedin.com/in/tr-yann) | [GitHub](https://github.com/tr-yann)
 
 Mon travail se situe à l'intersection de la gouvernance de la sécurité des systèmes d'information, de la gestion des risques, de l'architecture de sécurité et du management international. Mon expérience couvre les opérations industrielles, le conseil multisectoriel et la Délégation de l'Union européenne au Togo.
 
@@ -131,7 +131,7 @@ Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constitu
 
 ## Méthodes et référentiels
 
-ISO/IEC 27001 et 27005 · EBIOS Risk Manager · NIS2 · DORA · NIST Cybersecurity Framework 2.0 · RGPD · IEC 62443 · TOGAF · COBIT · Analyse des risques inspirée de FAIR · Zero Trust · sécurité cloud · continuité d'activité et gestion de crise.
+ISO/IEC 27001 et 27005, EBIOS Risk Manager, NIS2, DORA, NIST Cybersecurity Framework 2.0, RGPD, IEC 62443, TOGAF, COBIT, analyse des risques inspirée de FAIR, Zero Trust, sécurité cloud, continuité d'activité et gestion de crise.
 
 ## Approche d'ingénierie et d'assurance
 
@@ -160,7 +160,7 @@ The 20 public laboratories include bilingual English and French documentation, w
 
 ## Documents de référence du portfolio
 
-- [Matrice des parcours en français](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md) : correspondance détaillée des 18 laboratoires et des deux ajouts proposés avec les parcours emploi, conseil, doctorat, institutionnel et développement d'entreprise.
+- [Matrice des parcours en français](docs/PORTFOLIO_PATHWAY_MATRIX_FR.md) : correspondance détaillée des 20 laboratoires actifs avec les parcours emploi, conseil, doctorat, institutionnel et développement d'entreprise.
 - [Parcours de recherche doctorale](docs/DOCTORAL_RESEARCH_PATHWAYS_EN_FR.md) : deux directions de recherche distinctes, avec questions, méthodes, accès aux données et exigences éthiques.
 - [Architecture des services de conseil de l'EI](docs/EI_CONSULTING_SERVICE_ARCHITECTURE_EN_FR.md) : offres structurées pour les Portes A et B, périmètres, livrables, exclusions et contrôles commerciaux.
 - [Positionnement emploi et études de cas](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES_EN_FR.md) : hiérarchie des métiers cibles et séparation des preuves professionnelles et des démonstrations du portfolio.
