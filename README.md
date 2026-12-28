@@ -15,11 +15,11 @@ This portfolio supports two complementary professional tracks and five applicati
 - **Door B:** International Business and Organisational Governance, including international strategy, M&A, corporate development, geopolitics and country risk.
 - **Pathways:** senior employment; entrepreneurship and consulting; doctoral research; institutional and international opportunities; investment and enterprise development.
 
-The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research boundaries and evidence standards are documented in the [Dual-Track Professional Portfolio Master Specification](docs/PORTFOLIO_MASTER_SPEC_EN.md). This is a target architecture, not a claim that all planned enhancements are complete.
+The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research boundaries and evidence standards are documented in the [Dual-Track Professional Portfolio Master Specification](docs/PORTFOLIO_MASTER_SPEC_EN.md). The [Advanced 20-Lab Development Programme](docs/ADVANCED_20_LAB_DEVELOPMENT_PROGRAMME_EN.md) defines the specialist work packages, and the [Execution Status Register](docs/PORTFOLIO_EXECUTION_STATUS.md) distinguishes merged work from outstanding tasks. These documents distinguish the target architecture from completed implementation.
 
 ## Portfolio at a glance
 
-**18 applied laboratories · 9 code-enabled technical labs · 9 governance and strategy case studies · English and French documentation**
+**18 applied laboratories · 11 code-enabled technical and analytical labs · 7 governance and strategy case studies · English and French documentation**
 
 The numbers identify the corresponding GitHub repositories. They are repository identifiers, not rankings. The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
@@ -28,8 +28,8 @@ The numbers identify the corresponding GitHub repositories. They are repository 
 **Lab 02.** [Multi-Framework Cloud Landing Zone](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/main) : AWS architecture, Terraform guardrails and cloud control assurance.
 **Lab 07.** [ISO 27001 Lead Auditor](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/main) : audit planning, evidence sampling, control effectiveness and corrective-action verification.
 **Lab 09.** [TOGAF Enterprise Architecture](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/main) : architecture governance, decision records and risk-informed design.
-**Lab 12.** [International Governance and Expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/main) : cross-border expansion, market uncertainty, operating pressure and workforce sustainability.
-**Lab 14.** [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) : portfolio oversight, accountability, investment governance and performance evidence.
+**Lab 12.** [International Governance and Expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/main) : cross-border expansion, evidence-aware market-entry scoring, country-risk scenario analysis, operating pressure and workforce sustainability.
+**Lab 14.** [IT Governance and Programme Management](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) : portfolio oversight, accountability, M&A due diligence, post-merger integration governance, DCF valuation and performance evidence.
 
 ### Security engineering and operations
 **Lab 03.** [Detection, Response and Reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) : Wazuh monitoring, phishing-threat detection, incident response and regulatory reporting.
@@ -84,7 +84,7 @@ Je m'attache à rendre la gouvernance opérationnelle : traduire les obligations
 
 ## Vue d'ensemble du portfolio
 
-**18 laboratoires appliqués · 9 laboratoires techniques avec code/configuration exécutable · 9 études de cas en gouvernance et stratégie · Documentation FR/EN**
+**18 laboratoires appliqués · 11 laboratoires techniques et analytiques avec code/configuration exécutable · 7 études de cas en gouvernance et stratégie · Documentation FR/EN**
 
 Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constituent ni un classement ni un ordre de priorité. Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
@@ -93,8 +93,8 @@ Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constitu
 **Lab 02.** [Landing zone cloud multi-référentiels](https://github.com/tr-yann/lab2-multiframework-cloud-landing-zone/tree/main) : architecture AWS, garde-fous Terraform et assurance des contrôles cloud.
 **Lab 07.** [Audit ISO 27001 ISO 27001](https://github.com/tr-yann/lab7-iso27001-lead-auditor/tree/main) : planification d'audit, échantillonnage des preuves, efficacité des contrôles et vérification des actions correctives.
 **Lab 09.** [Architecture d'entreprise TOGAF](https://github.com/tr-yann/lab9-togaf-enterprise-architecture/tree/main) : gouvernance d'architecture, décisions documentées et conception tenant compte des risques.
-**Lab 12.** [Gouvernance internationale et expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/main) : expansion transfrontalière, incertitude des marchés, pression opérationnelle et durabilité du travail.
-**Lab 14.** [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) : supervision de portefeuille, responsabilités, gouvernance des investissements et preuves de performance.
+**Lab 12.** [Gouvernance internationale et expansion](https://github.com/tr-yann/lab12-international-governance-expansion/tree/main) : expansion transfrontalière, scoring documenté de l'entrée sur un marché, scénarios de risque pays, pression opérationnelle et durabilité du travail.
+**Lab 14.** [Gouvernance IT et gestion de programmes](https://github.com/tr-yann/lab14-it-governance-program-management/tree/main) : supervision de portefeuille, responsabilités, due diligence M&A, gouvernance de l'intégration post-fusion, valorisation DCF et preuves de performance.
 
 ### Ingénierie et opérations de sécurité
 **Lab 03.** [Détection, réponse et reporting](https://github.com/tr-yann/lab3-detection-response-reporting/tree/main) : supervision Wazuh, détection des menaces d'hameçonnage, réponse aux incidents et reporting réglementaire.
