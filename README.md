@@ -30,9 +30,9 @@ The governing scope, lab-by-lab roadmap, INSEEC subject mapping, research bounda
 
 ## Portfolio at a glance
 
-**20 applied laboratories, advanced technical implementations, analytical models and governance/strategy case studies, with English and French documentation**
+**23 applied laboratories: 20 core laboratories and three advanced practical extensions, with English and French documentation**
 
-The numbers identify the corresponding GitHub repositories. They are repository identifiers, not rankings. The laboratories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
+The numbers identify the corresponding GitHub repositories. They are repository identifiers, not rankings. The 20 core laboratories are complemented by three advanced practical extensions covering enterprise identity security, OT and ICS validation, and incident response and digital forensics. The repositories combine governance frameworks, technical controls, automation, assurance evidence and operational decision-making. Each repository documents its scope, assumptions, validation approach and limitations.
 
 The laboratories are listed below in numerical order for direct access. The detailed sections that follow group them by professional and technical domain.
 
@@ -57,7 +57,7 @@ The laboratories are listed below in numerical order for direct access. The deta
 | 17 | [Software Supply Chain Security](https://github.com/tr-yann/lab17-software-supply-chain-security) |
 | 18 | [Crisis Management](https://github.com/tr-yann/lab18-crisis-management) |
 | 19 | [M&A and Corporate Development](https://github.com/tr-yann/lab19-ma-corporate-development) |
-| 20 | [Geopolitical and Country Risk](https://github.com/tr-yann/lab20-geopolitical-country-risk) |
+| 20 | [Geopolitical and Country Risk](https://github.com/tr-yann/lab20-geopolitical-country-risk) |\n| 21 | [Enterprise Identity Security Validation](https://github.com/tr-yann/lab21-enterprise-identity-security-validation) |\n| 22 | [OT and ICS Security Validation](https://github.com/tr-yann/lab22-ot-ics-security-validation) |\n| 23 | [Incident Response and Digital Forensics](https://github.com/tr-yann/lab23-incident-response-digital-forensics) |
 
 ### Governance, risk and assurance
 **Lab 01.** [NIS2 and DORA Risk Management](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/main) : regulatory obligations, enterprise risk, FAIR-oriented analysis and compliance evidence.
@@ -83,11 +83,11 @@ The laboratories are listed below in numerical order for direct access. The deta
 **Lab 11.** [OT and ICS Security Architecture](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/main) : Purdue segmentation, IEC 62443 concepts, safety constraints and recovery.
 **Lab 13.** [Data Privacy Governance](https://github.com/tr-yann/lab13-data-privacy-governance/tree/main) : accountability, DPIA, records of processing and data-transfer governance.
 **Lab 15.** [Algorithmic Governance](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : deterministic, rule-based decision systems, versioned rules, decision traceability and controlled overrides.
-**Lab 18.** [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/main) : business impact, crisis roles, communications, recovery objectives and exercise evidence.
+**Lab 18.** [Crisis Management](https://github.com/tr-yann/lab18-crisis-management/tree/main) : business impact, crisis roles, communications, recovery objectives and exercise evidence.\n**Lab 21.** [Enterprise Identity Security Validation](https://github.com/tr-yann/lab21-enterprise-identity-security-validation/tree/main) : isolated Active Directory assessment, privileged access review, detection validation and remediation evidence.\n**Lab 22.** [OT and ICS Security Validation](https://github.com/tr-yann/lab22-ot-ics-security-validation/tree/main) : isolated industrial network simulation, protocol visibility, segmentation validation and operational safety constraints.\n**Lab 23.** [Incident Response and Digital Forensics](https://github.com/tr-yann/lab23-incident-response-digital-forensics/tree/main) : incident reconstruction, evidence preservation, timeline development, containment and recovery validation.
 
-## Transferable competencies across the 20 labs
+## Transferable competencies across the 23 labs
 
-- [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : a capability map connecting the labs, frameworks, sectors and validation levels.
+- [Cross-lab transferable security, governance and resilience competencies (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : a capability map connecting the 20 core labs, the three practical extensions, frameworks, sectors and validation levels.
 
 - [Portfolio validation and evidence matrix (EN/FR)](docs/PORTFOLIO_VALIDATION_MATRIX.en-fr.md) : a lab-by-lab distinction between executable artefacts, automated checks, runtime evidence, analytical deliverables and external validation boundaries.
 - [Portfolio language naming standard (EN/FR)](docs/PORTFOLIO_LANGUAGE_NAMING_STANDARD.en-fr.md) : consistent .en, .fr and .en-fr suffixes, bilingual README entry points and link validation.
@@ -135,9 +135,9 @@ Le [référentiel directeur du portfolio à double identité](docs/PORTFOLIO_MAS
 
 ## Vue d'ensemble du portfolio
 
-**20 laboratoires appliqués, implémentations techniques avancées, modèles analytiques et études de cas en gouvernance et stratégie, avec documentation en français et en anglais**
+**23 laboratoires appliqués : 20 laboratoires principaux et trois extensions pratiques avancées, avec documentation en français et en anglais**
 
-Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constituent ni un classement ni un ordre de priorité. Les laboratoires associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
+Les numéros correspondent aux identifiants des dépôts GitHub. Ils ne constituent ni un classement ni un ordre de priorité. Les 20 laboratoires principaux sont complétés par trois extensions pratiques avancées consacrées à la validation de la sécurité des identités d'entreprise, à la validation OT et ICS, ainsi qu'à la réponse aux incidents et à l'investigation numérique. Les dépôts associent référentiels de gouvernance, contrôles techniques, automatisation, preuves d'assurance et aide à la décision opérationnelle. Chaque dépôt précise son périmètre, ses hypothèses, sa méthode de validation et ses limites.
 
 Les laboratoires sont présentés ci-dessous dans l'ordre numérique afin de faciliter leur consultation. Les sections détaillées qui suivent les regroupent par domaine professionnel et technique.
 
@@ -162,7 +162,7 @@ Les laboratoires sont présentés ci-dessous dans l'ordre numérique afin de fac
 | 17 | [Sécurité de la chaîne d'approvisionnement logicielle](https://github.com/tr-yann/lab17-software-supply-chain-security) |
 | 18 | [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management) |
 | 19 | [Fusions-acquisitions et développement corporate](https://github.com/tr-yann/lab19-ma-corporate-development) |
-| 20 | [Géopolitique et risque pays](https://github.com/tr-yann/lab20-geopolitical-country-risk) |
+| 20 | [Géopolitique et risque pays](https://github.com/tr-yann/lab20-geopolitical-country-risk) |\n| 21 | [Validation de la sécurité des identités d'entreprise](https://github.com/tr-yann/lab21-enterprise-identity-security-validation) |\n| 22 | [Validation de la sécurité OT et ICS](https://github.com/tr-yann/lab22-ot-ics-security-validation) |\n| 23 | [Réponse aux incidents et investigation numérique](https://github.com/tr-yann/lab23-incident-response-digital-forensics) |
 
 ### Gouvernance, risques et assurance
 **Lab 01.** [Gestion des risques NIS2 et DORA](https://github.com/tr-yann/lab1-nis2-dora-risk-management/tree/main) : obligations réglementaires, risques d'entreprise, analyse inspirée de FAIR et preuves de conformité.
@@ -188,7 +188,7 @@ Les laboratoires sont présentés ci-dessous dans l'ordre numérique afin de fac
 **Lab 11.** [Architecture de sécurité OT et ICS](https://github.com/tr-yann/lab11-ot-ics-security-architecture/tree/main) : segmentation Purdue, concepts IEC 62443, contraintes de sûreté et reprise.
 **Lab 13.** [Gouvernance de la protection des données](https://github.com/tr-yann/lab13-data-privacy-governance/tree/main) : responsabilité, AIPD, registre des traitements et gouvernance des transferts.
 **Lab 15.** [Gouvernance algorithmique](https://github.com/tr-yann/lab15-algorithmic-governance/tree/main) : moteur déterministe fondé sur des règles versionnées, traçabilité des décisions et dérogations contrôlées.
-**Lab 18.** [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/main) : analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.
+**Lab 18.** [Gestion de crise](https://github.com/tr-yann/lab18-crisis-management/tree/main) : analyse d'impact, rôles de crise, communication, objectifs de reprise et preuves d'exercice.\n**Lab 21.** [Validation de la sécurité des identités d'entreprise](https://github.com/tr-yann/lab21-enterprise-identity-security-validation/tree/main) : évaluation Active Directory isolée, revue des accès privilégiés, validation de la détection et preuves de remédiation.\n**Lab 22.** [Validation de la sécurité OT et ICS](https://github.com/tr-yann/lab22-ot-ics-security-validation/tree/main) : simulation de réseau industriel isolé, visibilité des protocoles, validation de la segmentation et contraintes de sûreté.\n**Lab 23.** [Réponse aux incidents et investigation numérique](https://github.com/tr-yann/lab23-incident-response-digital-forensics/tree/main) : reconstitution d'incident, préservation des preuves, chronologie, confinement et validation de la reprise.
 
 - [Compétences transversales en sécurité, gouvernance et résilience (EN/FR)](docs/TRANSFERABLE_SECURITY_GOVERNANCE_COMPETENCIES.en-fr.md) : cartographie des compétences reliant les laboratoires, les référentiels, les secteurs et les niveaux de validation.
 
@@ -218,7 +218,7 @@ The 20 public laboratories include bilingual English and French documentation, w
 ## Portfolio governance and pathway documents
 
 - [Dual-Door Portfolio Pathway Matrix (EN)](docs/PORTFOLIO_PATHWAY_MATRIX.en-fr.md): applicability and evidence products for all five pathways across the 20 active laboratories.
-- [Matrice des parcours du portfolio à double identité (FR)](docs/PORTFOLIO_PATHWAY_MATRIX.fr.md): version française complète, avec les deux portes, les cinq parcours et la correspondance MSc IBM.
+- [Matrice des parcours du portfolio à double identité (FR)](docs/PORTFOLIO_PATHWAY_MATRIX.fr.md): version française complète, avec les deux portes, les cinq parcours et la correspondance MSc IBM. Les trois extensions pratiques sont présentées séparément des 20 laboratoires principaux.
 - [Doctoral Research Pathways (EN/FR)](docs/DOCTORAL_RESEARCH_PATHWAYS.en-fr.md): separate Door A industrial cyber-resilience and Door B international growth, M&A and geopolitical-governance research prospectuses.
 - [EI Consulting Service Architecture (EN/FR)](docs/EI_CONSULTING_SERVICE_ARCHITECTURE.en-fr.md): Door A, Door B and cross-door service scopes, deliverables, exclusions, delivery and commercial controls.
 - [Employment Positioning and Case Studies (EN/FR)](docs/EMPLOYMENT_POSITIONING_CASE_STUDIES.en-fr.md): distinct senior employment propositions and interview cases, with professional experience separated from portfolio demonstrations.
